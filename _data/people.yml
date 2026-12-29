@@ -1,7 +1,7 @@
 # People directory at /people/
 # Use one people_group matching a directory id in people.md.
-# Choose up to three expertise tags. Reuse existing spellings and put the main topic first.
-# Keep specific methods and specialties in research_focus.
+# List three to five topics in research_focus. Reuse existing spellings and put the main topic first.
+# Give everyone an external website or profile link. All links open in a new tab.
 # List only named projects. Match _data/projects.yml for automatic website links.
 # Omit empty projects and contact links.
 
@@ -13,13 +13,13 @@
   featured_home: true
   title: "Principal Research Scientist"
   photo: "/assets/images/team/suresh-marru.jpg"
-  expertise: ["AI for Science", "Cyberinfrastructure", "Scientific Workflows"]
   projects: ["Nexus", "Cybershuttle", "Custos"]
   research_focus: "AI for science, cyberinfrastructure, distributed systems, scientific workflows"
   home_detail: "AI-enabled research platforms and cyberinfrastructure"
 
   short_bio: "Suresh Marru leads the ARTISAN Center at Georgia Tech, where his team builds AI-enabled cyberinfrastructure that accelerates scientific discovery across disciplines. His work focuses on distributed systems, scientific workflows, and open platforms that allow researchers to run large-scale simulations and AI models on advanced computing systems. He also leads the Nexus AI supercomputing initiative, helping develop next-generation infrastructure that makes powerful computing accessible to scientists nationwide."
 
+  profile: "https://people.research.gatech.edu/suresh-marru"
   scholar: "https://scholar.google.com/citations?hl=en&user=FVWrKb0AAAAJ&view_op=list_works&sortby=pubdate"
   linkedin: "https://www.linkedin.com/in/sureshmarru/"
   github: "https://github.com/smarru"
@@ -32,13 +32,13 @@
   featured_home: true
   title: "Principal Research Scientist"
   photo: "/assets/images/team/giri-krishnan.jpg"
-  expertise: ["Computational Neuroscience", "AI for Science", "Machine Learning"]
   projects: ["Nexus", "Cybershuttle", "VizFold"]
-  research_focus: "Computational neuroscience, AI for scientific discovery, interpretable machine learning"
+  research_focus: "Computational neuroscience, AI for science, interpretable machine learning"
   home_detail: "Computational models of learning, memory, and intelligence"
 
   short_bio: "Giri Krishnan is a computational neuroscientist studying how intelligence emerges from neural computations in the brain and in artificial systems. His research combines computational neuroscience, machine learning, and AI to understand learning and memory while exploring how these principles can inspire new AI methods."
 
+  profile: "https://www.cc.gatech.edu/people/giri-krishnan"
   scholar: "https://scholar.google.com/citations?user=IGsdszkAAAAJ&view_op=list_works&sortby=pubdate"
   linkedin: "https://www.linkedin.com/in/giri-krishnan/"
 
@@ -50,13 +50,13 @@
   featured_home: true
   title: "Principal Research Scientist"
   photo: "/assets/images/team/sudhakar-pamidighantam.jpg"
-  expertise: ["Computational Chemistry", "Science Gateways", "High-Performance Computing"]
   projects: ["Nexus", "Cybershuttle", "SciGaP"]
-  research_focus: "Computational chemistry, molecular modeling, science gateways"
+  research_focus: "Computational chemistry, molecular modeling, science gateways, high-performance computing"
   home_detail: "Molecular science powered by advanced computing"
 
   short_bio: "Sudhakar Pamidighantam is a computational chemist working at the intersection of molecular science and advanced computing. He leads the SEAGrid science gateway, which provides researchers access to HPC resources and scientific applications for chemistry and engineering."
 
+  profile: "https://people.research.gatech.edu/sudhakar-pamidighantam"
   scholar: "https://scholar.google.com/citations?user=xlNkBCQAAAAJ&view_op=list_works&sortby=pubdate"
   linkedin: "https://www.linkedin.com/in/sudhakar-pamidighantam-0074a77/"
   github: "https://github.com/spamidig"
@@ -69,9 +69,8 @@
   featured_home: true
   title: "Assistant Professor of Systems Biology (in Computer Science), Columbia University"
   photo: "/assets/images/team/mohammed-alquraishi.jpg"
-  expertise: ["Structural Biology", "Machine Learning"]
   projects: ["OpenFold"]
-  research_focus: "Machine learning, protein structure and function, biophysics, systems biology"
+  research_focus: "Machine learning, structural biology, protein structure and function, biophysics, systems biology"
   home_detail: "Machine learning for protein structure and biological systems"
 
   short_bio: "Mohammed AlQuraishi works at the intersection of machine learning, biophysics, and systems biology. His laboratory develops computational models of protein structure, function, and interactions, then applies them at proteome scale to study biological signaling and disease."
@@ -89,9 +88,8 @@
   title: "Research Scientist I"
   photo: "/assets/images/team/lahiru-jayathilake.jpg"
 
-  expertise: ["Identity and Access Management", "Science Gateways", "Cyberinfrastructure"]
   projects: ["Nexus", "Custos", "Cybershuttle", "SciGaP"]
-  research_focus: "Cyberinfrastructure security, identity management, science gateway platforms"
+  research_focus: "Identity and access management, cyberinfrastructure security, science gateways"
 
   short_bio: "Lahiru Jayathilake develops secure cyberinfrastructure that enables researchers to access advanced computing systems and scientific applications. His work focuses on authentication, authorization, and identity management for distributed computing platforms and science gateways. As a lead contributor to Apache Custos, he builds security frameworks that allow research communities to securely access computing resources and services. At ARTISAN, he integrates secure identity and access management into platforms supporting large-scale scientific workflows and AI-driven research."
 
@@ -105,10 +103,9 @@
   initials: "SK"
   photo_available: true
   featured_home: true
-  title: "Research Professor; Technical Associate Director, NCSA"
+  title: "Research Professor; Technical Associate Director, NCSA, University of Illinois Urbana-Champaign"
   photo: "/assets/images/team/seid-koric.jpg"
-  expertise: ["AI for Science", "High-Performance Computing", "Digital Twins"]
-  research_focus: "AI-enabled scientific computing, high-performance computing, multiphysics, digital twins"
+  research_focus: "AI for science, high-performance computing, multiphysics, digital twins"
   home_detail: "AI and scalable simulation for complex engineering systems"
 
   short_bio: "Seid Koric leads interdisciplinary research combining artificial intelligence, high-performance computing, and advanced numerical methods. His work spans scientific machine learning, multiphysics simulation, materials processing, digital twins, and scalable engineering applications."
@@ -124,8 +121,7 @@
   title: "Investigator, D3 Scientific, Allen Institute"
   photo: "/assets/images/team/anton-arkhipov.jpg"
 
-  expertise: ["Computational Neuroscience"]
-  research_focus: "Biophysically detailed brain modeling, computational neuroscience, neural circuits"
+  research_focus: "Computational neuroscience, biophysically detailed brain modeling, neural circuits"
   home_detail: "Biophysically detailed models of neurons and brain circuits"
 
   short_bio: "Anton Arkhipov leads the Bio-Realistic Modeling Team at the Allen Institute. His research integrates anatomical and physiological data to build detailed computational models of individual neurons and large-scale brain circuits for scientific discovery."
@@ -140,9 +136,8 @@
   featured_home: false
   title: "Senior Research Engineer"
   photo: "/assets/images/team/dimuthu-wannipurage.jpg"
-  expertise: ["Cyberinfrastructure", "Science Gateways", "Scientific Workflows"]
   projects: ["Nexus", "Custos", "Cybershuttle"]
-  research_focus: "Science gateways, distributed computing systems, cyberinfrastructure platforms"
+  research_focus: "Cyberinfrastructure, science gateways, distributed computing, scientific workflows"
 
   short_bio: "Dimuthu Wannipurage builds scalable systems that power science gateways and distributed computing platforms used by research communities around the world. His work focuses on reliable services for job orchestration, data movement, and secure computing environments that enable complex scientific workflows. At ARTISAN, he helps design and operate infrastructure connecting scientific applications, data, and advanced computing resources."
 
@@ -157,12 +152,12 @@
   featured_home: false
   title: "Research Scientist II"
   photo: "/assets/images/team/yasith-jayawardana.jpg"
-  expertise: ["Scientific Computing", "High-Performance Computing", "Neuroinformatics"]
   projects: ["Nexus", "Cybershuttle"]
-  research_focus: "Scientific computing, neuroinformatics, research productivity tools"
+  research_focus: "Scientific computing, high-performance computing, neuroinformatics, research productivity tools"
 
   short_bio: "Yasith Jayawardana is a computer scientist building tools that bring high-performance computing directly into the researcher's IDE. At ARTISAN, he contributes to Cybershuttle and Apache Airavata and helps scientists scale their computational workloads across advanced computing platforms."
 
+  website: "https://yasith.dev/"
   scholar: "https://scholar.google.com/citations?user=tY4R8rYAAAAJ&hl=en&oi=ao&view_op=list_works&sortby=pubdate"
   linkedin: "https://www.linkedin.com/in/yasithdev/"
   github: "https://github.com/yasithdev"
@@ -175,9 +170,8 @@
   featured_home: false
   title: "Senior Research Scientist"
   photo: "/assets/images/team/eroma-abeysinghe.jpg"
-  expertise: ["Scientific Workflows", "Science Gateways", "Cyberinfrastructure"]
   projects: ["Nexus", "Custos", "SciGaP", "Cybershuttle"]
-  research_focus: "Scientific workflows, science gateways, distributed computing platforms"
+  research_focus: "Scientific workflows, science gateways, cyberinfrastructure, distributed computing"
 
   short_bio: "Eroma Abeysinghe develops and operates cyberinfrastructure platforms that enable researchers to run complex scientific applications and workflows on advanced computing systems. She supports research communities using SciGaP and Cybershuttle and coordinates ARTISAN research projects. She also serves as Project Manager for the Nexus Center supporting Georgia Tech's Nexus AI supercomputing initiative."
 
@@ -191,15 +185,13 @@
   initials: "ET"
   photo_available: false
   featured_home: false
-  title: "J. Woodland Hastings Endowed Chair and Professor of Biochemistry; Faculty Affiliate in Chemistry"
+  title: "J. Woodland Hastings Endowed Chair and Professor of Biochemistry; Faculty Affiliate in Chemistry, University of Illinois Urbana-Champaign"
   photo: "/assets/images/team/emad-tajkhorshid.jpg"
-  expertise: ["Structural Biology", "Molecular Dynamics"]
-  research_focus: "Computational structural biology, molecular biophysics, membrane proteins, drug discovery"
+  research_focus: "Computational structural biology, molecular dynamics, molecular biophysics, membrane proteins, drug discovery"
 
   short_bio: "Emad Tajkhorshid develops and applies advanced computational techniques to characterize biological phenomena at molecular resolution. His research focuses on membranes and membrane proteins, including transport mechanisms, energy transduction, protein-lipid interactions, signaling, and structure-guided discovery."
 
-  profile: "https://chemistry.illinois.edu/emad"
-  website: "https://csbmb.beckman.illinois.edu/"
+  website: "https://chemistry.illinois.edu/emad"
 
 - name: "Shava Smallen"
   display_order: 12
@@ -209,9 +201,8 @@
   featured_home: false
   title: "Software Architect, San Diego Supercomputer Center"
   photo: "/assets/images/team/shava-smallen.jpg"
-  expertise: ["Cloud Computing", "Cyberinfrastructure", "Science Gateways"]
   projects: ["CloudBank"]
-  research_focus: "Cloud computing, research cyberinfrastructure, science gateways, distributed systems"
+  research_focus: "Cloud computing, cyberinfrastructure, science gateways, distributed systems"
 
   short_bio: "Shava Smallen designs cloud computing systems and research cyberinfrastructure that make scalable resources easier for scientific communities to use. As a co-principal investigator and lead architect for the CloudBank user portal, she has helped develop services for cloud access, cost monitoring, governance, and international research collaboration."
 
@@ -225,7 +216,6 @@
   featured_home: false
   title: "Professor of Biomedical Engineering, Duke University"
   photo: "/assets/images/team/amanda-randles.jpg"
-  expertise: ["Biomedical Simulation", "High-Performance Computing", "Digital Twins"]
   research_focus: "Biomedical simulation, high-performance computing, computational modeling, digital twins"
 
   short_bio: "Amanda Randles develops high-performance biomedical simulations and computational tools that reveal how human diseases localize and progress. Her research combines large-scale computing, patient-specific modeling, and fluid dynamics to study conditions ranging from cardiovascular disease to cancer."
@@ -241,7 +231,6 @@
   featured_home: false
   title: "Richard C. Tucker Professor, Georgia Tech"
   photo: "/assets/images/team/kostas-konstantinidis.jpg"
-  expertise: ["Microbial Genomics", "Bioinformatics"]
   research_focus: "Microbial genomics, metagenomics, bioinformatics, microbiome engineering"
 
   short_bio: "Kostas T. Konstantinidis studies how microorganisms adapt to environmental change and cause disease. His research group develops genomics, metagenomics, metatranscriptomics, and bioinformatics methods to investigate microbial communities, water quality, environmental biotechnology, and the evolution of microbial species."
@@ -257,9 +246,8 @@
   featured_home: false
   title: "Douglass M. and Nola Leishman Professor of Cardiovascular Diseases, Stanford University"
   photo: "/assets/images/team/alison-marsden.jpg"
-  expertise: ["Biomedical Simulation", "Cardiovascular Modeling"]
   projects: ["SimVascular"]
-  research_focus: "Cardiovascular simulation, computational fluid dynamics, medical devices, virtual surgery"
+  research_focus: "Biomedical simulation, cardiovascular modeling, computational fluid dynamics, medical devices, virtual surgery"
 
   short_bio: "Alison Marsden develops numerical methods and patient-specific computational models for cardiovascular blood flow. Her research applies large-scale fluid mechanics, optimization, and uncertainty quantification to cardiovascular surgery, congenital heart disease, and medical-device design."
 
@@ -274,12 +262,12 @@
   featured_home: false
   title: "Associate Professor of Mechanical Engineering, Cal State Fullerton"
   photo: "/assets/images/team/justin-tran.jpg"
-  expertise: ["Biomedical Simulation", "Cardiovascular Modeling", "Science Gateways"]
   projects: ["SimVascular"]
-  research_focus: "Computational cardiovascular engineering, blood-flow simulation, biomechanics, science gateways"
+  research_focus: "Biomedical simulation, cardiovascular modeling, blood-flow simulation, biomechanics, science gateways"
 
   short_bio: "Justin Tran develops computational methods for studying cardiovascular blood flow and disease. His work combines engineering biomechanics, patient-specific simulation, and research cyberinfrastructure, including the SimVascular Gateway for education and large-scale cardiovascular research."
 
+  profile: "https://www.fullerton.edu/ecs/me/faculty/"
   linkedin: "https://www.linkedin.com/in/justin-tran-413b45123/"
 
 - name: "Amitava Bhattacharjee"
@@ -290,7 +278,6 @@
   featured_home: false
   title: "Professor of Astrophysical Sciences, Princeton University and Princeton Plasma Physics Laboratory"
   photo: "/assets/images/team/amitava-bhattacharjee.jpg"
-  expertise: ["Plasma Physics"]
   research_focus: "Plasma physics, magnetic reconnection, turbulence, dynamo theory, stellarator modeling"
 
   short_bio: "Amitava Bhattacharjee studies fundamental processes in laboratory, space, and astrophysical plasmas. His research spans magnetic reconnection, current-sheet formation, turbulence, dynamo theory, kinetic plasma theory, and the physics and computation of stellarators."
@@ -305,12 +292,11 @@
   featured_home: false
   title: "Senior Research Scientist, Rensselaer Polytechnic Institute"
   photo: "/assets/images/team/cameron-smith.jpg"
-  expertise: ["Scientific Computing", "High-Performance Computing"]
-  research_focus: "Scientific computing, parallel mesh infrastructure, multiphysics coupling, high-performance computing"
+  research_focus: "Scientific computing, high-performance computing, parallel mesh infrastructure, multiphysics coupling"
 
   short_bio: "Cameron Smith develops scalable scientific-computing methods and software for complex simulations on high-performance systems. His work includes parallel unstructured mesh infrastructure, adaptive modeling, multiphysics coupling, and computational workflows for applications such as fusion plasma and sea- and land-ice modeling."
 
-  profile: "https://vlab.plasmascience.scigap.org/team/"
+  profile: "https://scorec.rpi.edu/people/cameron-w-smith"
   website: "https://scorec.rpi.edu/research/parallel-unstructured-mesh-infrastructure"
 
 - name: "Boyang Gong"
@@ -321,7 +307,6 @@
   featured_home: false
   title: "Industrial Engineering Student, Georgia Tech"
   photo: "/assets/images/team/boyang-gong.jpg"
-  expertise: ["Industrial Engineering"]
   research_focus: "Industrial engineering, operational excellence, student leadership"
 
   short_bio: "Boyang Gong is an industrial engineering student at Georgia Tech. He contributes to the Institute of Industrial and Systems Engineers as an Operational Excellence Board member and supports incoming students as a FASET Leader."
@@ -336,7 +321,6 @@
   featured_home: false
   title: "AI Research Scientist, Arsenale Bioyards"
   photo: "/assets/images/team/tyler-hayes.jpg"
-  expertise: ["Machine Learning", "Computer Vision"]
   research_focus: "Continual machine learning, computer vision, streaming learning, efficient AI"
 
   short_bio: "Tyler Hayes develops machine-learning methods that enable neural networks to learn continually from evolving streams of data. A former Georgia Tech research scientist, his work spans continual and lifelong learning, computer vision, memory-efficient training, and AI for biological systems."
