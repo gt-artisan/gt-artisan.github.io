@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write   # allow this workflow to commit the generated YAML back
+  actions: write    # start the site deployment after that commit
   # all other scopes default to 'none' for least-privilege
 
 jobs:
@@ -24,7 +25,8 @@ jobs:
       - name: Install converters
         run: |
           python -m pip install --upgrade pip
-          pip install bibtexparser pyyaml
+          # v2 removed bibtexparser.load(), which the script below relies on
+          pip install 'bibtexparser>=1.4,<2' pyyaml
 
       - name: Convert _data/publications.bib → _data/publications.yml
         run: |
@@ -36,6 +38,10 @@ jobs:
               parts = [p.strip() for p in re.split(r'\s+and\s+', s)] if s else []
               return [p for p in parts if p]
 
+          def clean(s):
+              # Braces only protect capitalization in BibTeX, e.g. {HPC}
+              return re.sub(r"[{}]", "", s) if s else s
+
           with open("_data/publications.bib", "r", encoding="utf-8") as f:
               bib = bibtexparser.load(f)
 
@@ -44,11 +50,14 @@ jobs:
               item = {}
               item["id"]      = e.get("ID")
               item["type"]    = e.get("ENTRYTYPE")
-              item["title"]   = e.get("title")
+              item["title"]   = clean(e.get("title"))
               item["year"]    = int(e["year"]) if e.get("year","").isdigit() else e.get("year")
               item["authors"] = split_authors(e.get("author"))
               # normalize venue
-              venue = e.get("journal") or e.get("booktitle")
+              is_arxiv = e.get("archiveprefix", "").lower() == "arxiv"
+              if is_arxiv and e.get("eprint"): e.setdefault("arxiv", e["eprint"])
+              venue = clean(e.get("journal") or e.get("booktitle"))
+              if not venue and is_arxiv: venue = "arXiv preprint"
               if venue: item["venue"] = venue
               # optional bits
               for k in ["doi","url","pdf","arxiv"]:
@@ -59,10 +68,20 @@ jobs:
               yaml.safe_dump(out, g, sort_keys=False, allow_unicode=True)
           PYCODE
 
-      - name: Commit & push YAML (if changed)
+      - name: Commit, push and redeploy (if changed)
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          if git diff --quiet -- _data/publications.yml; then
+            echo "No changes to commit"
+            exit 0
+          fi
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add _data/publications.yml
-          git commit -m "ci(pub): auto-update _data/publications.yml" || echo "No changes to commit"
+          git commit -m "ci(pub): auto-update _data/publications.yml"
           git push
+          # Commits pushed with this token do not trigger other workflows
+          if [ "$GITHUB_REF_NAME" = "main" ]; then
+            gh workflow run jekyll-gh-pages.yml --ref main
+          fi
