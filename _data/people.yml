@@ -538,3 +538,11 @@
   short_bio: "Marcus Christie contributed to Apache Airavata, including the Django portal framework used to build science gateways"
 
   linkedin: "https://www.linkedin.com/in/marcus-christie/"
+
+- name: "David Chamberlin"
+  display_order: 38
+  people_group: "center-research-staff"
+  initials: "DC"
+  photo_available: false
+  featured_home: false
+  title: "Research Assistant"

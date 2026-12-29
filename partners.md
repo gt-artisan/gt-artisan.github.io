@@ -71,3 +71,17 @@ permalink: /partners/
     </a>
   </div>
 </section>
+
+<section class="page-section partner-group" id="georgia-tech-partners">
+  <h2>Georgia Tech Partners</h2>
+  <p>Colleges, institutes, and facilities across campus that work with ARTISAN.</p>
+  <div class="link-list">
+    <a href="https://www.cc.gatech.edu/" target="_blank" rel="noopener noreferrer">College of Computing</a>
+    <a href="https://ideas.gatech.edu/" target="_blank" rel="noopener noreferrer">IDEaS</a>
+    <a href="https://pace.gatech.edu/" target="_blank" rel="noopener noreferrer">PACE</a>
+    <a href="https://ai4science.ai.gatech.edu/" target="_blank" rel="noopener noreferrer">College of Sciences AI4Science</a>
+    <a href="https://petitinstitute.gatech.edu/" target="_blank" rel="noopener noreferrer">Petit Institute for Bioengineering and Bioscience</a>
+    <a href="https://manufacturing.gatech.edu/facilities/ampf" target="_blank" rel="noopener noreferrer">AMPF</a>
+    <a href="https://tech.ai.gatech.edu/techai" target="_blank" rel="noopener noreferrer">Tech AI</a>
+  </div>
+</section>

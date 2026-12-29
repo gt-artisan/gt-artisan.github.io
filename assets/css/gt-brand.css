@@ -533,8 +533,7 @@ h3.gt-unit-subtitle {
   h2,
   h3,
   .sh-eyebrow,
-  .sh-plabel,
-  .sh-group-label {
+  .sh-plabel {
     break-after: avoid;
   }
 

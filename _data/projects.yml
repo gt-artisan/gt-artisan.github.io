@@ -1,9 +1,11 @@
 # _data/projects.yml
-# Used by both the homepage and /projects/.
+# Every project is listed on /projects/.
 #   featured: true  -> the lead project: a navy card across the row, on both pages
+#   home: true      -> also shown on the homepage (three plus the lead project fill the row)
 #   group: participating -> listed under "Participating projects"
 
 - name: "Nexus"
+  home: true
   featured: true
   summary: "A very large AI supercomputing resource for open science, built and operated by Georgia Tech and the University of Illinois Urbana-Champaign. It gives researchers an integrated environment for moving from interactive development to large-scale workloads."
   links:
@@ -12,6 +14,7 @@
     - { label: "Portal", url: "https://portal.nexus.gatech.edu/" }
 
 - name: "Cybershuttle"
+  home: true
   summary: "Connects researchers, applications, data, and workflows across local, cloud, and HPC resources, using familiar tools."
   links:
     - { label: "Website", url: "https://cybershuttle.org/" }
@@ -19,6 +22,7 @@
     - { label: "AI4Science Foundry", url: "https://github.com/cyber-shuttle/cybershuttle-ai4science-foundry" }
 
 - name: "AI2Science"
+  home: true
   summary: "A research program on what foundation models actually learn about science, and how that structure can be tested and turned into scientific claims."
   links:
     - { label: "Website", url: "https://ai2science.github.io" }
@@ -30,6 +34,7 @@
     - { label: "GitHub", url: "https://github.com/apache/airavata-custos" }
 
 - name: "VizFold"
+  home: true
   summary: "Makes AlphaFold and similar protein-folding models interpretable, with interactive exploration in the browser. Funded under an NSF NAIRR EAGER award."
   links:
     - { label: "Website", url: "https://vizfold.github.io/" }
