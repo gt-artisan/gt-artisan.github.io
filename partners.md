@@ -1,17 +1,15 @@
 ---
 layout: default
 title: "Partners — ARTISAN"
+heading: "Partners"
+lede: "ARTISAN works across government, industry, and the research community to build shared capabilities for AI-driven scientific discovery."
 permalink: /partners/
 ---
 
-# Partners
-
-<p class="partners-intro">ARTISAN works across government, industry, and the research community to build shared capabilities for AI-driven scientific discovery.</p>
-
-<section class="partners-page-group" id="funding-support">
+<section class="page-section" id="funding-support">
   <h2>Funding &amp; Support</h2>
   <p>Organizations supporting the research, infrastructure, and community that make ARTISAN possible.</p>
-  <div class="partner-logo-grid partner-logo-grid-page" aria-label="Funding and support organizations">
+  <div class="partner-logo-grid" aria-label="Funding and support organizations">
     <a class="partner-logo partner-logo-nsf" href="https://www.nsf.gov/" target="_blank" rel="noopener noreferrer" aria-label="U.S. National Science Foundation">
       <img src="/assets/images/partners/nsf.png" alt="U.S. National Science Foundation logo">
     </a>
@@ -24,10 +22,10 @@ permalink: /partners/
   </div>
 </section>
 
-<section class="partners-page-group" id="industry-partners">
+<section class="page-section" id="industry-partners">
   <h2>Industry Partners</h2>
   <p>Technology and industry collaborators helping translate emerging ideas into practical research capabilities.</p>
-  <div class="partner-logo-grid partner-logo-grid-page" aria-label="Industry partner organizations">
+  <div class="partner-logo-grid" aria-label="Industry partner organizations">
     <a class="partner-logo partner-logo-wide" href="https://www.google.com/" target="_blank" rel="noopener noreferrer" aria-label="Google">
       <img src="/assets/images/partners/google.png" alt="Google logo">
     </a>
@@ -37,10 +35,10 @@ permalink: /partners/
   </div>
 </section>
 
-<section class="partners-page-group" id="research-collaborators">
+<section class="page-section" id="research-collaborators">
   <h2>Research Collaborators</h2>
   <p>Universities, laboratories, and research organizations working with ARTISAN across disciplines.</p>
-  <div class="partner-logo-grid partner-logo-grid-page" aria-label="Research collaborator organizations">
+  <div class="partner-logo-grid" aria-label="Research collaborator organizations">
     <a class="partner-logo partner-logo-wide" href="https://illinois.edu/" target="_blank" rel="noopener noreferrer" aria-label="University of Illinois Urbana-Champaign">
       <img src="/assets/images/partners/uiuc.svg" alt="University of Illinois Urbana-Champaign logo">
     </a>

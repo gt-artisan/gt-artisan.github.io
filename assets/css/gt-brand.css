@@ -37,12 +37,6 @@
   --gt-muted-text: #4A4F55;
   --gt-border-subtle: #E2DFD0;
 
-  /* Alias legacy tokens in assets/css/style.css to official GT colors */
-  --gt-gold-dark: var(--gt-dark-gold);
-  --gt-ivory: var(--gt-diploma);
-  --ink: var(--gt-body-text);
-  --teal: var(--gt-campanile);
-  --page: var(--gt-white);
   --surface: var(--gt-white);
 
   /* Official Digital Media Typography (Roboto + Roboto Slab only) */
@@ -72,10 +66,8 @@
   color: var(--gt-navy);
 }
 
-/* Override Inter/Manrope declarations in style.css with GT Digital Typography */
-body,
-.site-title-sub,
-.venn-circle small {
+/* GT digital typography */
+body {
   font-family: var(--gt-font-sans);
   color: var(--gt-body-text);
   background-color: var(--gt-white);
@@ -97,10 +89,7 @@ h2 {
 h3,
 h4,
 h5,
-h6,
-.person-profile-portrait,
-.venn-circle > span,
-.venn-center strong {
+h6 {
   font-family: var(--gt-font-sans);
   color: var(--gt-navy);
   letter-spacing: 0;
@@ -157,16 +146,11 @@ svg {
 }
 
 .partner-logo img {
-  max-height: 54px;
+  max-height: 64px;
   max-width: 160px;
   width: auto;
   height: auto;
   object-fit: contain;
-}
-
-.partner-logo-grid-page .partner-logo img {
-  max-height: 68px;
-  max-width: 190px;
 }
 
 /* Mandatory WCAG 2.1 AA Keyboard Focus */
@@ -461,8 +445,7 @@ h3.gt-unit-subtitle {
   .simple-home .sh-why,
   .simple-home .sh-projects > li,
   .simple-home .sh-logos,
-  .project-card,
-  .person-profile {
+  .card {
     break-inside: avoid;
   }
 }

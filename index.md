@@ -3,7 +3,7 @@ layout: default
 title: "ARTISAN — Georgia Tech"
 ---
 
-<div class="simple-home">
+<div class="simple-home gt-container">
 
 <section class="sh-section sh-hero">
   <h1>Where science, AI, and infrastructure come together.</h1>
@@ -40,65 +40,25 @@ title: "ARTISAN — Georgia Tech"
   <p class="sh-eyebrow">Projects</p>
   <h2>What we are building</h2>
   <ul class="sh-projects">
-    <li class="sh-wide">
-      <span class="sh-pname">Nexus</span>
-      <span class="sh-pdesc">A very large AI supercomputing resource for open science, built and operated by Georgia Tech and the University of Illinois Urbana-Champaign. It gives researchers an integrated environment for moving from interactive development to large-scale workloads.</span>
-      <span class="sh-links"><a href="https://nexus.gatech.edu/">nexus.gatech.edu</a><a href="https://docs.nexus.gatech.edu/">Docs</a><a href="https://portal.nexus.gatech.edu/">Portal</a></span>
+    {% for project in site.data.projects %}{% unless project.group == "participating" %}
+    <li{% if project.featured %} class="sh-wide"{% endif %}>
+      <span class="sh-pname">{{ project.name }}</span>
+      <span class="sh-pdesc">{{ project.summary }}</span>
+      {% include project-links.html project=project %}
     </li>
-    <li>
-      <span class="sh-pname">Cybershuttle</span>
-      <span class="sh-pdesc">Connects researchers, applications, data, and workflows across local, cloud, and HPC resources, using familiar tools.</span>
-      <span class="sh-links"><a href="https://cybershuttle.org/">cybershuttle.org</a><a href="https://github.com/cyber-shuttle/cybershuttle-ai4science-foundry">AI4Science Foundry</a></span>
-    </li>
-    <li>
-      <span class="sh-pname">AI2Science</span>
-      <span class="sh-pdesc">A research program on what foundation models actually learn about science, and how that structure can be tested and turned into scientific claims.</span>
-      <span class="sh-links"><a href="https://ai2science.github.io">ai2science.github.io</a></span>
-    </li>
-    <li>
-      <span class="sh-pname">Custos</span>
-      <span class="sh-pdesc">Open-source security for science gateways: federated login through CILogon, secure credential management, groups and sharing, and audit logs.</span>
-      <span class="sh-links"><a href="https://airavata.apache.org/custos/">Apache Custos</a></span>
-    </li>
-    <li>
-      <span class="sh-pname">VizFold</span>
-      <span class="sh-pdesc">Makes AlphaFold and similar protein-folding models interpretable, with interactive exploration in the browser. Funded under an NSF NAIRR EAGER award.</span>
-      <span class="sh-links"><a href="https://vizfold.github.io">vizfold.github.io</a></span>
-    </li>
-    <li>
-      <span class="sh-pname">SciGaP</span>
-      <span class="sh-pdesc">Hosted services for science gateways, including user management, workflow execution, and experiment archiving. Built on Apache Airavata.</span>
-      <span class="sh-links"><a href="https://scigap.org/">scigap.org</a></span>
-    </li>
-    <li>
-      <span class="sh-pname">SMILES</span>
-      <span class="sh-pdesc">Dense lattices of fluorescent dyes that avoid self-quenching, giving programmable, very bright emission.</span>
-      <span class="sh-links"><a href="https://js2.smiles.scigap.org/">Project site</a></span>
-    </li>
-    <li>
-      <span class="sh-pname">AMOS Gateway</span>
-      <span class="sh-pdesc">Free access to state-of-the-art software for atomic, molecular, and optical science, through a coordinated international platform.</span>
-      <span class="sh-links"><a href="https://amos-gateway.org/">amos-gateway.org</a></span>
-    </li>
-    <li>
-      <span class="sh-pname">Plasma VLab</span>
-      <span class="sh-pdesc">Virtual laboratory resources for plasma research, with computing access to the Gkeyll code.</span>
-      <span class="sh-links"><a href="https://vlab.plasmascience.scigap.org/">Project site</a></span>
-    </li>
+    {% endunless %}{% endfor %}
   </ul>
   <div class="sh-project-group">
     <p class="sh-plabel">Participating projects</p>
     <ul class="sh-projects sh-projects-secondary">
+      {% assign participating = site.data.projects | where: "group", "participating" %}
+      {% for project in participating %}
       <li>
-        <span class="sh-pname">DARPA NODES</span>
-        <span class="sh-pdesc">ARTISAN participates in DARPA&rsquo;s Network of Optimal Dynamic Energy Signatures program, advancing biophysics-informed deep learning to predict protein function from dynamic signatures.</span>
-        <span class="sh-links"><a href="https://www.darpa.mil/research/programs/nodes">DARPA NODES</a></span>
+      <span class="sh-pname">{{ project.name }}</span>
+      <span class="sh-pdesc">{{ project.summary }}</span>
+      {% include project-links.html project=project %}
       </li>
-      <li>
-        <span class="sh-pname">AMPF AI Projects</span>
-        <span class="sh-pdesc">ARTISAN contributes cyberinfrastructure expertise to projects with Georgia Tech&rsquo;s Advanced Manufacturing Pilot Facility, supporting intelligent manufacturing, digital twins, and the path from research prototypes to production-scale systems.</span>
-        <span class="sh-links"><a href="https://ampf.research.gatech.edu/artificial-intelligence-manufacturing-pilot-environment-themes">AMPF project themes</a></span>
-      </li>
+      {% endfor %}
     </ul>
   </div>
   <p class="sh-note"><a href="{{ '/projects' | relative_url }}">All projects</a></p>

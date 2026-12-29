@@ -1,12 +1,11 @@
 ---
 layout: default
 title: "Publications — ARTISAN"
+heading: "Publications"
 permalink: /publications/
 ---
 
-<div class="simple-pubs">
-
-<h1>Publications</h1>
+<div class="pub-list">
 
 {% assign pubs = site.data.publications %}
 {% if pubs and pubs.size > 0 %}
@@ -14,6 +13,7 @@ permalink: /publications/
   {% assign years = pubs_sorted | map: "year" | uniq %}
 
   {% for y in years %}
+  <section class="page-section">
   <h2>{{ y }}</h2>
   <ul class="pub-items">
     {% for p in pubs_sorted %}
@@ -41,6 +41,7 @@ permalink: /publications/
       {% endif %}
     {% endfor %}
   </ul>
+  </section>
   {% endfor %}
 
 {% else %}

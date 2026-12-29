@@ -14,14 +14,20 @@
 
     {% seo title=false %}
   </head>
-  <body{% if page.url == "/" %} class="home-page"{% elsif page.url == "/research/" %} class="research-page"{% endif %}>
+  <body{% if page.url == "/" %} class="home-page"{% endif %}>
     {% include gt-header.html %}
 
     <main id="content" role="main">
       {% if page.url == "/" %}
         {{ content }}
       {% else %}
-        <div class="page-wrap">
+        <div class="gt-container page-wrap">
+          {% if page.heading %}
+          <header class="page-header">
+            <h1>{{ page.heading }}</h1>
+            {% if page.lede %}<p>{{ page.lede }}</p>{% endif %}
+          </header>
+          {% endif %}
           {{ content }}
         </div>
       {% endif %}

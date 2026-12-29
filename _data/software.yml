@@ -5,7 +5,7 @@
 
 - name: "Apache Custos"
   desc: "Open-source identity and access management for science gateways and research apps (OAuth2/OIDC, groups/roles, fine-grained authorization)."
-  url: "https://github.com/apache/custos"
+  url: "https://github.com/apache/airavata-custos"
 
 - name: "Airavata MFT"
   desc: "High-performance, secure, multi-protocol data movement service for HPC, cloud, and gateways."
