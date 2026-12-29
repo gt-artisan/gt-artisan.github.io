@@ -202,10 +202,8 @@ svg {
 
 /* Tier 1: Official Gold Brand Bar (Primary One-Line GT Logo only) */
 .gt-top-bar {
-  background: var(--gt-gradient-gold);
-  color: var(--gt-black);
-  border-bottom: 1px solid var(--gt-dark-gold);
-  padding: 0.5rem 0;
+  background: linear-gradient(to right, #8F713D, #B39051); /* same bar as cc.gatech.edu; dark enough at the left for the white logo */
+  padding: 12px 0;
 }
 
 .gt-top-bar__inner {
@@ -218,20 +216,17 @@ svg {
   display: inline-flex;
   align-items: center;
   text-decoration: none;
-  color: var(--gt-black);
-  padding: 0.2rem 0;
-  margin-left: -7px; /* the logo file has blank space on its left */
 }
 
 .gt-logo-link img {
-  height: 34px;
+  height: 32px;
   width: auto;
   display: block;
 }
 
-/* Render white SVG lockup in pure black (#000000) on Gold Gradient per GT Brand Guide */
-.gt-logo-link img[src$="white.svg"] {
-  filter: brightness(0);
+@media (min-width: 768px) {
+  .gt-top-bar { padding: 16px 0; }
+  .gt-logo-link img { height: 42px; }
 }
 
 /* Tier 2: Unit Header (H2 Site Title + H3 Slogan per GT Website DEV NOTE) */
@@ -513,7 +508,7 @@ h3.gt-unit-subtitle {
 /* Windows high contrast turns backgrounds black, which would hide most logos; keep their tiles white */
 @media (forced-colors: active) {
   .gt-top-bar {
-    forced-color-adjust: none; /* the logo is black, so keep its gold bar */
+    forced-color-adjust: none; /* the logo is white, so keep its gold bar */
   }
 
   .sh-logo,

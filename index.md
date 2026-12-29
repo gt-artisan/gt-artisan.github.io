@@ -224,19 +224,8 @@ title: "ARTISAN — Georgia Tech"
     </div>
 
     <div class="sh-contact-people">
-      <p class="sh-plabel">Or a member of the team</p>
-      <ul class="sh-names">
-        {% assign contact_sci = site.data.people | sort: "display_order" | where: "people_group", "resident-scientists" %}
-        {% for p in contact_sci %}
-        {% unless p.name == "David Chamberlin" %}
-        <li>
-          <b>{% if p.email and p.email != "" %}<a href="mailto:{{ p.email }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</b>
-          {{ p.title }}{% if p.research_focus and p.research_focus != "" %}<br>{{ p.research_focus }}{% endif %}
-        </li>
-        {% endunless %}
-        {% endfor %}
-      </ul>
-      <p class="sh-note"><a href="{{ '/people' | relative_url }}">Everyone at the center</a></p>
+      <p class="sh-plabel">Or reach out directly</p>
+      <p>Contact the Center Director, <a href="{{ '/people/' | relative_url }}#suresh-marru">Suresh Marru</a>, or look through the <a href="{{ '/people/' | relative_url }}">individual team profiles</a> for a specific contact.</p>
     </div>
   </div>
 </section>

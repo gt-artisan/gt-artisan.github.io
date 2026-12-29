@@ -333,10 +333,6 @@ img { display: block; }
 .simple-home .sh-email { font-size: clamp(1.15rem, 2.4vw, 1.4rem); font-weight: 700; text-decoration-color: var(--gt-buzz); overflow-wrap: anywhere; }
 .simple-home .sh-contact-main .sh-email:hover { color: var(--gold-on-navy); }
 /* At most two names to a row, and one where two would be squeezed */
-.simple-home .sh-contact-people .sh-names { grid-template-columns: repeat(auto-fit, minmax(min(100%, max(12rem, 50% - 11px)), 1fr)); }
-.simple-home .sh-contact-people .sh-note { margin-top: 18px; }
-.simple-home .sh-contact-people .sh-names b a { color: var(--gt-navy); text-decoration: none; }
-.simple-home .sh-contact-people .sh-names b a:hover { text-decoration: underline; }
 @media (min-width: 992px) {
   .simple-home .sh-contact { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .simple-home .sh-contact-people { padding-top: 23px; } /* lines its label up with the one inside the card */
