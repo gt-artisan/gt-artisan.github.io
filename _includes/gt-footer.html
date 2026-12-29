@@ -1,0 +1,41 @@
+<!-- _includes/gt-footer.html -->
+<footer role="contentinfo">
+  <!-- Mandatory Georgia Tech Institute Global Footer -->
+  <div class="gt-global-footer">
+    <div class="gt-container">
+      <div class="gt-global-footer__grid">
+        <div>
+          <h3>Georgia Institute of Technology</h3>
+          <p>
+            North Avenue<br>
+            Atlanta, GA 30332<br>
+            <a href="tel:+14048942000">+1 404.894.2000</a><br>
+            <a href="https://map.gatech.edu/">Campus Map</a>
+          </p>
+        </div>
+
+        <div>
+          <h3>General</h3>
+          <ul>
+            {% for link in site.data.gt_footer.general %}
+              <li><a href="{{ link.url }}">{{ link.title }}</a></li>
+            {% endfor %}
+          </ul>
+        </div>
+
+        <div>
+          <h3>Legal &amp; Compliance</h3>
+          <ul>
+            {% for link in site.data.gt_footer.legal %}
+              <li><a href="{{ link.url }}">{{ link.title }}</a></li>
+            {% endfor %}
+          </ul>
+        </div>
+      </div>
+
+      <div class="gt-global-footer__bottom">
+        <span>&copy; {{ 'now' | date: "%Y" }} Georgia Institute of Technology</span>
+      </div>
+    </div>
+  </div>
+</footer>

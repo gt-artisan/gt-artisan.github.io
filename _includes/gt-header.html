@@ -1,0 +1,60 @@
+<!-- _includes/gt-header.html -->
+<a class="gt-skip-link" href="#content">Skip to main content</a>
+
+<header role="banner">
+  <!-- Tier 1: Official Gold Brand Bar (Primary One-Line GT Logo ONLY) -->
+  <div class="gt-top-bar">
+    <div class="gt-container gt-top-bar__inner">
+      <a class="gt-logo-link" href="https://www.gatech.edu/" aria-label="Georgia Institute of Technology">
+        <img src="{{ '/assets/images/brand/gt-oneline-white.svg' | relative_url }}"
+             alt="Georgia Tech" />
+      </a>
+    </div>
+  </div>
+
+  <!-- Tier 2: Unit Title (H2), Parent-Unit Slogan (H3), & Primary Navigation -->
+  <div class="gt-unit-header">
+    <div class="gt-container">
+      <div class="gt-unit-identity">
+        <h2 class="gt-unit-title">
+          <a href="{{ '/' | relative_url }}">
+            Center for Artificial Intelligence in Science and Engineering (ARTISAN)
+          </a>
+        </h2>
+        <h3 class="gt-unit-subtitle">
+          A joint Center between the College of Computing and the Institute for Data Engineering and Science
+        </h3>
+      </div>
+
+      <nav class="gt-nav" aria-label="Primary Navigation">
+        <ul class="gt-nav__list">
+          {% for item in site.nav %}
+            {% assign current_clean = page.url | remove: "index.html" %}
+            {% assign item_slash = item.href | append: "/" %}
+            {% if item.href == "/" %}
+              {% if page.url == "/" %}{% assign is_active = true %}{% else %}{% assign is_active = false %}{% endif %}
+            {% elsif current_clean == item.href or current_clean == item_slash %}
+              {% assign is_active = true %}
+            {% else %}
+              {% assign is_active = false %}
+            {% endif %}
+
+            {% if page.url == "/" and item.href contains "/#" %}
+              {% assign resolved_href = item.href | remove_first: "/" %}
+            {% else %}
+              {% assign resolved_href = item.href | relative_url %}
+            {% endif %}
+
+            <li>
+              <a class="gt-nav__link"
+                 href="{{ resolved_href }}"
+                 {% if is_active %}aria-current="page"{% endif %}>
+                {{ item.label }}
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>

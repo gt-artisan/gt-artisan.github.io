@@ -1,37 +1,32 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  
-  <title>{{ page.title | default: site.title }}</title>
-  
-  <meta name="theme-color" content="#003057"/>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if page.title and page.title != site.title %}{{ page.title }} | {% endif %}{{ site.title | default: "ARTISAN — Georgia Tech" }}</title>
+    <link rel="icon" href="{{ '/assets/images/brand/favicon.ico' | relative_url }}">
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet"/>
-  
-  <!-- Styles -->
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=20260928-47"/>
-  
-  {% seo %}
-</head>
-<body{% if page.url == "/" %} class="home-page"{% elsif page.url == "/research/" %} class="research-page"{% endif %}>
-  <a href="#content" class="skip-link">Skip to main content</a>
-  {% include header.html %}
-  
-  <main id="content" role="main">
-    {% if page.url == "/" %}
-      {{ content }}
-    {% else %}
-      <div class="page-wrap">
+    <!-- 1. Existing site component & layout styles -->
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+
+    <!-- 2. Official Georgia Tech fonts & brand overrides -->
+    {% include gt-head-fonts.html %}
+
+    {% seo title=false %}
+  </head>
+  <body{% if page.url == "/" %} class="home-page"{% elsif page.url == "/research/" %} class="research-page"{% endif %}>
+    {% include gt-header.html %}
+
+    <main id="content" role="main">
+      {% if page.url == "/" %}
         {{ content }}
-      </div>
-    {% endif %}
-  </main>
-  
-  {% include footer.html %}
-</body>
+      {% else %}
+        <div class="page-wrap">
+          {{ content }}
+        </div>
+      {% endif %}
+    </main>
+
+    {% include gt-footer.html %}
+  </body>
 </html>

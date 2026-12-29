@@ -7,9 +7,11 @@ plugins:
   - jekyll-seo-tag
 
 nav:
-  - { label: "Projects",      href: "/#projects" }
-  - { label: "Software",      href: "/#software" }
-  - { label: "Collaboration", href: "/#collaboration" }
-  - { label: "People",        href: "/#people" }
-  - { label: "Partners",      href: "/#partners" }
-  - { label: "Publications",  href: "/publications" }
+  - { label: "Home",                href: "/" }
+  - { label: "Research",            href: "/research/" }
+  - { label: "Projects",            href: "/projects/" }
+  - { label: "Scientific Software", href: "/scientific-software/" }
+  - { label: "Publications",        href: "/publications/" }
+  - { label: "People",              href: "/people/" }
+  - { label: "Partners",            href: "/partners/" }
+  - { label: "Collaborate",         href: "/#contact" }

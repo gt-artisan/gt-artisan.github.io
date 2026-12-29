@@ -1,0 +1,28 @@
+# _data/gt_footer.yml
+general:
+  - title: "Directory"
+    url: "https://directory.gatech.edu/"
+  - title: "Employment"
+    url: "https://hr.gatech.edu/careers"
+  - title: "Emergency Information"
+    url: "https://www.gatech.edu/emergency"
+
+legal:
+  - title: "Nondiscrimination and Anti-Harassment Policy"
+    url: "https://policylibrary.gatech.edu/nondiscrimination-and-anti-harassment-policy"
+  - title: "Legal & Privacy Information"
+    url: "https://www.gatech.edu/legal"
+  - title: "Human Trafficking Notice"
+    url: "https://gbi.georgia.gov/human-trafficking-notice"
+  - title: "Title IX/Sexual Misconduct Reporting"
+    url: "https://titleix.gatech.edu/"
+  - title: "Hazing Public Disclosures"
+    url: "https://osi.gatech.edu/hazing-conduct-history"
+  - title: "Accessibility"
+    url: "https://www.gatech.edu/accessibility"
+  - title: "Accountability"
+    url: "https://www.gatech.edu/accountability"
+  - title: "Accreditation"
+    url: "https://www.gatech.edu/accreditation"
+  - title: "Report Free Speech and Censorship Concern"
+    url: "https://provost.gatech.edu/academic-freedom-and-freedom-expression"

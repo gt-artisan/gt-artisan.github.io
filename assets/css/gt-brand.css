@@ -1,0 +1,402 @@
+/* assets/css/gt-brand.css
+ * Official Georgia Tech Digital Brand Foundation & style.css Harmonization
+ * Refs:
+ *   - https://brand.gatech.edu/our-look/colors
+ *   - https://brand.gatech.edu/our-look/typography
+ *   - https://brand.gatech.edu/our-look/websites/header
+ */
+
+:root {
+  /* Core Colors (White & Gold lead; Navy supports for contrast) */
+  --gt-gold: #B39051;
+  --gt-white: #FFFFFF;
+  --gt-navy: #051E39;
+  --gt-dark-gold: #8F713D; /* Accessible gold text on white; requires font-weight >= 500 */
+
+  /* Secondary Colors */
+  --gt-diploma: #F9F6E5;
+  --gt-buzz: #EAAA00;
+
+  /* Accent Colors (Use sparingly: max 10% of overall layout) */
+  --gt-campanile: #048A81;
+  --gt-whistle: #660064;
+  --gt-burdell: #BBE6F2;
+  --gt-azalea: #D90368;
+  --gt-tech-lawn: #066034;
+
+  /* Official Brand Gradients
+   * Light Gold (#DEBD88), Medium Navy (#003D69), and Bright Blue (#004C97)
+   * are reserved strictly for use within these gradients.
+   */
+  --gt-gradient-gold: linear-gradient(to right, #8F713D, #B39051, #DEBD88, #8F713D);
+  --gt-gradient-navy: linear-gradient(to right, #051E39, #003D69, #004C97, #051E39);
+
+  /* Text & Border Neutrals */
+  --gt-black: #000000; /* Pure black required for WCAG AA across Gold Gradient */
+  --gt-body-text: #1A1A1A;
+  --gt-muted-text: #4A4F55;
+  --gt-border-subtle: #E2DFD0;
+
+  /* Alias legacy tokens in assets/css/style.css to official GT colors */
+  --gt-gold-dark: var(--gt-dark-gold);
+  --gt-ivory: var(--gt-diploma);
+  --ink: var(--gt-body-text);
+  --teal: var(--gt-campanile);
+  --page: var(--gt-white);
+  --surface: var(--gt-white);
+
+  /* Official Digital Media Typography (Roboto + Roboto Slab only) */
+  --gt-font-sans: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+  --gt-font-slab: 'Roboto Slab', Georgia, serif;
+}
+
+/* Harmonize .simple-home tokens & homepage background (White & Gold leading) */
+.home-page,
+.home-page main {
+  background: var(--gt-white);
+}
+
+.simple-home {
+  --sh-fg: var(--gt-body-text);
+  --sh-muted: var(--gt-muted-text);
+  --sh-accent: var(--gt-navy);
+  --sh-gold: var(--gt-dark-gold);
+  --sh-cross: var(--gt-dark-gold);
+  --sh-scale: var(--gt-campanile);
+}
+
+/* Override Inter/Manrope declarations in style.css with GT Digital Typography */
+body,
+.site-title-sub,
+.venn-circle small {
+  font-family: var(--gt-font-sans);
+  color: var(--gt-body-text);
+  background-color: var(--gt-white);
+}
+
+h1,
+h2 {
+  font-family: var(--gt-font-slab);
+  color: var(--gt-navy);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.simple-home h1 {
+  font-family: var(--gt-font-slab);
+  letter-spacing: -0.02em;
+}
+
+h3,
+h4,
+h5,
+h6,
+.person-profile-portrait,
+.venn-circle > span,
+.venn-center strong {
+  font-family: var(--gt-font-sans);
+  color: var(--gt-navy);
+  letter-spacing: 0;
+}
+
+/* Pullquotes: explicitly assigned to Roboto Slab in GT Typography Guide */
+blockquote {
+  margin: 1.75rem 0;
+  padding: 1rem 1.5rem;
+  border-left: 4px solid var(--gt-gold);
+  background-color: var(--gt-diploma);
+  font-family: var(--gt-font-slab);
+  font-size: 1.1rem;
+  color: var(--gt-navy);
+}
+
+/* Brand Rule: Dark Gold text on white MUST use font-weight 500 or higher */
+.gt-eyebrow,
+.gt-text-dark-gold,
+.simple-home .sh-eyebrow,
+.simple-home .sh-plabel {
+  color: var(--gt-dark-gold);
+  font-weight: 700;
+}
+
+/* Scope prose link styling with :where() so buttons, pills, and cards in style.css are untouched */
+:where(main p > a:not([class]), main li > a:not([class])) {
+  color: var(--gt-navy);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: var(--gt-dark-gold);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.18em;
+}
+
+:where(main p > a:not([class]), main li > a:not([class])):hover {
+  color: var(--gt-dark-gold);
+  text-decoration-color: var(--gt-navy);
+}
+
+/* Defensive image & partner logo bounds across browsers and PDF printouts */
+img,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.simple-home .sh-logo img {
+  max-width: 112px;
+  max-height: 44px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.partner-logo img {
+  max-height: 54px;
+  max-width: 160px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.partner-logo-grid-page .partner-logo img {
+  max-height: 68px;
+  max-width: 190px;
+}
+
+/* Mandatory WCAG 2.1 AA Keyboard Focus */
+:focus-visible {
+  outline: 3px solid var(--gt-buzz);
+  outline-offset: 2px;
+}
+
+/* WCAG Skip Link */
+.gt-skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 1000;
+  background: var(--gt-navy);
+  color: var(--gt-white);
+  padding: 0.75rem 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.gt-skip-link:focus {
+  position: fixed;
+  left: 0.75rem;
+  top: 0.75rem;
+  color: var(--gt-white);
+}
+
+/* Official Bootstrap 4 Responsive Container Grid (30px gutter = 15px side padding) */
+.gt-container {
+  width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media (min-width: 576px) {
+  .gt-container { max-width: 540px; }
+}
+
+@media (min-width: 768px) {
+  .gt-container { max-width: 720px; }
+}
+
+@media (min-width: 992px) {
+  .gt-container { max-width: 960px; }
+}
+
+@media (min-width: 1200px) {
+  .gt-container { max-width: 1140px; }
+}
+
+/* Tier 1: Official Gold Brand Bar (Primary One-Line GT Logo only) */
+.gt-top-bar {
+  background: var(--gt-gradient-gold);
+  color: var(--gt-black);
+  border-bottom: 1px solid var(--gt-dark-gold);
+  padding: 0.5rem 0;
+}
+
+.gt-top-bar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gt-logo-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--gt-black);
+  padding: 0.2rem 0;
+}
+
+.gt-logo-link img {
+  height: 34px;
+  width: auto;
+  display: block;
+}
+
+/* Render white SVG lockup in pure black (#000000) on Gold Gradient per GT Brand Guide */
+.gt-logo-link img[src$="white.svg"] {
+  filter: brightness(0);
+}
+
+/* Tier 2: Unit Header (H2 Site Title + H3 Slogan per GT Website DEV NOTE) */
+.gt-unit-header {
+  background-color: var(--gt-white);
+  border-bottom: 3px solid var(--gt-gold);
+  padding: 1rem 0 0;
+}
+
+.gt-unit-identity {
+  margin-bottom: 0.85rem;
+}
+
+h2.gt-unit-title {
+  font-family: var(--gt-font-slab);
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+h2.gt-unit-title a {
+  color: var(--gt-navy);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+h2.gt-unit-title a:hover {
+  color: var(--gt-dark-gold);
+}
+
+h3.gt-unit-subtitle {
+  font-family: var(--gt-font-sans);
+  font-size: 0.925rem;
+  font-weight: 400;
+  color: var(--gt-muted-text);
+  margin: 0.25rem 0 0;
+}
+
+/* Primary Navigation */
+.gt-nav {
+  border-top: 1px solid var(--gt-border-subtle);
+}
+
+.gt-nav__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.35rem;
+}
+
+.gt-nav__link {
+  display: inline-block;
+  padding: 0.75rem 0.15rem;
+  font-family: var(--gt-font-sans);
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: var(--gt-navy);
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}
+
+.gt-nav__link:hover,
+.gt-nav__link[aria-current="page"] {
+  border-bottom-color: var(--gt-buzz);
+  color: var(--gt-navy);
+  font-weight: 700;
+}
+
+/* Mandatory GT Global Footer (Core Navy #051E39) */
+.gt-global-footer {
+  background-color: var(--gt-navy);
+  border-top: 4px solid var(--gt-gold);
+  color: var(--gt-white);
+  margin-top: 4rem;
+  padding: 2.5rem 0 2rem;
+  font-size: 0.875rem;
+}
+
+
+.gt-global-footer__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.gt-global-footer h2,
+.gt-global-footer h3 {
+  color: var(--gt-gold);
+  font-family: var(--gt-font-sans);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.75rem;
+}
+
+.gt-global-footer p {
+  margin: 0;
+  color: var(--gt-white);
+}
+
+.gt-global-footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.gt-global-footer li {
+  margin-bottom: 0.4rem;
+}
+
+.gt-global-footer a {
+  color: var(--gt-white);
+  font-weight: 400;
+  text-decoration: none;
+}
+
+.gt-global-footer a:hover {
+  color: var(--gt-gold);
+  text-decoration: underline;
+  text-decoration-color: var(--gt-gold);
+}
+
+.gt-global-footer__bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  color: var(--gt-diploma);
+}
+
+/* Print / PDF Export Protection */
+@media print {
+  .gt-top-bar,
+  .gt-global-footer,
+  .simple-home .sh-logo.sh-logo-dark {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .simple-home .sh-why,
+  .simple-home .sh-projects > li,
+  .simple-home .sh-logos,
+  .project-card,
+  .person-profile {
+    break-inside: avoid;
+  }
+}
