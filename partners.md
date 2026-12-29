@@ -6,7 +6,7 @@ lede: "ARTISAN works across government, industry, and the research community to 
 permalink: /partners/
 ---
 
-<section class="page-section" id="funding-support">
+<section class="page-section partner-group" id="funding-support">
   <h2>Funding &amp; Support</h2>
   <p>Organizations supporting the research, infrastructure, and community that make ARTISAN possible.</p>
   <div class="partner-logo-grid" aria-label="Funding and support organizations">
@@ -22,7 +22,7 @@ permalink: /partners/
   </div>
 </section>
 
-<section class="page-section" id="industry-partners">
+<section class="page-section partner-group" id="industry-partners">
   <h2>Industry Partners</h2>
   <p>Technology and industry collaborators helping translate emerging ideas into practical research capabilities.</p>
   <div class="partner-logo-grid" aria-label="Industry partner organizations">
@@ -35,7 +35,7 @@ permalink: /partners/
   </div>
 </section>
 
-<section class="page-section" id="research-collaborators">
+<section class="page-section partner-group" id="research-collaborators">
   <h2>Research Collaborators</h2>
   <p>Universities, laboratories, and research organizations working with ARTISAN across disciplines.</p>
   <div class="partner-logo-grid" aria-label="Research collaborator organizations">
@@ -57,8 +57,8 @@ permalink: /partners/
     <a class="partner-logo partner-logo-wide partner-logo-dark" href="https://www.ucla.edu/" target="_blank" rel="noopener noreferrer" aria-label="UCLA">
       <img src="/assets/images/partners/ucla.svg" alt="UCLA logo">
     </a>
-    <a class="partner-logo partner-logo-dark" href="https://www.harvard.edu/" target="_blank" rel="noopener noreferrer" aria-label="Harvard University">
-      <img src="/assets/images/partners/harvard.svg" alt="Harvard University logo">
+    <a class="partner-logo" href="https://www.harvard.edu/" target="_blank" rel="noopener noreferrer" aria-label="Harvard University">
+      <img src="/assets/images/partners/harvard-dark.svg" alt="Harvard University logo">
     </a>
   </div>
 </section>

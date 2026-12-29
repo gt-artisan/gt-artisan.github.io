@@ -1,6 +1,6 @@
 # _data/projects.yml
 # Used by both the homepage and /projects/.
-#   featured: true  -> full-width entry on the homepage
+#   featured: true  -> the lead project: a navy card across the row, on both pages
 #   group: participating -> listed under "Participating projects"
 
 - name: "Nexus"

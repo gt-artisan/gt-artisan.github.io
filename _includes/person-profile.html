@@ -1,16 +1,20 @@
-<article class="card person-profile">
-  <h3>{{ person.name }}</h3>
-  <p class="person-profile-title">{{ person.title }}</p>
-  <div class="person-profile-links">
-    {% if person.profile %}<a href="{{ person.profile }}" target="_blank" rel="noopener noreferrer">Profile</a>{% endif %}
-    {% if person.website %}<a href="{{ person.website }}" target="_blank" rel="noopener noreferrer">Website</a>{% endif %}
-    {% if person.scholar %}<a href="{{ person.scholar }}" target="_blank" rel="noopener noreferrer">Scholar</a>{% endif %}
-    {% if person.linkedin %}<a href="{{ person.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>{% endif %}
-    {% if person.github %}<a href="{{ person.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>{% endif %}
+<article class="person-profile">
+  <div>
+    <h3>{{ person.name }}</h3>
+    <p class="person-profile-title">{{ person.title }}</p>
+    <div class="person-profile-links">
+      {% if person.profile and person.profile != "" %}<a href="{{ person.profile }}" target="_blank" rel="noopener noreferrer">Profile</a>{% endif %}
+      {% if person.website and person.website != "" %}<a href="{{ person.website }}" target="_blank" rel="noopener noreferrer">Website</a>{% endif %}
+      {% if person.scholar and person.scholar != "" %}<a href="{{ person.scholar }}" target="_blank" rel="noopener noreferrer">Scholar</a>{% endif %}
+      {% if person.linkedin and person.linkedin != "" %}<a href="{{ person.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>{% endif %}
+      {% if person.github and person.github != "" %}<a href="{{ person.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>{% endif %}
+    </div>
   </div>
-  <p class="person-profile-focus"><strong>Research focus</strong> {{ person.research_focus }}</p>
-  <p class="person-profile-bio">{{ person.short_bio }}</p>
-  <div class="person-profile-projects" aria-label="Projects">
-    {% for project in person.projects %}<span>{{ project }}</span>{% endfor %}
+  <div>
+    {% if person.research_focus and person.research_focus != "" %}<p class="person-profile-focus"><strong>Research focus</strong> {{ person.research_focus }}</p>{% endif %}
+    {% if person.short_bio and person.short_bio != "" %}<p class="person-profile-bio">{{ person.short_bio }}</p>{% endif %}
+    {% if person.projects.size > 0 %}<div class="person-profile-projects" aria-label="Projects">
+      {% for project in person.projects %}<span>{{ project }}</span>{% endfor %}
+    </div>{% endif %}
   </div>
 </article>

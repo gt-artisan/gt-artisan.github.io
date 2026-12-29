@@ -37,7 +37,8 @@
   --gt-muted-text: #4A4F55;
   --gt-border-subtle: #E2DFD0;
 
-  --surface: var(--gt-white);
+  /* Content width, including 15px of padding on each side; set per breakpoint below */
+  --container: 100%;
 
   /* Official Digital Media Typography (Roboto + Roboto Slab only) */
   --gt-font-sans: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -53,17 +54,6 @@
 .simple-home {
   --sh-fg: var(--gt-body-text);
   --sh-muted: var(--gt-muted-text);
-  --sh-accent: var(--gt-navy);
-  --sh-gold: var(--gt-dark-gold);
-  --sh-cross: var(--gt-dark-gold);
-  --sh-scale: var(--gt-campanile);
-}
-
-/* Campanile text on white is 4.24:1, below WCAG AA; keep it for the bar only */
-.simple-home .sh-accent-scale,
-.simple-home .sh-why-scale .sh-why-kicker,
-.simple-home .sh-why-scale h2 {
-  color: var(--gt-navy);
 }
 
 /* GT digital typography */
@@ -106,27 +96,19 @@ blockquote {
   color: var(--gt-navy);
 }
 
-/* Brand Rule: Dark Gold text on white MUST use font-weight 500 or higher */
-.gt-eyebrow,
-.gt-text-dark-gold,
-.simple-home .sh-eyebrow,
-.simple-home .sh-plabel {
-  color: var(--gt-dark-gold);
+/* Small gold text needs font-weight 500 or higher */
+.simple-home .sh-eyebrow {
+  color: var(--gold-text);
   font-weight: 700;
 }
 
 /* Scope prose link styling with :where() so buttons, pills, and cards in style.css are untouched */
 :where(main p > a:not([class]), main li > a:not([class])) {
-  color: var(--gt-navy);
   font-weight: 500;
-  text-decoration: underline;
-  text-decoration-color: var(--gt-dark-gold);
   text-decoration-thickness: 2px;
-  text-underline-offset: 0.18em;
 }
 
 :where(main p > a:not([class]), main li > a:not([class])):hover {
-  color: var(--gt-dark-gold);
   text-decoration-color: var(--gt-navy);
 }
 
@@ -138,7 +120,7 @@ svg {
 }
 
 .simple-home .sh-logo img {
-  max-width: 112px;
+  max-width: min(112px, 100%);
   max-height: 44px;
   width: auto;
   height: auto;
@@ -147,10 +129,15 @@ svg {
 
 .partner-logo img {
   max-height: 64px;
-  max-width: 160px;
+  max-width: min(160px, 100%);
   width: auto;
   height: auto;
   object-fit: contain;
+}
+
+/* This seal has thin points, so it looks smaller than the others at the same height */
+.partner-logo-nsf img {
+  max-height: 76px;
 }
 
 /* Mandatory WCAG 2.1 AA Keyboard Focus */
@@ -159,7 +146,10 @@ svg {
   outline-offset: 2px;
 }
 
-/* Navy is invisible on the navy footer, so use Buzz there */
+/* Navy is invisible on navy, so use Buzz there */
+.sh-hero :focus-visible,
+.card-featured :focus-visible,
+.sh-contact-main :focus-visible,
 .gt-global-footer :focus-visible {
   outline-color: var(--gt-buzz);
 }
@@ -187,6 +177,7 @@ svg {
 /* Official Bootstrap 4 Responsive Container Grid (30px gutter = 15px side padding) */
 .gt-container {
   width: 100%;
+  max-width: var(--container);
   padding-right: 15px;
   padding-left: 15px;
   margin-right: auto;
@@ -194,19 +185,19 @@ svg {
 }
 
 @media (min-width: 576px) {
-  .gt-container { max-width: 540px; }
+  :root { --container: 540px; }
 }
 
 @media (min-width: 768px) {
-  .gt-container { max-width: 720px; }
+  :root { --container: 720px; }
 }
 
 @media (min-width: 992px) {
-  .gt-container { max-width: 960px; }
+  :root { --container: 960px; }
 }
 
 @media (min-width: 1200px) {
-  .gt-container { max-width: 1140px; }
+  :root { --container: 1140px; }
 }
 
 /* Tier 1: Official Gold Brand Bar (Primary One-Line GT Logo only) */
@@ -229,6 +220,7 @@ svg {
   text-decoration: none;
   color: var(--gt-black);
   padding: 0.2rem 0;
+  margin-left: -7px; /* the logo file has blank space on its left */
 }
 
 .gt-logo-link img {
@@ -262,6 +254,27 @@ h2.gt-unit-title {
   margin: 0;
 }
 
+/* Smaller screens: a shorter header, so the page itself starts sooner */
+@media (max-width: 991.98px) {
+  .gt-unit-header {
+    padding-top: 0.75rem;
+  }
+
+  .gt-unit-identity {
+    margin-bottom: 0.65rem;
+  }
+
+  h2.gt-unit-title {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  h2.gt-unit-title {
+    font-size: 1.15rem;
+  }
+}
+
 h2.gt-unit-title a {
   color: var(--gt-navy);
   font-weight: 700;
@@ -291,12 +304,12 @@ h3.gt-unit-subtitle {
   padding: 0;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.25rem 1.35rem;
+  gap: 0.25rem 1.65rem;
 }
 
 .gt-nav__link {
   display: inline-block;
-  padding: 0.75rem 0.15rem;
+  padding: 0.75rem 0;
   font-family: var(--gt-font-sans);
   font-weight: 500;
   font-size: 0.95rem;
@@ -309,7 +322,34 @@ h3.gt-unit-subtitle {
 .gt-nav__link[aria-current="page"] {
   border-bottom-color: var(--gt-buzz);
   color: var(--gt-navy);
+}
+
+.gt-nav__link[aria-current="page"] {
   font-weight: 700;
+}
+
+/* The link to the contact section is a button at the end of the row (and in the small-screen menu, below) */
+@media (min-width: 992px) {
+  .gt-nav__list {
+    align-items: center;
+  }
+
+  .gt-nav__list li:has(> [href$="#contact"]) {
+    margin-left: auto;
+  }
+
+  .gt-nav__link[href$="#contact"] {
+    padding: 0.35rem 1rem;
+    border: 1px solid var(--gt-navy);
+    border-radius: 3px;
+    background: var(--gt-navy);
+    color: var(--gt-white);
+  }
+
+  .gt-nav__link[href$="#contact"]:hover {
+    background: var(--gt-white);
+    color: var(--gt-navy);
+  }
 }
 
 .gt-nav:focus {
@@ -364,6 +404,16 @@ h3.gt-unit-subtitle {
   .gt-nav.is-collapsible .gt-nav__link[aria-current="page"] {
     border-left-color: var(--gt-buzz);
   }
+
+  .gt-nav.is-collapsible .gt-nav__link[href$="#contact"] {
+    display: inline-block;
+    margin: 0.5rem 0 0.75rem;
+    padding: 0.6rem 15px;
+    border-left: 0;
+    border-radius: 3px;
+    background: var(--gt-navy);
+    color: var(--gt-white);
+  }
 }
 
 /* Mandatory GT Global Footer (Core Navy #051E39) */
@@ -376,18 +426,44 @@ h3.gt-unit-subtitle {
   font-size: 0.875rem;
 }
 
+/* The homepage ends in a tinted section that runs into the footer */
+.home-page .gt-global-footer {
+  margin-top: 0;
+}
 
+/* Two short lists side by side, with the long legal list below them in two columns where it fits */
 .gt-global-footer__grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(8.5rem, 50% - 10px)), 1fr));
+  gap: 26px 20px;
+}
+
+.gt-global-footer__grid > :last-child {
+  grid-column: 1 / -1;
+}
+
+.gt-global-footer__grid > :last-child ul {
+  columns: 2 13rem;
+  column-gap: 20px;
+}
+
+/* Wide screens: all three lists side by side */
+@media (min-width: 1200px) {
+  .gt-global-footer__grid {
+    grid-template-columns: auto auto minmax(0, 610px);
+    justify-content: space-between;
+  }
+
+  .gt-global-footer__grid > :last-child {
+    grid-column: auto;
+  }
 }
 
 .gt-global-footer h2,
 .gt-global-footer h3 {
   color: var(--gt-gold);
   font-family: var(--gt-font-sans);
-  font-size: 0.95rem;
+  font-size: 0.875rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -406,7 +482,8 @@ h3.gt-unit-subtitle {
 }
 
 .gt-global-footer li {
-  margin-bottom: 0.4rem;
+  padding-bottom: 0.4rem; /* not margin: Safari carries a margin over to the top of the next column */
+  break-inside: avoid;
 }
 
 .gt-global-footer a {
@@ -433,18 +510,46 @@ h3.gt-unit-subtitle {
   color: var(--gt-diploma);
 }
 
+/* Windows high contrast turns backgrounds black, which would hide most logos; keep their tiles white */
+@media (forced-colors: active) {
+  .gt-top-bar {
+    forced-color-adjust: none; /* the logo is black, so keep its gold bar */
+  }
+
+  .sh-logo,
+  .partner-logo {
+    forced-color-adjust: none;
+    background: var(--gt-white);
+  }
+
+  .sh-logo:focus-visible,
+  .partner-logo:focus-visible {
+    outline-color: CanvasText;
+  }
+}
+
 /* Print / PDF Export Protection */
 @media print {
+  h2,
+  h3,
+  .sh-eyebrow,
+  .sh-plabel,
+  .sh-group-label {
+    break-after: avoid;
+  }
+
   .gt-top-bar,
   .gt-global-footer,
-  .simple-home .sh-logo.sh-logo-dark {
+  .simple-home .sh-hero,
+  .simple-home .sh-contact-main,
+  .card-featured {
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
 
   .simple-home .sh-why,
-  .simple-home .sh-projects > li,
   .simple-home .sh-logos,
+  .person-profile,
   .card {
     break-inside: avoid;
   }

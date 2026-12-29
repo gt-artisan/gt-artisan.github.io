@@ -12,7 +12,7 @@ permalink: /projects/
   <h2>What we are building</h2>
   <div class="card-grid">
     {% for project in site.data.projects %}{% unless project.group == "participating" %}
-    <article class="card">
+    <article class="card{% if project.featured %} card-featured{% endif %}">
       <h3>{{ project.name }}</h3>
       <p>{{ project.summary }}</p>
       {% include project-links.html project=project %}

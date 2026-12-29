@@ -16,28 +16,28 @@ permalink: /people/
 
 <section class="page-section" id="resident-scientists">
   <h2>Resident Scientists</h2>
-  <div class="card-grid">
+  <div class="person-list">
     {% for person in resident_scientists %}{% include person-profile.html person=person %}{% endfor %}
   </div>
 </section>
 
 <section class="page-section" id="resident-engineers">
   <h2>Resident Research &amp; Systems Engineers</h2>
-  <div class="card-grid">
+  <div class="person-list">
     {% for person in resident_engineers %}{% include person-profile.html person=person %}{% endfor %}
   </div>
 </section>
 
 <section class="page-section" id="affiliated-scientists">
   <h2>Affiliated Scientists</h2>
-  <div class="card-grid">
+  <div class="person-list">
     {% for person in affiliated_scientists %}{% include person-profile.html person=person %}{% endfor %}
   </div>
 </section>
 
 <section class="page-section" id="collaborators">
   <h2>Collaborators</h2>
-  <div class="card-grid">
+  <div class="person-list">
     {% for person in collaborators %}{% include person-profile.html person=person %}{% endfor %}
   </div>
 </section>
@@ -45,7 +45,7 @@ permalink: /people/
 {% if students.size > 0 %}
 <section class="page-section" id="students">
   <h2>Students</h2>
-  <div class="card-grid">
+  <div class="person-list">
     {% for person in students %}{% include person-profile.html person=person %}{% endfor %}
   </div>
 </section>
@@ -54,7 +54,7 @@ permalink: /people/
 {% if alumni.size > 0 %}
 <section class="page-section" id="alumni">
   <h2>Alumni</h2>
-  <div class="card-grid">
+  <div class="person-list">
     {% for person in alumni %}{% include person-profile.html person=person %}{% endfor %}
   </div>
 </section>

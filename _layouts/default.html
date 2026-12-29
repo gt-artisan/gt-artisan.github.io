@@ -7,7 +7,7 @@
     <link rel="icon" href="{{ '/assets/images/brand/favicon.ico' | relative_url }}">
 
     <!-- 1. Existing site component & layout styles -->
-    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
     <!-- 2. Official Georgia Tech fonts & brand overrides -->
     {% include gt-head-fonts.html %}
@@ -21,13 +21,15 @@
       {% if page.url == "/" %}
         {{ content }}
       {% else %}
-        <div class="gt-container page-wrap">
-          {% if page.heading %}
-          <header class="page-header">
+        {% if page.heading %}
+        <header class="page-header">
+          <div class="gt-container">
             <h1>{{ page.heading }}</h1>
             {% if page.lede %}<p>{{ page.lede }}</p>{% endif %}
-          </header>
-          {% endif %}
+          </div>
+        </header>
+        {% endif %}
+        <div class="gt-container page-wrap">
           {{ content }}
         </div>
       {% endif %}

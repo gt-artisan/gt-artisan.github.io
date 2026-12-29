@@ -3,11 +3,15 @@ layout: default
 title: "ARTISAN — Georgia Tech"
 ---
 
-<div class="simple-home gt-container">
+<div class="simple-home">
 
 <section class="sh-section sh-hero">
   <h1>Where science, AI, and infrastructure come together.</h1>
   <p class="sh-lede">We bring science, AI, and high-performance computing together. Grand scientific challenges demand <span class="sh-accent-cross">interdisciplinary</span> teams that combine domain insight, advanced models, and HPC infrastructure <span class="sh-accent-scale">at scale</span>.</p>
+  <div class="sh-actions">
+    <a class="sh-btn sh-btn-solid" href="#contact">Bring us a challenge</a>
+    <a class="sh-btn" href="#projects">See our projects</a>
+  </div>
   <div class="sh-why" aria-label="Why interdisciplinary work and scale matter">
     <article class="sh-why-item sh-why-cross">
       <p class="sh-why-kicker">Why interdisciplinary?</p>
@@ -20,16 +24,12 @@ title: "ARTISAN — Georgia Tech"
       <p>Scalable approaches have transformative power. Grand challenges often require data, training, and infrastructure at scale.</p>
     </article>
   </div>
-  <div class="sh-actions">
-    <a class="sh-btn sh-btn-solid" href="#contact">Bring us a challenge</a>
-    <a class="sh-btn" href="#projects">See our projects</a>
-  </div>
 </section>
 
 <section class="sh-section" id="research">
   <h2>Areas of focus</h2>
   <p class="sh-note">We begin with the scientific question, then shape the approach and build the AI, software, and computing needed to answer it.</p>
-  <ul class="sh-plain">
+  <ul class="point-grid">
     <li><strong>AI-driven solutions for science and engineering.</strong> Foundation and domain models, AI agents, and surrogate models, trained and run at HPC scale.</li>
     <li><strong>Cyberinfrastructure and distributed systems.</strong> Gateways, workflows, data movement, and identity, connecting laptops, clouds, and national supercomputers.</li>
     <li><strong>Interpretable AI for scientific discovery.</strong> Methods that show what a scientific model has learned, from protein structure prediction to molecular simulation.</li>
@@ -41,9 +41,9 @@ title: "ARTISAN — Georgia Tech"
   <h2>What we are building</h2>
   <ul class="sh-projects">
     {% for project in site.data.projects %}{% unless project.group == "participating" %}
-    <li{% if project.featured %} class="sh-wide"{% endif %}>
-      <span class="sh-pname">{{ project.name }}</span>
-      <span class="sh-pdesc">{{ project.summary }}</span>
+    <li class="card{% if project.featured %} card-featured{% endif %}">
+      <h3>{{ project.name }}</h3>
+      <p>{{ project.summary }}</p>
       {% include project-links.html project=project %}
     </li>
     {% endunless %}{% endfor %}
@@ -53,10 +53,10 @@ title: "ARTISAN — Georgia Tech"
     <ul class="sh-projects sh-projects-secondary">
       {% assign participating = site.data.projects | where: "group", "participating" %}
       {% for project in participating %}
-      <li>
-      <span class="sh-pname">{{ project.name }}</span>
-      <span class="sh-pdesc">{{ project.summary }}</span>
-      {% include project-links.html project=project %}
+      <li class="card">
+        <h3>{{ project.name }}</h3>
+        <p>{{ project.summary }}</p>
+        {% include project-links.html project=project %}
       </li>
       {% endfor %}
     </ul>
@@ -80,7 +80,7 @@ title: "ARTISAN — Georgia Tech"
   <h2>How we work with science teams</h2>
   <p class="sh-lede">A collaboration starts with the scientific problem, not the technology.</p>
   <p>We partner with research teams at Georgia Tech and beyond to shape the approach, build the methods and software, and run them at the scale the science demands.</p>
-  <div class="sh-subnote">
+  <div class="card sh-subnote">
     <p class="sh-plabel">Advanced AI for Science Collaboration (AASC)</p>
     <p>One route in, through Nexus. AASC pairs research teams with AI, HPC, and research engineering experts to move promising AI4Science prototypes toward scalable, reusable, and reproducible capability. It requires an active Nexus access award and does not provide computing resources.</p>
   </div>
@@ -151,7 +151,7 @@ title: "ARTISAN — Georgia Tech"
   <p class="sh-note">Alumni: Tyler Hayes, AI Research Scientist, Arsenale Bioyards.</p>
   <div class="sh-campus-partners">
     <p class="sh-plabel">Georgia Tech partners</p>
-    <ul class="sh-partner-links">
+    <ul class="sh-partner-links link-list">
       <li><a href="https://www.cc.gatech.edu/">College of Computing</a></li>
       <li><a href="https://ideas.gatech.edu/">IDEaS</a></li>
       <li><a href="https://pace.gatech.edu/">PACE</a></li>
@@ -204,7 +204,7 @@ title: "ARTISAN — Georgia Tech"
         <a class="sh-logo" href="https://www.princeton.edu/"><img src="{{ '/assets/images/partners/princeton.svg' | relative_url }}" alt="Princeton University"></a>
         <a class="sh-logo" href="https://www.columbia.edu/"><img src="{{ '/assets/images/partners/columbia.svg' | relative_url }}" alt="Columbia University"></a>
         <a class="sh-logo sh-logo-dark" href="https://www.ucla.edu/"><img src="{{ '/assets/images/partners/ucla.svg' | relative_url }}" alt="UCLA"></a>
-        <a class="sh-logo sh-logo-dark" href="https://www.harvard.edu/"><img src="{{ '/assets/images/partners/harvard.svg' | relative_url }}" alt="Harvard University"></a>
+        <a class="sh-logo" href="https://www.harvard.edu/"><img src="{{ '/assets/images/partners/harvard-dark.svg' | relative_url }}" alt="Harvard University"></a>
       </div>
     </div>
   </div>
@@ -217,7 +217,7 @@ title: "ARTISAN — Georgia Tech"
   <p>Tell us what you are trying to solve. We would like to hear about it, and we are ready to collaborate towards scientific challenges. You do not need a finished plan or a funded project to get in touch.</p>
 
   <div class="sh-contact">
-    <div class="sh-contact-main">
+    <div class="card sh-contact-main">
       <p class="sh-plabel">Write to the center</p>
       <p><a class="sh-email" href="mailto:artisan@groups.gatech.edu">artisan@groups.gatech.edu</a></p>
       <p class="sh-note">This reaches the whole team. It helps to say what the scientific question is, and where you need collaboration: the science, the data, AI methods, or the computing.</p>
