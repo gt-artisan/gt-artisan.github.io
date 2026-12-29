@@ -65,6 +65,13 @@
   --sh-scale: var(--gt-campanile);
 }
 
+/* Campanile text on white is 4.24:1, below WCAG AA; keep it for the bar only */
+.simple-home .sh-accent-scale,
+.simple-home .sh-why-scale .sh-why-kicker,
+.simple-home .sh-why-scale h2 {
+  color: var(--gt-navy);
+}
+
 /* Override Inter/Manrope declarations in style.css with GT Digital Typography */
 body,
 .site-title-sub,
@@ -164,8 +171,13 @@ svg {
 
 /* Mandatory WCAG 2.1 AA Keyboard Focus */
 :focus-visible {
-  outline: 3px solid var(--gt-buzz);
+  outline: 3px solid var(--gt-navy);
   outline-offset: 2px;
+}
+
+/* Navy is invisible on the navy footer, so use Buzz there */
+.gt-global-footer :focus-visible {
+  outline-color: var(--gt-buzz);
 }
 
 /* WCAG Skip Link */
@@ -314,6 +326,60 @@ h3.gt-unit-subtitle {
   border-bottom-color: var(--gt-buzz);
   color: var(--gt-navy);
   font-weight: 700;
+}
+
+.gt-nav:focus {
+  outline: none; /* Focused only as a skip-link target */
+}
+
+.gt-nav__toggle {
+  display: none;
+}
+
+/* Collapse the menu where it would otherwise wrap onto several rows */
+@media (max-width: 991.98px) {
+  .gt-nav.is-collapsible .gt-nav__toggle {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    width: 100%;
+    min-height: 48px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--gt-navy);
+    font: 700 1rem var(--gt-font-sans);
+    cursor: pointer;
+  }
+
+  .gt-nav__toggle-icon {
+    width: 20px;
+    height: 14px;
+    border-top: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    background: linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat;
+  }
+
+  .gt-nav.is-collapsible .gt-nav__list {
+    display: none;
+  }
+
+  .gt-nav.is-collapsible.is-open .gt-nav__list {
+    display: block;
+    padding-bottom: 0.5rem;
+  }
+
+  .gt-nav.is-collapsible .gt-nav__link {
+    display: block;
+    padding: 0.7rem 0.75rem;
+    border-bottom: 0;
+    border-left: 3px solid transparent;
+  }
+
+  .gt-nav.is-collapsible .gt-nav__link:hover,
+  .gt-nav.is-collapsible .gt-nav__link[aria-current="page"] {
+    border-left-color: var(--gt-buzz);
+  }
 }
 
 /* Mandatory GT Global Footer (Core Navy #051E39) */

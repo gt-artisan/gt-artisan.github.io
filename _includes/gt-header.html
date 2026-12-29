@@ -1,4 +1,5 @@
 <!-- _includes/gt-header.html -->
+<a class="gt-skip-link" href="#main-navigation">Skip to main navigation</a>
 <a class="gt-skip-link" href="#content">Skip to main content</a>
 
 <header role="banner">
@@ -26,8 +27,12 @@
         </h3>
       </div>
 
-      <nav class="gt-nav" aria-label="Primary Navigation">
-        <ul class="gt-nav__list">
+      <nav class="gt-nav" id="main-navigation" tabindex="-1" aria-label="Primary Navigation">
+        <!-- Shown on small screens only; without JavaScript the full menu stays visible -->
+        <button class="gt-nav__toggle" type="button" aria-expanded="false" aria-controls="gt-nav-list" hidden>
+          <span class="gt-nav__toggle-icon" aria-hidden="true"></span>Menu
+        </button>
+        <ul class="gt-nav__list" id="gt-nav-list">
           {% for item in site.nav %}
             {% assign current_clean = page.url | remove: "index.html" %}
             {% assign item_slash = item.href | append: "/" %}
@@ -58,3 +63,28 @@
     </div>
   </div>
 </header>
+
+<script>
+  (function () {
+    var nav = document.getElementById('main-navigation');
+    var button = nav.querySelector('.gt-nav__toggle');
+    function setOpen(open) {
+      nav.classList.toggle('is-open', open);
+      button.setAttribute('aria-expanded', String(open));
+    }
+    button.hidden = false;
+    nav.classList.add('is-collapsible');
+    button.addEventListener('click', function () {
+      setOpen(!nav.classList.contains('is-open'));
+    });
+    nav.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && nav.classList.contains('is-open')) {
+        setOpen(false);
+        button.focus();
+      }
+    });
+    nav.addEventListener('click', function (event) {
+      if (event.target.closest('a')) setOpen(false);
+    });
+  })();
+</script>

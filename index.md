@@ -46,7 +46,7 @@ title: "ARTISAN — Georgia Tech"
       <span class="sh-links"><a href="https://nexus.gatech.edu/">nexus.gatech.edu</a><a href="https://docs.nexus.gatech.edu/">Docs</a><a href="https://portal.nexus.gatech.edu/">Portal</a></span>
     </li>
     <li>
-      <span class="sh-pname">CyberShuttle</span>
+      <span class="sh-pname">Cybershuttle</span>
       <span class="sh-pdesc">Connects researchers, applications, data, and workflows across local, cloud, and HPC resources, using familiar tools.</span>
       <span class="sh-links"><a href="https://cybershuttle.org/">cybershuttle.org</a><a href="https://github.com/cyber-shuttle/cybershuttle-ai4science-foundry">AI4Science Foundry</a></span>
     </li>

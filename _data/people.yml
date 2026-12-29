@@ -183,7 +183,7 @@
   projects:
     - Nexus
     - Custos
-    - CyberShuttle
+    - Cybershuttle
 
   scholar: ""
   linkedin: "https://www.linkedin.com/in/dimuthuupeksha/"
@@ -199,7 +199,7 @@
   photo: "/assets/images/team/yasith-jayawardana.jpg"
   research_focus: "Scientific computing, neuroinformatics, research productivity tools"
 
-  short_bio: "Yasith Jayawardana is a computer scientist building tools that bring high-performance computing directly into the researcher's IDE. At ARTISAN, he contributes to CyberShuttle and Apache Airavata and helps scientists scale their computational workloads across advanced computing platforms."
+  short_bio: "Yasith Jayawardana is a computer scientist building tools that bring high-performance computing directly into the researcher's IDE. At ARTISAN, he contributes to Cybershuttle and Apache Airavata and helps scientists scale their computational workloads across advanced computing platforms."
 
   projects:
     - Nexus
@@ -219,7 +219,7 @@
   photo: "/assets/images/team/eroma-abeysinghe.jpg"
   research_focus: "Scientific workflows, science gateways, distributed computing platforms"
 
-  short_bio: "Eroma Abeysinghe develops and operates cyberinfrastructure platforms that enable researchers to run complex scientific applications and workflows on advanced computing systems. She supports research communities using SciGaP and CyberShuttle and coordinates ARTISAN research projects. She also serves as Project Manager for the Nexus Center supporting Georgia Tech's Nexus AI supercomputing initiative."
+  short_bio: "Eroma Abeysinghe develops and operates cyberinfrastructure platforms that enable researchers to run complex scientific applications and workflows on advanced computing systems. She supports research communities using SciGaP and Cybershuttle and coordinates ARTISAN research projects. She also serves as Project Manager for the Nexus Center supporting Georgia Tech's Nexus AI supercomputing initiative."
 
   projects:
     - Nexus

@@ -1,7 +1,7 @@
 title: "ARTISAN — Georgia Tech"
 description: "Center for Artificial Intelligence in Science and Engineering at Georgia Tech"
 baseurl: ""
-url: "https://gt-artisan.github.io"
+url: "https://artisan.research.gatech.edu"
 
 plugins:
   - jekyll-seo-tag

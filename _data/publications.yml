@@ -30,7 +30,7 @@
   url: https://doi.org/10.1145/3785462.3815896
 - id: wallace2025dml
   type: misc
-  title: $\Delta$-ML Ensembles for Selecting Quantum Chemistry Methods to Compute
+  title: Δ-ML Ensembles for Selecting Quantum Chemistry Methods to Compute
     Intermolecular Interactions
   year: 2025
   authors:
@@ -138,7 +138,7 @@
   url: https://doi.org/10.1145/3569951.3593602
 - id: wannipurage2021multi
   type: article
-  title: A multi-protocol, secure, and dynamic data storage integration frameworkfor
+  title: A multi-protocol, secure, and dynamic data storage integration framework for
     multi-tenanted science gateway middleware
   year: 2021
   authors:

@@ -6,7 +6,7 @@
   url: "https://cybershuttle.org/"
 
 - name: "Custos"
-  blurb: "Custos is an open source, transparent, and reviewed code base for common security operations; and to operate trustworthy security services for the science gateway community using this software base. Custos will enable Science Gateways to seamlessly integrate with CILogon thus enabling federated authentication with more than 3,000 identity providers. Custos provides secured storage engine capabilities by integrating with Vault. Supports user and resource credential manamgenent including SSH keys. Custos enables Collaborations through implementation of hierarchical groups and sharing of digital artifacts between entities. Custos provides access to user level analytics and audit logs through an administrative portal interface."
+  blurb: "Custos is an open source, transparent, and reviewed code base for common security operations; and to operate trustworthy security services for the science gateway community using this software base. Custos will enable Science Gateways to seamlessly integrate with CILogon thus enabling federated authentication with more than 3,000 identity providers. Custos provides secured storage engine capabilities by integrating with Vault. Supports user and resource credential management including SSH keys. Custos enables Collaborations through implementation of hierarchical groups and sharing of digital artifacts between entities. Custos provides access to user level analytics and audit logs through an administrative portal interface."
   github: "https://github.com/apache/airavata-custos"
   url: "https://airavata.apache.org/custos/"
 

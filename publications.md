@@ -30,7 +30,8 @@ permalink: /publications/
         </span>
 
         {% if p.authors and p.authors.size > 0 %}
-        <span class="pub-item-authors">{{ p.authors | join: ", " }}</span>
+        {% comment %}BibTeX stores some names as "Last, First"; show them all as "First Last".{% endcomment %}
+        <span class="pub-item-authors">{% for a in p.authors %}{% assign parts = a | split: ", " %}{% if parts.size == 2 %}{{ parts[1] }} {{ parts[0] }}{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</span>
         {% endif %}
 
         {% if p.venue %}
@@ -46,6 +47,6 @@ permalink: /publications/
   <p>No publications found.</p>
 {% endif %}
 
-<p class="pub-note">This list is generated from <code>_data/publications.bib</code>. Add an entry there and the page updates on the next build.</p>
+{% comment %}This list is generated from _data/publications.bib. Add an entry there and the page updates on the next build.{% endcomment %}
 
 </div>
