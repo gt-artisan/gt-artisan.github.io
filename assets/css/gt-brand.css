@@ -140,6 +140,11 @@ svg {
   max-height: 76px;
 }
 
+/* Long, one-line logos need the full box width to stay readable */
+.partner-logo-fine { padding-inline: 8px; }
+.simple-home .sh-logo-fine { padding-inline: 5px; }
+.simple-home .sh-logo-fine img { max-width: 100%; }
+
 /* Mandatory WCAG 2.1 AA Keyboard Focus */
 :focus-visible {
   outline: 3px solid var(--gt-navy);

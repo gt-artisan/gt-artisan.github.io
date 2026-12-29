@@ -130,10 +130,10 @@ title: "ARTISAN — Georgia Tech"
   </div>
 
   <div class="sh-group">
-    <p class="sh-group-label">Advisors</p>
+    <p class="sh-group-label">Strategic Advisors</p>
     <ul class="sh-names">
-      <li><b>Chris Klauss</b>Entrepreneur </li>
-      <li><b>David Sherrill</b>Regents' Professor, Chemistry and Biochemistry, Georgia Tech</li>
+      <li><b>Chris Klaus</b>Entrepreneur, Fusen World</li>
+      <li><b>David Sherrill</b>Executive Director, Institute for Data Engineering and Science (IDEaS), Georgia Tech</li>
       <li><b>Srinivas Aluru</b>Senior Associate Dean, College of Computing, Georgia Tech</li>
     </ul>
   </div>
@@ -141,14 +141,15 @@ title: "ARTISAN — Georgia Tech"
   <div class="sh-group">
     <p class="sh-group-label">Students</p>
     <ul class="sh-names">
-      <li><b>Boyang Gong</b>Industrial Engineering Student, Georgia Tech</li>
       <li><b>Ishan Khire</b>Undergraduate student, Georgia Tech</li>
+      <li><b>Lucheng Fu</b>Graduate student, Georgia Tech</li>
       <li><b>Shangqing Xu</b>Graduate student, Georgia Tech</li>
       <li><b>Taylor Del Matto</b>Graduate student, Georgia Tech</li>
+      <li><b>Wooseok Gwak</b>Graduate student, Georgia Tech</li>
     </ul>
   </div>
 
-  <p class="sh-note">Alumni: Tyler Hayes, AI Research Scientist, Arsenale Bioyards.</p>
+  <p class="sh-note">Alumni: Marcus Christie; Tyler Hayes, AI Research Scientist, Arsenale Bioyards.</p>
   <div class="sh-campus-partners">
     <p class="sh-plabel">Georgia Tech partners</p>
     <ul class="sh-partner-links link-list">
@@ -186,6 +187,9 @@ title: "ARTISAN — Georgia Tech"
         <a class="sh-logo" href="https://www.nsf.gov/"><img src="{{ '/assets/images/partners/nsf.png' | relative_url }}" alt="U.S. National Science Foundation"></a>
         <a class="sh-logo" href="https://www.nih.gov/"><img src="{{ '/assets/images/partners/nih.png' | relative_url }}" alt="National Institutes of Health"></a>
         <a class="sh-logo sh-logo-dark" href="https://www.darpa.mil/"><img src="{{ '/assets/images/partners/darpa.svg' | relative_url }}" alt="DARPA"></a>
+        <a class="sh-logo" href="https://www.nasa.gov/"><img src="{{ '/assets/images/partners/nasa.png' | relative_url }}" alt="NASA"></a>
+        <a class="sh-logo" href="https://www.google.org/"><img src="{{ '/assets/images/partners/google-org.svg' | relative_url }}" alt="Google.org"></a>
+        <a class="sh-logo sh-logo-fine" href="https://gra.org/"><img src="{{ '/assets/images/partners/gra.png' | relative_url }}" alt="Georgia Research Alliance"></a>
       </div>
     </div>
     <div>

@@ -299,20 +299,6 @@
   profile: "https://scorec.rpi.edu/people/cameron-w-smith"
   website: "https://scorec.rpi.edu/research/parallel-unstructured-mesh-infrastructure"
 
-- name: "Boyang Gong"
-  display_order: 19
-  people_group: "students"
-  initials: "BG"
-  photo_available: false
-  featured_home: false
-  title: "Industrial Engineering Student, Georgia Tech"
-  photo: "/assets/images/team/boyang-gong.jpg"
-  research_focus: "Industrial engineering, operational excellence, student leadership"
-
-  short_bio: "Boyang Gong is an industrial engineering student at Georgia Tech. He contributes to the Institute of Industrial and Systems Engineers as an Operational Excellence Board member and supports incoming students as a FASET Leader."
-
-  profile: "https://transitionprograms.gatech.edu/faset-leader/6320/boyang-gong"
-
 - name: "Tyler Hayes"
   display_order: 20
   people_group: "alumni"
@@ -328,3 +314,227 @@
   website: "https://tyler-hayes.github.io/"
   linkedin: "https://www.linkedin.com/in/tyler-hayes1123/"
   github: "https://github.com/tyler-hayes"
+
+- name: "Aditya Prakash"
+  display_order: 21
+  people_group: "collaborating-researchers"
+  initials: "AP"
+  photo_available: false
+  featured_home: false
+  title: "Professor and Associate Chair for Academic Affairs, School of Computational Science and Engineering, Georgia Tech"
+  research_focus: "Data science, machine learning, network science, computational epidemiology"
+
+  short_bio: "Aditya Prakash works on data science, machine learning, and AI for networks and sequences. Applications include epidemiology, health, security, urban computing, and the web."
+
+  profile: "https://www.cc.gatech.edu/people/b-aditya-prakash"
+  website: "https://faculty.cc.gatech.edu/~badityap/"
+
+- name: "Anand Iyer"
+  display_order: 22
+  people_group: "collaborating-researchers"
+  initials: "AI"
+  photo_available: false
+  featured_home: false
+  title: "Assistant Professor, School of Computer Science, Georgia Tech"
+  research_focus: "AI infrastructure, distributed systems, networking"
+
+  short_bio: "Anand Iyer leads the NEXS group at Georgia Tech, which builds efficient and dependable AI infrastructure. Current work covers model serving, data pipelines, and agentic systems across cloud, network, and edge environments."
+
+  website: "https://www.anand-iyer.com/"
+
+- name: "James C. Gumbart"
+  display_order: 23
+  people_group: "collaborating-researchers"
+  initials: "JG"
+  photo_available: false
+  featured_home: false
+  title: "Professor of Physics, Georgia Tech"
+  research_focus: "Molecular dynamics, computational biophysics, bacterial systems"
+
+  short_bio: "James C. Gumbart uses computational simulations to study complex biophysical phenomena involving proteins and other biomolecules. A key interest is how bacteria synthesize proteins and insert them into their membranes."
+
+  profile: "https://physics.gatech.edu/user/james-jc-gumbart"
+  website: "https://simbac.gatech.edu/"
+
+- name: "Jeff Skolnick"
+  display_order: 24
+  people_group: "collaborating-researchers"
+  initials: "JS"
+  photo_available: false
+  featured_home: false
+  title: "Regents' Professor, Mary and Maisie Gibson Chair, and GRA Eminent Scholar in Computational Systems Biology, Georgia Tech"
+  research_focus: "Systems biology, protein structure prediction, bioinformatics, drug design"
+
+  short_bio: "Jeff Skolnick directs the Center for the Study of Systems Biology at Georgia Tech. Research interests include computational biology, protein structure and evolution, cancer metabolomics, drug design, and the simulation of virtual cells."
+
+  profile: "https://biosciences.gatech.edu/people/jeffrey-skolnick"
+  website: "https://sites.gatech.edu/cssb/"
+
+- name: "Maxim Bazhenov"
+  display_order: 25
+  people_group: "collaborating-researchers"
+  initials: "MB"
+  photo_available: false
+  featured_home: false
+  title: "Professor of Medicine, UC San Diego"
+  research_focus: "Computational neuroscience, sleep and memory, epilepsy, neuro-inspired AI"
+
+  short_bio: "Maxim Bazhenov's laboratory studies the role of sleep in memory and learning, information processing in the olfactory system, and the mechanisms of epilepsy. The group also applies principles from neuroscience to artificial intelligence."
+
+  profile: "https://profiles.ucsd.edu/maksim.bazhenov"
+  website: "https://www.bazhlab.ucsd.edu/"
+
+- name: "Nabil Imam"
+  display_order: 26
+  people_group: "collaborating-researchers"
+  initials: "NI"
+  photo_available: false
+  featured_home: false
+  title: "Assistant Professor, College of Computing, Georgia Tech"
+  research_focus: "Computational neuroscience, neuro-inspired AI, parallel computing"
+
+  short_bio: "Nabil Imam works at the intersection of neuroscience and AI. The Imam lab uses tools from probability theory and control systems to address questions in neuroscience through the lens of computing."
+
+  profile: "https://www.cc.gatech.edu/people/nabil-imam"
+  website: "https://sites.google.com/cornell.edu/nabil-imam/"
+
+- name: "Polo Chau"
+  display_order: 27
+  people_group: "collaborating-researchers"
+  initials: "PC"
+  photo_available: false
+  featured_home: false
+  title: "Professor and Associate Chair, School of Computational Science and Engineering, Georgia Tech"
+  research_focus: "Explainable AI, visual analytics, AI security, data mining"
+
+  short_bio: "Polo Chau's research bridges machine learning and visualization, creating scalable, interpretable tools that help people understand large-scale data and models."
+
+  profile: "https://www.cc.gatech.edu/people/duen-horng-polo-chau"
+  website: "https://poloclub.github.io/polochau/"
+
+- name: "Rafael Bernardi"
+  display_order: 28
+  people_group: "collaborating-researchers"
+  initials: "RB"
+  photo_available: false
+  featured_home: false
+  title: "Associate Professor of Physics, Auburn University"
+  research_focus: "Computational biophysics, molecular dynamics, mechanobiology"
+
+  short_bio: "Rafael Bernardi studies proteins that generate or respond to mechanical force, including bacterial adhesins and molecular motors. Bernardi's group also develops classical and quantum molecular dynamics tools and contributes to the NAMD simulation software."
+
+  profile: "https://www.auburn.edu/cosam/departments/physics/physics-faculty/bernardi/"
+  website: "https://compbiophysics.auburn.edu/"
+
+- name: "Chris Klaus"
+  display_order: 29
+  people_group: "strategic-advisors"
+  initials: "CK"
+  photo_available: false
+  featured_home: false
+  title: "Entrepreneur, Fusen World"
+  research_focus: "Entrepreneurship, student startups, cybersecurity"
+
+  short_bio: "Chris Klaus is a technology entrepreneur and the founder of Fusen World, a platform that helps student founders launch and grow startups. Earlier ventures include Internet Security Systems, a cybersecurity company acquired by IBM in 2006."
+
+  website: "https://fusen.world/"
+
+- name: "David Sherrill"
+  display_order: 30
+  people_group: "strategic-advisors"
+  initials: "DS"
+  photo_available: false
+  featured_home: false
+  title: "Executive Director, Institute for Data Engineering and Science (IDEaS), Georgia Tech"
+  research_focus: "Quantum chemistry, intermolecular interactions, data science"
+
+  short_bio: "David Sherrill leads IDEaS and is a Regents' Professor in the School of Chemistry and Biochemistry. The Sherrill group develops quantum chemistry methods and software, with a focus on intermolecular interactions."
+
+  profile: "https://chemistry.gatech.edu/people/david-sherrill"
+  website: "https://vergil.chemistry.gatech.edu/"
+
+- name: "Srinivas Aluru"
+  display_order: 31
+  people_group: "strategic-advisors"
+  initials: "SA"
+  photo_available: false
+  featured_home: false
+  title: "Senior Associate Dean, College of Computing, Georgia Tech"
+  research_focus: "High-performance computing, bioinformatics, systems biology, applied algorithms"
+
+  short_bio: "Srinivas Aluru is a Regents' Professor in the School of Computational Science and Engineering who pioneered parallel methods in computational biology and contributed to the assembly and analysis of complex plant genomes. Aluru was previously executive director of IDEaS."
+
+  profile: "https://www.cc.gatech.edu/people/srinivas-aluru"
+  website: "https://faculty.cc.gatech.edu/~saluru/"
+
+- name: "Ishan Khire"
+  display_order: 32
+  people_group: "students"
+  initials: "IK"
+  photo_available: false
+  featured_home: false
+  title: "Undergraduate student, Georgia Tech"
+
+- name: "Lucheng Fu"
+  display_order: 33
+  people_group: "students"
+  initials: "LF"
+  photo_available: false
+  featured_home: false
+  title: "Graduate student, Georgia Tech"
+  research_focus: "AI for science, large language models, robust machine learning, agentic AI"
+
+  short_bio: "Lucheng Fu is a Ph.D. student in Computational Science and Engineering, jointly advised by Aditya Prakash and ARTISAN. Research interests include AI for science, large language models, and prompt optimization."
+
+  profile: "https://www.cc.gatech.edu/people/lucheng-fu"
+  website: "https://luchengfu6.github.io/"
+
+- name: "Shangqing Xu"
+  display_order: 34
+  people_group: "students"
+  initials: "SX"
+  photo_available: false
+  featured_home: false
+  title: "Graduate student, Georgia Tech"
+
+  short_bio: "Shangqing Xu is a Ph.D. student in Computational Science and Engineering, jointly advised by Aditya Prakash and ARTISAN."
+
+  profile: "https://www.cc.gatech.edu/people/shangqing-xu"
+
+- name: "Taylor Del Matto"
+  display_order: 35
+  people_group: "students"
+  initials: "TD"
+  photo_available: false
+  featured_home: false
+  title: "Graduate student, Georgia Tech"
+
+  short_bio: "Taylor Del Matto is a Ph.D. student in Machine Learning, jointly advised by Nabil Imam and ARTISAN."
+
+  profile: "https://www.cc.gatech.edu/people/taylor-del-matto"
+
+- name: "Wooseok Gwak"
+  display_order: 36
+  people_group: "students"
+  initials: "WG"
+  photo_available: false
+  featured_home: false
+  title: "Graduate student, Georgia Tech"
+  research_focus: "AI infrastructure, memory management, large language model serving"
+
+  short_bio: "Wooseok Gwak is a Ph.D. student in Computer Science, jointly advised by Anand Iyer and ARTISAN. Research focuses on memory management for AI infrastructure, including serving large language models efficiently."
+
+  website: "https://wooseokgwak.github.io/"
+
+- name: "Marcus Christie"
+  display_order: 37
+  people_group: "alumni"
+  initials: "MC"
+  photo_available: false
+  featured_home: false
+  title: "Former team member"
+  research_focus: "Science gateways, cyberinfrastructure, research data management"
+
+  short_bio: "Marcus Christie contributed to Apache Airavata, including the Django portal framework used to build science gateways"
+
+  linkedin: "https://www.linkedin.com/in/marcus-christie/"

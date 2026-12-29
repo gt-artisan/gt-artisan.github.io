@@ -15,7 +15,7 @@
   summary: "Connects researchers, applications, data, and workflows across local, cloud, and HPC resources, using familiar tools."
   links:
     - { label: "Website", url: "https://cybershuttle.org/" }
-    - { label: "GitHub", url: "https://github.com/gt-artisan/cybershuttle" }
+    - { label: "GitHub", url: "https://github.com/cyber-shuttle" }
     - { label: "AI4Science Foundry", url: "https://github.com/cyber-shuttle/cybershuttle-ai4science-foundry" }
 
 - name: "AI2Science"

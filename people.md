@@ -10,6 +10,9 @@ directory:
     aliases: [resident-scientists, resident-engineers]
     description: Scientists and engineers who lead research, develop software and run computing systems at ARTISAN.
     sort_by: display_order
+  - id: strategic-advisors
+    label: Strategic Advisors
+    description: Leaders who advise ARTISAN on its direction and partnerships.
   - id: students
     label: Students
     description: Undergraduate and graduate students working with ARTISAN.

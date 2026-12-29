@@ -19,6 +19,15 @@ permalink: /partners/
     <a class="partner-logo partner-logo-dark" href="https://www.darpa.mil/" target="_blank" rel="noopener noreferrer" aria-label="DARPA">
       <img src="/assets/images/partners/darpa.svg" alt="DARPA logo">
     </a>
+    <a class="partner-logo" href="https://www.nasa.gov/" target="_blank" rel="noopener noreferrer" aria-label="NASA">
+      <img src="/assets/images/partners/nasa.png" alt="NASA logo">
+    </a>
+    <a class="partner-logo partner-logo-wide" href="https://www.google.org/" target="_blank" rel="noopener noreferrer" aria-label="Google.org">
+      <img src="/assets/images/partners/google-org.svg" alt="Google.org logo">
+    </a>
+    <a class="partner-logo partner-logo-wide partner-logo-fine" href="https://gra.org/" target="_blank" rel="noopener noreferrer" aria-label="Georgia Research Alliance">
+      <img src="/assets/images/partners/gra.png" alt="Georgia Research Alliance logo">
+    </a>
   </div>
 </section>
 
