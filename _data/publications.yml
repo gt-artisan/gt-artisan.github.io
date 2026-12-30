@@ -220,6 +220,7 @@
   - Marru, Suresh
   venue: 'SC26: International Conference for High Performance Computing, Networking,
     Storage, and Analysis'
+  url: https://doi.ieeecomputersociety.org/10.1109/SC51908.2026.00081
 - id: 10.1145/3626203.3670623
   type: inproceedings
   title: 'Enhancing Research Productivity: Seamless Integration of Personal Devices
