@@ -1,0 +1,5 @@
+{% assign p = include.project %}{% comment %}`label` is the small gold line above the name.{% endcomment %}
+{% if include.label %}<p class="card-label">{{ include.label }}</p>{% endif %}
+<h3>{{ p.name }}</h3>
+<p>{{ include.summary | default: p.summary }}</p>
+{% include project-links.html project=p %}

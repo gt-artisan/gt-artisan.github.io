@@ -6,27 +6,29 @@ lede: "We begin with the scientific question, then shape the approach and build 
 permalink: /research/
 ---
 
-<section class="page-section" id="advanced-computing">
-  <h2>Advanced Computing</h2>
-  <p>Next-generation systems enabling local-to-HPC scaling.</p>
+{% for area in site.data.research_areas %}
+<section class="page-section" id="{{ area.id }}">
+  <h2>{{ area.title }}</h2>
+  <p>{{ area.summary }}</p>
   <div class="point-grid">
+    {% for point in area.points %}
     <article>
-      <h3>Scale</h3>
-      <p>Move from local experimentation to large-scale HPC, cloud, and accelerated computing without changing the scientific workflow.</p>
+      <h3>{{ point.title }}</h3>
+      <p>{{ point.text }}</p>
     </article>
-    <article>
-      <h3>Connect</h3>
-      <p>Bring together computing resources, data, applications, and workflows across distributed research environments.</p>
-    </article>
-    <article>
-      <h3>Accelerate</h3>
-      <p>Support AI and scientific workloads with the computing capacity, orchestration, and environments needed to turn ideas into results.</p>
-    </article>
+    {% endfor %}
+  </div>
+  {% assign area_projects = site.data.projects | where: "area", area.id %}
+  <div class="link-list related-links">
+    <span>Related work</span>
+    {% for project in area_projects %}<a href="{{ '/projects/' | relative_url }}#{{ project.name | slugify }}">{{ project.name }}</a>{% endfor %}
+    {% if area.software %}<a href="{{ '/scientific-software/' | relative_url }}">Scientific software</a>{% endif %}
   </div>
 </section>
+{% endfor %}
 
 <section class="page-section" id="multidisciplinary-expertise">
-  <h2>Multidisciplinary Expertise</h2>
+  <h2>Multidisciplinary expertise</h2>
   <p>Bringing AI researchers, systems experts, and domain scientists together to solve complex scientific and engineering challenges.</p>
   <div class="point-grid">
     <article>
@@ -40,25 +42,6 @@ permalink: /research/
     <article>
       <h3>Translate</h3>
       <p>Turn emerging AI and computing methods into practical research capabilities that scientists and engineers can use to accelerate discovery.</p>
-    </article>
-  </div>
-</section>
-
-<section class="page-section" id="ai-data-services">
-  <h2>AI Data &amp; Services</h2>
-  <p>Connecting scientific data, AI capabilities, and research services to enable reproducible, AI-driven discovery.</p>
-  <div class="point-grid">
-    <article>
-      <h3>Discover</h3>
-      <p>Make scientific data, models, and research assets easier to find, access, and use across disciplines and computing environments.</p>
-    </article>
-    <article>
-      <h3>Integrate</h3>
-      <p>Connect data, AI models, applications, and computational workflows into interoperable research environments that support end-to-end scientific investigation.</p>
-    </article>
-    <article>
-      <h3>Enable</h3>
-      <p>Deliver reusable AI and data capabilities as accessible research services, helping scientists move from experimentation to scalable and reproducible discovery.</p>
     </article>
   </div>
 </section>

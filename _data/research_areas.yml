@@ -1,0 +1,39 @@
+# The three research areas, shown on the homepage, /research/, and /projects/.
+# Each project in projects.yml names one of these ids in its `area`.
+
+- id: ai-driven-solutions
+  title: "AI-driven solutions for science and engineering"
+  short: "AI for science"
+  summary: "Foundation and domain models, AI agents, and surrogate models, trained and run at HPC scale."
+  points:
+    - title: "Model"
+      text: "Develop and apply foundation models, domain models, AI agents, and surrogate models to real scientific and engineering problems."
+    - title: "Accelerate"
+      text: "Support AI and scientific workloads with the computing capacity, orchestration, and environments needed to turn ideas into results."
+    - title: "Enable"
+      text: "Deliver reusable AI and data capabilities as accessible research services, helping scientists move from experimentation to scalable and reproducible discovery."
+
+- id: cyberinfrastructure
+  title: "Cyberinfrastructure and distributed systems"
+  short: "Cyberinfrastructure"
+  summary: "Gateways, workflows, data movement, and identity, connecting laptops, clouds, and national supercomputers."
+  software: true
+  points:
+    - title: "Scale"
+      text: "Move from local experimentation to large-scale HPC, cloud, and accelerated computing without changing the scientific workflow."
+    - title: "Connect"
+      text: "Bring together computing resources, data, applications, and workflows across distributed research environments."
+    - title: "Discover"
+      text: "Make scientific data, models, and research assets easier to find, access, and use across disciplines and computing environments."
+
+- id: interpretable-ai
+  title: "Interpretable AI for scientific discovery"
+  short: "Interpretable AI"
+  summary: "Methods that show what a scientific model has learned, from protein structure prediction to molecular simulation."
+  points:
+    - title: "Examine"
+      text: "Study what foundation models actually learn about science, and how that structure can be tested and turned into scientific claims."
+    - title: "Visualize"
+      text: "Explore how AlphaFold and similar protein-folding models work, interactively and in the browser."
+    - title: "Measure"
+      text: "Quantify what each part of a model contributes, as in our study of OpenFold components in protein structure prediction."

@@ -1,12 +1,14 @@
 # _data/projects.yml
-# Every project is listed on /projects/.
-#   featured: true  -> the lead project: a larger card across the row, on both pages
-#   home: true      -> also shown on the homepage (three plus the lead project fill the row)
-#   group: participating -> listed under "Participating projects"
+# Every project is listed on /projects/ under its research area, in the order below.
+#   area: an id from research_areas.yml
+#   home: true  -> also shown on the homepage; pick one project per area
+#   home_summary: optional shorter text for the homepage
+#   group: participating -> labeled "Participating project"
 
 - name: "Nexus"
+  area: ai-driven-solutions
   home: true
-  featured: true
+  home_summary: "A very large AI supercomputing resource for open science, built and operated by Georgia Tech and the University of Illinois Urbana-Champaign."
   summary: "A very large AI supercomputing resource for open science, built and operated by Georgia Tech and the University of Illinois Urbana-Champaign. It gives researchers an integrated environment for moving from interactive development to large-scale workloads."
   links:
     - { label: "Website", url: "https://nexus.gatech.edu/" }
@@ -14,6 +16,7 @@
     - { label: "Portal", url: "https://portal.nexus.gatech.edu/" }
 
 - name: "Cybershuttle"
+  area: cyberinfrastructure
   home: true
   summary: "Connects researchers, applications, data, and workflows across local, cloud, and HPC resources, using familiar tools."
   links:
@@ -21,55 +24,63 @@
     - { label: "GitHub", url: "https://github.com/cyber-shuttle" }
     - { label: "AI4Science Foundry", url: "https://github.com/cyber-shuttle/cybershuttle-ai4science-foundry" }
 
-- name: "AI2Science"
-  home: true
-  summary: "A research program on what foundation models actually learn about science, and how that structure can be tested and turned into scientific claims."
-  links:
-    - { label: "Website", url: "https://ai2science.github.io" }
-
-- name: "Custos"
-  summary: "Open-source security for science gateways: federated login through CILogon, secure credential management, groups and sharing, and audit logs."
-  links:
-    - { label: "Website", url: "https://airavata.apache.org/custos/" }
-    - { label: "GitHub", url: "https://github.com/apache/airavata-custos" }
-
 - name: "VizFold"
+  area: interpretable-ai
   home: true
   summary: "Makes AlphaFold and similar protein-folding models interpretable, with interactive exploration in the browser. Funded under an NSF NAIRR EAGER award."
   links:
     - { label: "Website", url: "https://vizfold.github.io/" }
 
+- name: "Custos"
+  area: cyberinfrastructure
+  summary: "Open-source security for science gateways: federated login through CILogon, secure credential management, groups and sharing, and audit logs."
+  links:
+    - { label: "Website", url: "https://airavata.apache.org/custos/" }
+    - { label: "GitHub", url: "https://github.com/apache/airavata-custos" }
+
+- name: "AI2Science"
+  area: interpretable-ai
+  summary: "A research program on what foundation models actually learn about science, and how that structure can be tested and turned into scientific claims."
+  links:
+    - { label: "Website", url: "https://ai2science.github.io" }
+
 - name: "SciGaP"
+  area: cyberinfrastructure
   summary: "Hosted services for science gateways, including user management, workflow execution, and experiment archiving. Built on Apache Airavata."
   links:
     - { label: "Website", url: "https://scigap.org/" }
     - { label: "GitHub", url: "https://github.com/scigap" }
 
 - name: "SMILES"
+  area: cyberinfrastructure
   summary: "Dense lattices of fluorescent dyes that avoid self-quenching, giving programmable, very bright emission."
   links:
     - { label: "Website", url: "https://js2.smiles.scigap.org/" }
     - { label: "GitHub", url: "https://github.com/GT-ARTISAN" }
 
 - name: "AMOS Gateway"
+  area: cyberinfrastructure
   summary: "Free access to state-of-the-art software for atomic, molecular, and optical science, through a coordinated international platform."
   links:
     - { label: "Website", url: "https://amos-gateway.org/" }
     - { label: "GitHub", url: "https://github.com/SciGaP/amp-gateway-django-app" }
 
 - name: "Plasma VLab"
+  area: cyberinfrastructure
   summary: "Virtual laboratory resources for plasma research, with computing access to the Gkeyll code."
   links:
     - { label: "Website", url: "https://vlab.plasmascience.scigap.org/" }
     - { label: "GitHub", url: "https://github.com/GT-ARTISAN/Plasma-VLab" }
 
 - name: "DARPA NODES"
+  area: ai-driven-solutions
   group: participating
   summary: "ARTISAN participates in DARPA’s Network of Optimal Dynamic Energy Signatures program, advancing biophysics-informed deep learning to predict protein function from dynamic signatures."
   links:
     - { label: "Program page", url: "https://www.darpa.mil/research/programs/nodes" }
 
 - name: "AMPF AI Projects"
+  area: cyberinfrastructure
   group: participating
   summary: "ARTISAN contributes cyberinfrastructure expertise to projects with Georgia Tech’s Advanced Manufacturing Pilot Facility, supporting intelligent manufacturing, digital twins, and the path from research prototypes to production-scale systems."
   links:

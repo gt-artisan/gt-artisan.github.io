@@ -6,30 +6,18 @@ lede: "Platforms, tools, and research programs that connect AI, computing, and d
 permalink: /projects/
 ---
 
-{% assign participating = site.data.projects | where: "group", "participating" %}
-
-<section class="page-section">
-  <h2>What we are building</h2>
+{% for area in site.data.research_areas %}
+{% assign area_projects = site.data.projects | where: "area", area.id %}
+<section class="page-section" id="{{ area.id }}">
+  <h2>{{ area.title }}</h2>
+  <p>{{ area.summary }}</p>
   <div class="card-grid">
-    {% for project in site.data.projects %}{% unless project.group == "participating" %}
-    <article class="card{% if project.featured %} card-featured{% endif %}">
-      <h3>{{ project.name }}</h3>
-      <p>{{ project.summary }}</p>
-      {% include project-links.html project=project %}
-    </article>
-    {% endunless %}{% endfor %}
-  </div>
-</section>
-
-<section class="page-section">
-  <h2>Participating projects</h2>
-  <div class="card-grid">
-    {% for project in participating %}
-    <article class="card">
-      <h3>{{ project.name }}</h3>
-      <p>{{ project.summary }}</p>
-      {% include project-links.html project=project %}
+    {% for project in area_projects %}
+    {% assign label = nil %}{% if project.group == "participating" %}{% assign label = "Participating project" %}{% endif %}
+    <article class="card" id="{{ project.name | slugify }}">
+      {% include project-card.html project=project label=label %}
     </article>
     {% endfor %}
   </div>
 </section>
+{% endfor %}

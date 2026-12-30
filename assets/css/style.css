@@ -102,14 +102,9 @@ img { display: block; }
   .link-list a { padding: 6px 12px; } /* easier to tap */
 }
 
-/* The project that leads (`featured` in _data/projects.yml): a larger card across the row */
-.card-featured { grid-column: 1 / -1; }
-.card-featured h3 { font-family: var(--gt-font-slab); font-size: 1.6rem; line-height: 1.3; }
-.card.card-featured p { max-width: 75ch; }
-@media (min-width: 768px) {
-  .card-featured { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 40px; padding: 26px 28px; }
-  .card-featured .link-list { grid-column: 2; grid-row: 1 / span 2; margin: 0; padding: 0; }
-}
+.card .card-label { margin-bottom: 6px; font-size: .875rem; font-weight: 700; line-height: 1.4; color: var(--gold-text); }
+.related-links { align-items: center; margin-top: 24px; }
+.related-links span { margin-right: 4px; font-size: .875rem; font-weight: 700; color: var(--gt-navy); }
 
 /* Points hold ideas, which are not links: a gold rule on top and no box */
 .point-grid { display: grid; gap: 24px 30px; margin: 22px 0 0; padding: 0; list-style: none; }
@@ -235,12 +230,17 @@ img { display: block; }
   .simple-home .sh-why { grid-column: 2; grid-row: 1 / -1; grid-template-columns: 1fr; align-content: center; gap: 32px; margin-top: 0; }
 }
 
-/* Projects: the lead project fills the first row, the other three share the second */
+/* Projects: one per research area, in the same order as the areas above */
 .simple-home .sh-projects { display: grid; gap: 16px; margin: 0 0 18px; padding: 0; list-style: none; }
-.simple-home .sh-projects p { margin: 0; font-size: 1rem; line-height: 1.55; }
+.simple-home .sh-projects p { font-size: 1rem; line-height: 1.55; }
+.simple-home .sh-projects .card-label { font-size: .875rem; }
+.simple-home .sh-after { margin-top: 22px; }
 .simple-home .sh-more { display: flex; flex-wrap: wrap; gap: 8px 28px; }
 @media (min-width: 768px) {
   .simple-home .sh-projects { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 992px) {
+  .simple-home .sh-projects { column-gap: 30px; } /* same columns as the areas above */
 }
 
 /* Publications */

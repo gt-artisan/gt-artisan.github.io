@@ -30,23 +30,24 @@ title: "ARTISAN — Georgia Tech"
   <h2>Areas of focus</h2>
   <p class="sh-note">Our work spans three connected areas, from the models scientists use to the systems that run them.</p>
   <ul class="point-grid">
-    <li><strong>AI-driven solutions for science and engineering.</strong> Foundation and domain models, AI agents, and surrogate models, trained and run at HPC scale.</li>
-    <li><strong>Cyberinfrastructure and distributed systems.</strong> Gateways, workflows, data movement, and identity, connecting laptops, clouds, and national supercomputers.</li>
-    <li><strong>Interpretable AI for scientific discovery.</strong> Methods that show what a scientific model has learned, from protein structure prediction to molecular simulation.</li>
+    {% for area in site.data.research_areas %}
+    <li><strong>{{ area.title }}</strong> {{ area.summary }}</li>
+    {% endfor %}
   </ul>
+  <p class="sh-note sh-after"><a href="{{ '/research/' | relative_url }}">More on our research</a></p>
 </section>
 
 <section class="sh-section" id="projects">
   <p class="sh-eyebrow">Projects</p>
   <h2>What we are building</h2>
   <ul class="sh-projects">
-    {% assign home_projects = site.data.projects | where: "home", true %}
+    {% for area in site.data.research_areas %}
+    {% assign home_projects = site.data.projects | where: "area", area.id | where: "home", true %}
     {% for project in home_projects %}
-    <li class="card{% if project.featured %} card-featured{% endif %}">
-      <h3>{{ project.name }}</h3>
-      <p>{{ project.summary }}</p>
-      {% include project-links.html project=project %}
+    <li class="card">
+      {% include project-card.html project=project label=area.short summary=project.home_summary %}
     </li>
+    {% endfor %}
     {% endfor %}
   </ul>
   <p class="sh-note sh-more"><a href="{{ '/projects/' | relative_url }}">See all {{ site.data.projects.size }} projects</a> <a href="{{ '/scientific-software/' | relative_url }}">Scientific software we maintain</a></p>
