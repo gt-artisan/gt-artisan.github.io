@@ -1,6 +1,6 @@
 # _data/projects.yml
 # Every project is listed on /projects/.
-#   featured: true  -> the lead project: a navy card across the row, on both pages
+#   featured: true  -> the lead project: a larger card across the row, on both pages
 #   home: true      -> also shown on the homepage (three plus the lead project fill the row)
 #   group: participating -> listed under "Participating projects"
 

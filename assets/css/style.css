@@ -5,10 +5,7 @@
 :root {
   --border: var(--gt-border-subtle);
   --muted: var(--gt-muted-text);
-  --tint: #F8F6EE; /* soft background for page titles and every other homepage section */
-  --gold-text: #836735; /* small gold text; the brand's Dark Gold is only 4.2:1 on the tint, below WCAG AA */
-  --on-navy: #D9DFE6; /* running text and gold labels on navy */
-  --gold-on-navy: #E8CF9F;
+  --gold-text: #836735; /* small gold text; the brand's Dark Gold is too light for WCAG AA */
 }
 
 /* =============================================
@@ -54,9 +51,9 @@ img { display: block; }
 /* =============================================
    Inner pages: shared template
    Set `heading` and `lede` in a page's front matter; the layout renders them
-   in a tinted band above the page content.
+   in a full-width band above the page content.
    ============================================= */
-.page-header { background: var(--tint); padding-block: clamp(32px, 5vw, 52px); }
+.page-header { border-bottom: 1px solid var(--border); padding-block: clamp(32px, 5vw, 52px); }
 .page-header h1,
 .page-wrap > h1 { font-size: clamp(2rem, 5vw, 2.75rem); margin-bottom: 14px; }
 .page-header h1:last-child { margin-bottom: 0; }
@@ -105,12 +102,10 @@ img { display: block; }
   .link-list a { padding: 6px 12px; } /* easier to tap */
 }
 
-/* The project that leads (`featured` in _data/projects.yml): a navy card across the row */
-.card-featured { grid-column: 1 / -1; background: var(--gt-navy); border-color: var(--gt-navy); border-top-color: var(--gt-gold); }
-.card-featured h3 { font-family: var(--gt-font-slab); font-size: 1.6rem; line-height: 1.3; color: var(--gt-white); }
-.card.card-featured p { max-width: 75ch; color: var(--on-navy); }
-.card-featured .link-list a { background: none; border-color: var(--gt-gold); color: var(--gt-white); }
-.card-featured .link-list a:hover { background: var(--gt-white); border-color: var(--gt-white); color: var(--gt-navy); }
+/* The project that leads (`featured` in _data/projects.yml): a larger card across the row */
+.card-featured { grid-column: 1 / -1; }
+.card-featured h3 { font-family: var(--gt-font-slab); font-size: 1.6rem; line-height: 1.3; }
+.card.card-featured p { max-width: 75ch; }
 @media (min-width: 768px) {
   .card-featured { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 40px; padding: 26px 28px; }
   .card-featured .link-list { grid-column: 2; grid-row: 1 / span 2; margin: 0; padding: 0; }
@@ -196,7 +191,7 @@ img { display: block; }
 
 /* =============================================
    Homepage (.simple-home)
-   Every .sh-section spans the window so it can carry a background color; its
+   Every .sh-section spans the window so the line above it can too; its
    side padding lines the content up with .gt-container (see --container).
    ============================================= */
 .simple-home {
@@ -205,7 +200,7 @@ img { display: block; }
   line-height: 1.62;
 }
 .simple-home .sh-section { padding: clamp(40px, 5vw, 60px) calc((100% - var(--container)) / 2 + 15px); }
-.simple-home .sh-section:nth-of-type(2n + 3) { background: var(--tint); } /* every other one, after the opening band */
+.simple-home .sh-section + .sh-section { border-top: 1px solid var(--sh-line); }
 .simple-home h1 { font-size: clamp(2.2rem, 5vw, 3.25rem); line-height: 1.1; font-weight: 700; margin: 0 0 20px; max-width: 25ch; text-wrap: balance; }
 .simple-home h2 { font-size: clamp(1.6rem, 3vw, 1.9rem); font-weight: 700; line-height: 1.22; margin: 0 0 18px; text-wrap: balance; }
 .simple-home p { margin: 0 0 13px; max-width: 64ch; color: var(--sh-muted); }
@@ -216,35 +211,20 @@ img { display: block; }
 .simple-home .sh-lede { font-size: clamp(1.08rem, 2.2vw, 1.2rem); line-height: 1.62; max-width: 62ch; text-wrap: pretty; }
 .simple-home .sh-note { font-size: 1rem; }
 
-/* Navy surfaces: the opening band and the email address */
-.simple-home .sh-hero,
-.simple-home .sh-contact-main { background: var(--gt-navy); color: var(--on-navy); }
-.simple-home .sh-contact-main { border-color: var(--gt-navy); border-top-color: var(--gt-gold); }
-.simple-home .sh-hero h1,
-.simple-home .sh-hero h2,
-.simple-home .sh-contact-main .sh-email { color: var(--gt-white); }
-.simple-home .sh-hero p,
-.simple-home .sh-contact-main p { color: var(--on-navy); }
-.simple-home .sh-contact-main .sh-plabel { color: var(--gold-on-navy); }
-/* Links added to text on navy take the text's color */
-.sh-hero p a,
-.sh-contact-main p a,
-.card-featured p a { color: inherit; }
-
 /* Opening band: headline and buttons on the left, the two reasons on the right */
 .simple-home .sh-hero { padding-block: clamp(40px, 5.5vw, 68px); }
 .simple-home .sh-hero .sh-lede { margin: 0; }
 .simple-home .sh-hero .sh-accent-cross,
-.simple-home .sh-hero .sh-accent-scale { color: var(--gold-on-navy); font-weight: 700; }
+.simple-home .sh-hero .sh-accent-scale { color: var(--gold-text); font-weight: 700; }
 
 .simple-home .sh-actions { display: flex; flex-wrap: wrap; gap: 10px; align-self: start; margin-top: 28px; }
-.simple-home .sh-btn { display: inline-block; padding: 9px 17px; border-radius: 3px; border: 1px solid var(--gt-white); color: var(--gt-white); text-decoration: none; font-size: .92rem; font-weight: 600; }
-.simple-home .sh-btn:hover { background: var(--gt-white); color: var(--gt-navy); }
+.simple-home .sh-btn { display: inline-block; padding: 9px 17px; border-radius: 3px; border: 1px solid var(--gt-navy); color: var(--gt-navy); text-decoration: none; font-size: .92rem; font-weight: 600; }
+.simple-home .sh-btn:hover { background: var(--gt-navy); border-color: var(--gt-navy); color: var(--gt-white); }
 .simple-home .sh-btn-solid { background: var(--gt-buzz); border-color: var(--gt-buzz); color: var(--gt-navy); }
 
 .simple-home .sh-why { display: grid; gap: 26px; margin-top: 36px; }
 .simple-home .sh-why-item { min-width: 0; padding: 2px 0 2px 20px; border-left: 3px solid var(--gt-gold); }
-.simple-home .sh-hero .sh-why-kicker { color: var(--gold-on-navy); font-size: .875rem; font-weight: 700; letter-spacing: .11em; line-height: 1.3; text-transform: uppercase; margin-bottom: 8px; }
+.simple-home .sh-hero .sh-why-kicker { color: var(--gold-text); font-size: .875rem; font-weight: 700; letter-spacing: .11em; line-height: 1.3; text-transform: uppercase; margin-bottom: 8px; }
 .simple-home .sh-why h2 { font-size: 1.25rem; line-height: 1.3; margin-bottom: 6px; }
 .simple-home .sh-why-item > p:last-child { font-size: 1rem; line-height: 1.58; }
 @media (min-width: 640px) {
@@ -289,7 +269,6 @@ img { display: block; }
 .simple-home .sh-contact > div { min-width: 0; }
 .simple-home .sh-contact-more p + .sh-plabel { margin-top: 22px; }
 .simple-home .sh-email { font-size: clamp(1.15rem, 2.4vw, 1.4rem); font-weight: 700; text-decoration-color: var(--gt-buzz); overflow-wrap: anywhere; }
-.simple-home .sh-contact-main .sh-email:hover { color: var(--gold-on-navy); }
 @media (min-width: 992px) {
   .simple-home .sh-contact { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .simple-home .sh-contact-more { padding-top: 23px; } /* lines its label up with the one inside the card */

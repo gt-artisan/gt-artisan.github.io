@@ -152,9 +152,6 @@ svg {
 }
 
 /* Navy is invisible on navy, so use Buzz there */
-.sh-hero :focus-visible,
-.card-featured :focus-visible,
-.sh-contact-main :focus-visible,
 .gt-global-footer :focus-visible {
   outline-color: var(--gt-buzz);
 }
@@ -426,7 +423,7 @@ h3.gt-unit-subtitle {
   font-size: 0.875rem;
 }
 
-/* The homepage ends in a tinted section that runs into the footer */
+/* The homepage sections bring their own bottom padding */
 .home-page .gt-global-footer {
   margin-top: 0;
 }
@@ -538,10 +535,7 @@ h3.gt-unit-subtitle {
   }
 
   .gt-top-bar,
-  .gt-global-footer,
-  .simple-home .sh-hero,
-  .simple-home .sh-contact-main,
-  .card-featured {
+  .gt-global-footer {
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
