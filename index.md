@@ -6,35 +6,52 @@ title: "ARTISAN — Georgia Tech"
 <div class="simple-home">
 
 <section class="sh-section sh-hero">
-  <h1>Where science, AI, and infrastructure come together.</h1>
-  <p class="sh-lede">We bring science, AI, and high-performance computing together. Grand scientific challenges demand <span class="sh-accent-cross">interdisciplinary</span> teams that combine domain insight, advanced models, and HPC infrastructure <span class="sh-accent-scale">at scale</span>.</p>
+  <h1>How does AI change the questions scientists can ask?</h1>
+  <p class="sh-lede">Decades ago, computational science let us run experiments in simulation that we could never run in a lab. Today, AI is changing how we choose which experiments to run and what we can learn from them.</p>
+  <p class="sh-lede">At ARTISAN, we start with a question that scientists at Georgia Tech and beyond have struggled to answer. We work with them to rethink the problem, advance the AI methods it demands, and build the open source software and computing systems to test new ideas.</p>
   <div class="sh-actions">
-    <a class="sh-btn sh-btn-solid" href="#contact">Bring us a challenge</a>
-    <a class="sh-btn" href="{{ '/projects/' | relative_url }}">See our projects</a>
-  </div>
-  <div class="sh-why" aria-label="Why interdisciplinary work and scale matter">
-    <article class="sh-why-item sh-why-cross">
-      <p class="sh-why-kicker">Why interdisciplinary?</p>
-      <h2>Grand challenges cross boundaries.</h2>
-      <p>Combining scientific expertise with AI and deep engineering engagement is key to addressing grand scientific challenges.</p>
-    </article>
-    <article class="sh-why-item sh-why-scale">
-      <p class="sh-why-kicker">Why scale?</p>
-      <h2>Capability grows with scale.</h2>
-      <p>Scalable approaches have transformative power. Grand challenges often require data, training, and infrastructure at scale.</p>
-    </article>
+    <a class="sh-btn sh-btn-solid" href="#contact">Bring us a research question</a>
+    <a class="sh-btn" href="{{ '/projects/' | relative_url }}">Explore our projects</a>
   </div>
 </section>
 
 <section class="sh-section" id="research">
-  <h2>Areas of focus</h2>
-  <p class="sh-note">Our work spans three connected areas, from the models scientists use to the systems that run them.</p>
-  <ul class="point-grid">
-    {% for area in site.data.research_areas %}
-    <li><strong>{{ area.title }}</strong> {{ area.summary }}</li>
-    {% endfor %}
-  </ul>
+  <h2>Questions we’re working on</h2>
+  <div class="sh-questions">
+    <article>
+      <h3>Where is a more accurate calculation worth the cost?</h3>
+      <p>Our team used machine learning to estimate the error in different methods for calculating how molecules interact. That could help chemists decide where extra computing time will make a difference.</p>
+      {% comment %}Numbers: arXiv:2511.17753, HF/aug-cc-pVDZ/CP against the CCSD(T)/CBS/CP reference. Bar widths are to scale.{% endcomment %}
+      <figure class="sh-bars">
+        <figcaption>Average error of one low-cost method, in kcal/mol</figcaption>
+        <dl>
+          <div><dt>On its own</dt><dd><span class="sh-bar" style="width: 100%"></span>2.89</dd></div>
+          <div><dt>With the machine learning correction</dt><dd><span class="sh-bar" style="width: 2.8%"></span>0.08</dd></div>
+        </dl>
+        <p>From one test on the study’s dataset. A smaller error means closer agreement with its high-accuracy reference.</p>
+      </figure>
+      <p class="link-list"><a href="https://arxiv.org/abs/2511.17753">Read the study<span class="visually-hidden"> on quantum chemistry methods</span></a></p>
+    </article>
+    <article>
+      <h3>What makes a protein structure prediction accurate?</h3>
+      <p>The answer can depend on the protein. We study which parts of a model matter and build tools that let researchers see what happens inside it.</p>
+      <p class="sh-plabel">The finding</p>
+      <p>In a study of the OpenFold model, some components mattered for most proteins, while the importance of others varied. For several, it was linked to the protein’s length.</p>
+      <p class="sh-plabel">The tool</p>
+      <p>VizFold, a related project, lets researchers explore protein structure models in the browser.</p>
+      <p class="link-list"><a href="https://arxiv.org/abs/2511.14781">Read the study<span class="visually-hidden"> of OpenFold</span></a> <a href="https://vizfold.github.io/">Explore VizFold</a></p>
+    </article>
+  </div>
   <p class="sh-note sh-after"><a href="{{ '/research/' | relative_url }}">More on our research</a></p>
+</section>
+
+<section class="sh-section" id="approach">
+  <h2>What it takes to test an idea</h2>
+  <ul class="point-grid">
+    <li><strong>Models and scientific tests</strong> We start by asking what evidence would change a scientist’s mind. That decision guides how we design a model, what we compare it with, and where we look for failures.</li>
+    <li><strong>AI harnesses</strong> A model needs software around it to connect data and scientific tools, run comparisons, and record the results. We call this an AI harness. The <a href="https://github.com/cyber-shuttle/cybershuttle-ai4science-foundry">Cybershuttle AI4Science Foundry</a> is a community registry where teams can share models, workflows, and benchmarks.</li>
+    <li><strong>Cyberinfrastructure and open source</strong> Large experiments need computing power that is easy to reach. Through open source projects such as <a href="https://airavata.apache.org/">Apache Airavata</a>, other teams can adapt the software that runs scientific workflows and contribute improvements.</li>
+  </ul>
 </section>
 
 <section class="sh-section" id="projects">
@@ -53,13 +70,33 @@ title: "ARTISAN — Georgia Tech"
   <p class="sh-note sh-more"><a href="{{ '/projects/' | relative_url }}">See all {{ site.data.projects.size }} projects</a> <a href="{{ '/open-source/' | relative_url }}">Explore our open source software</a></p>
 </section>
 
+<section class="sh-section" id="contact">
+  <p class="sh-eyebrow">Work with us</p>
+  <h2>What question have you had to set aside?</h2>
+  <p class="sh-lede">Tell us what you want to understand, what gets in the way, and what evidence would help you move forward. You can start a conversation with us while the question is still taking shape.</p>
+
+  <div class="sh-contact">
+    <div class="card sh-contact-main">
+      <p class="sh-plabel">Write to the center</p>
+      <p><a class="sh-email" href="mailto:artisan@groups.gatech.edu">artisan@groups.gatech.edu</a></p>
+      <p class="sh-note">This reaches the whole team. You do not need a finished plan or a funded project to get in touch.</p>
+    </div>
+
+    <div class="sh-contact-more">
+      <p class="sh-plabel">Or reach out directly</p>
+      <p>Contact the Center Director, <a href="{{ '/people/' | relative_url }}#suresh-marru">Suresh Marru</a>, or look through the <a href="{{ '/people/' | relative_url }}">individual team profiles</a> for a specific contact.</p>
+      <p class="sh-plabel">Already have a Nexus award?</p>
+      <p>The Advanced AI for Science Collaboration (AASC) pairs research teams with AI, HPC, and research engineering experts to turn promising AI4Science prototypes into scalable, reusable, and reproducible capability. It requires an active Nexus access award and does not provide computing resources.</p>
+    </div>
+  </div>
+</section>
+
 <section class="sh-section" id="publications">
   <p class="sh-eyebrow">Publications</p>
   <h2>Selected publications</h2>
   <ul class="sh-pubs">
     <li><span class="sh-ptitle">Federated HPC Account Provisioning Using CILogon, COmanage, and PAM-Based OAuth2 Device Flow.</span> Jayathilake, Jayawardana, Wannipurage, and Marru. PEARC '26, Article 67, 2026. <a class="sh-pid" href="https://doi.org/10.1145/3785462.3815896">doi:10.1145/3785462.3815896</a></li>
     <li><span class="sh-ptitle">A Composable and Modular Framework for Protein Structure Prediction on HPC.</span> Vennamreddy, Virani, Yin, Ramasubramanian, Ramasamy, Krishnan, and Marru. PEARC '26, 2026. <a class="sh-pid" href="https://doi.org/10.1145/3785462.3815886">doi:10.1145/3785462.3815886</a></li>
-    <li><span class="sh-ptitle">&Delta;-ML ensembles for selecting quantum chemistry methods to compute intermolecular interactions.</span> Wallace, Sherrill, and Krishnan, 2025. <a class="sh-pid" href="https://arxiv.org/abs/2511.17753">arXiv:2511.17753</a></li>
   </ul>
   <p class="sh-note"><a href="{{ '/publications/' | relative_url }}">See all {{ site.data.publications.size }} publications</a></p>
 </section>
@@ -90,28 +127,6 @@ title: "ARTISAN — Georgia Tech"
     <a class="sh-logo sh-logo-fine" href="https://gra.org/"><img src="{{ '/assets/images/partners/gra.png' | relative_url }}" alt="Georgia Research Alliance"></a>
   </div>
   <p class="sh-note"><a href="{{ '/partners/' | relative_url }}">See our industry, university, and Georgia Tech partners</a></p>
-</section>
-
-<section class="sh-section" id="contact">
-  <p class="sh-eyebrow">Work with us</p>
-  <h2>Have a scientific challenge?</h2>
-  <p class="sh-lede">A collaboration starts with the scientific problem, not the technology.</p>
-  <p>Tell us what you are trying to solve. We work with research teams at Georgia Tech and beyond to shape the approach, build the methods and software, and run them at the scale the science demands. You do not need a finished plan or a funded project to get in touch.</p>
-
-  <div class="sh-contact">
-    <div class="card sh-contact-main">
-      <p class="sh-plabel">Write to the center</p>
-      <p><a class="sh-email" href="mailto:artisan@groups.gatech.edu">artisan@groups.gatech.edu</a></p>
-      <p class="sh-note">This reaches the whole team. It helps to say what the scientific question is, and where you need collaboration: the science, the data, AI methods, or the computing.</p>
-    </div>
-
-    <div class="sh-contact-more">
-      <p class="sh-plabel">Or reach out directly</p>
-      <p>Contact the Center Director, <a href="{{ '/people/' | relative_url }}#suresh-marru">Suresh Marru</a>, or look through the <a href="{{ '/people/' | relative_url }}">individual team profiles</a> for a specific contact.</p>
-      <p class="sh-plabel">Already have a Nexus award?</p>
-      <p>The Advanced AI for Science Collaboration (AASC) pairs research teams with AI, HPC, and research engineering experts to turn promising AI4Science prototypes into scalable, reusable, and reproducible capability. It requires an active Nexus access award and does not provide computing resources.</p>
-    </div>
-  </div>
 </section>
 
 </div>

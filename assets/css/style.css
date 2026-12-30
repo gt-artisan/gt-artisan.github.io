@@ -208,28 +208,29 @@ img { display: block; }
 .simple-home .sh-lede { font-size: clamp(1.08rem, 2.2vw, 1.2rem); line-height: 1.62; max-width: 62ch; text-wrap: pretty; }
 .simple-home .sh-note { font-size: 1rem; }
 
-/* Opening band: headline and buttons on the left, the two reasons on the right */
+/* Opening */
 .simple-home .sh-hero { padding-block: clamp(40px, 5.5vw, 68px); }
-.simple-home .sh-hero .sh-lede { margin: 0; }
-.simple-home .sh-hero .sh-accent-cross,
-.simple-home .sh-hero .sh-accent-scale { color: var(--gold-text); font-weight: 700; }
-
+.simple-home .sh-hero .sh-lede { max-width: 68ch; margin-bottom: 14px; }
 .simple-home .sh-actions { display: flex; flex-wrap: wrap; gap: 10px; align-self: start; margin-top: 28px; }
 .simple-home .sh-btn { display: inline-block; padding: 9px 17px; border-radius: 3px; border: 1px solid var(--gt-navy); color: var(--gt-navy); text-decoration: none; font-size: .92rem; font-weight: 600; }
 .simple-home .sh-btn:hover { background: var(--gt-navy); border-color: var(--gt-navy); color: var(--gt-white); }
 .simple-home .sh-btn-solid { background: var(--gt-buzz); border-color: var(--gt-buzz); color: var(--gt-navy); }
 
-.simple-home .sh-why { display: grid; gap: 26px; margin-top: 36px; }
-.simple-home .sh-why-item { min-width: 0; padding: 2px 0 2px 20px; border-left: 3px solid var(--gt-gold); }
-.simple-home .sh-hero .sh-why-kicker { color: var(--gold-text); font-size: .875rem; font-weight: 700; letter-spacing: .11em; line-height: 1.3; text-transform: uppercase; margin-bottom: 8px; }
-.simple-home .sh-why h2 { font-size: 1.25rem; line-height: 1.3; margin-bottom: 6px; }
-.simple-home .sh-why-item > p:last-child { font-size: 1rem; line-height: 1.58; }
-@media (min-width: 640px) {
-  .simple-home .sh-why { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media (min-width: 992px) {
-  .simple-home .sh-hero { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: 72px; }
-  .simple-home .sh-why { grid-column: 2; grid-row: 1 / -1; grid-template-columns: 1fr; align-content: center; gap: 32px; margin-top: 0; }
+/* Research questions */
+.simple-home .sh-questions { display: grid; gap: 36px 48px; }
+.simple-home .sh-questions article { display: flex; flex-direction: column; min-width: 0; padding-top: 20px; border-top: 3px solid var(--gt-gold); }
+.simple-home .sh-questions h3 { margin: 0 0 10px; font-size: 1.3rem; line-height: 1.3; text-wrap: balance; }
+.simple-home .sh-questions .sh-plabel { margin: 6px 0 4px; }
+.simple-home .sh-questions .link-list { margin-top: auto; padding-top: 10px; }
+.simple-home .sh-bars { margin: 6px 0 14px; }
+.simple-home .sh-bars figcaption { font-weight: 700; line-height: 1.4; color: var(--gt-navy); }
+.simple-home .sh-bars dl { display: grid; gap: 10px; margin: 12px 0; }
+.simple-home .sh-bars dt { font-size: .9375rem; line-height: 1.4; }
+.simple-home .sh-bars dd { display: flex; align-items: center; gap: 10px; margin: 3px 0 0; padding-right: 3.25rem; font-weight: 700; color: var(--gt-navy); }
+.simple-home .sh-bar { height: 18px; min-width: 3px; background: var(--gt-dark-gold); border-radius: 0 2px 2px 0; flex: none; }
+.simple-home .sh-bars p { font-size: .9375rem; line-height: 1.5; }
+@media (min-width: 768px) {
+  .simple-home .sh-questions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 /* Projects: one per research area, in the same order as the areas above */
