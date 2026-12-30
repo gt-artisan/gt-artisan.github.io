@@ -12,8 +12,13 @@ permalink: /publications/
   {% assign pubs_sorted = pubs | sort: "year" | reverse %}
   {% assign years = pubs_sorted | map: "year" | uniq %}
 
+  <nav class="pub-years" aria-label="Publications by year">
+    <p>{{ pubs.size }} publications. Jump to a year:</p>
+    <div class="link-list">{% for y in years %}<a href="#y{{ y }}">{{ y }}</a>{% endfor %}</div>
+  </nav>
+
   {% for y in years %}
-  <section class="page-section">
+  <section class="page-section" id="y{{ y }}">
   <h2>{{ y }}</h2>
   <ul class="pub-items">
     {% for p in pubs_sorted %}
@@ -31,7 +36,7 @@ permalink: /publications/
 
         {% if p.authors and p.authors.size > 0 %}
         {% comment %}BibTeX stores some names as "Last, First"; show them all as "First Last".{% endcomment %}
-        <span class="pub-item-authors">{% for a in p.authors %}{% assign parts = a | split: ", " %}{% if parts.size == 2 %}{{ parts[1] }} {{ parts[0] }}{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</span>
+        <span class="pub-item-authors">{% for a in p.authors %}{% assign parts = a | split: ", " %}{% if a == "others" %}et al.{% elsif parts.size == 2 %}{{ parts[1] }} {{ parts[0] }}{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</span>
         {% endif %}
 
         {% if p.venue %}
@@ -48,6 +53,6 @@ permalink: /publications/
   <p>No publications found.</p>
 {% endif %}
 
-{% comment %}This list is generated from _data/publications.bib. Add an entry there and the page updates on the next build.{% endcomment %}
+{% comment %}This list is generated from _data/publications.bib. Add an entry there and the page updates on the next build. End a shortened author list with "and others" to show "et al."{% endcomment %}
 
 </div>

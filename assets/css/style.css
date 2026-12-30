@@ -178,6 +178,8 @@ img { display: block; }
 .pub-item-title { font-weight: 500; line-height: 1.45; }
 .pub-item-authors, .pub-item-venue { font-size: .9375rem; line-height: 1.5; color: var(--muted); }
 .pub-item-venue { font-style: italic; }
+.pub-years { margin-bottom: 32px; }
+.pub-years p { margin: 0 0 10px; }
 .pub-list .page-section + .page-section { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--border); }
 @media (min-width: 768px) {
   .pub-list .page-section { display: grid; grid-template-columns: 9rem minmax(0, 1fr); align-items: start; }

@@ -208,3 +208,2103 @@
   venue: arXiv preprint
   url: https://arxiv.org/abs/2511.17753
   arxiv: '2511.17753'
+- id: jayathilake2026policyconstrained
+  type: inproceedings
+  title: Policy-Constrained Delegated Access for HPC
+  year: 2026
+  authors:
+  - Jayathilake, Lahiru
+  - Jayawardana, Yasith
+  - Wannipurage, Dimuthu
+  - Basney, Jim
+  - Marru, Suresh
+  venue: 'SC26: International Conference for High Performance Computing, Networking,
+    Storage, and Analysis'
+- id: 10.1145/3626203.3670623
+  type: inproceedings
+  title: 'Enhancing Research Productivity: Seamless Integration of Personal Devices
+    and HPC Resources with the Cybershuttle Notebook Gateway'
+  year: 2024
+  authors:
+  - Jayawardana, Yasith
+  - Wannipurage, Dimuthu
+  - Abeysinghe, Eroma
+  - Marru, Suresh
+  venue: 'Practice and Experience in Advanced Research Computing 2024: Human Powered
+    Computing'
+  doi: 10.1145/3626203.3670623
+  url: https://doi.org/10.1145/3626203.3670623
+- id: wentzcovitch2023sciencegateway
+  type: inproceedings
+  title: A Science Gateway for Mineral and Rock Physics
+  year: 2023
+  authors:
+  - Wentzcovitch, R.
+  - Lehnert, K.
+  - Hwang, Lorraine
+  - Marru, Suresh
+  - Navrotsky, A.
+  - others
+  venue: AGU Fall Meeting 2023
+- id: 10.5772/intechopen.110144
+  type: incollection
+  title: 'Science Gateways and AI/ML: How Can Gateway Concepts and Solutions Meet
+    the Needs in Data Science?'
+  year: 2023
+  authors:
+  - Gesing, Sandra
+  - Pierce, Marlon
+  - Marru, Suresh
+  - Zentner, Michael
+  - Huff, Kathryn
+  - Bradley, Shannon
+  - B. Cleveland, Sean
+  - R. Brandt, Steven
+  - Ramnath, Rajiv
+  - Kee, Kerk
+  - Dahan, Maytal
+  - M. Villegas Martínez, Braulio
+  - Contreras Sepulveda, Wilmer
+  - J. Sánchez Mondragón, José
+  venue: Critical Infrastructure - Modern Approach and New Developments
+  doi: 10.5772/intechopen.110144
+  url: https://doi.org/10.5772/intechopen.110144
+- id: 10.1145/3491418.3535177
+  type: inproceedings
+  title: 'Custos Secrets: a Service for Managing User-Provided Resource Credential
+    Secrets for Science Gateways'
+  year: 2022
+  authors:
+  - Ranawaka, Isuru
+  - Goonasekara, Nuwan
+  - Afgan, Enis
+  - Basney, Jim
+  - Marru, Suresh
+  - Pierce, Marlon
+  venue: Practice and Experience in Advanced Research Computing
+  doi: 10.1145/3491418.3535177
+  url: https://doi.org/10.1145/3491418.3535177
+- id: 10.1145/3491418.3530296
+  type: inproceedings
+  title: A Framework to capture and reproduce the Absolute State of Jupyter Notebooks
+  year: 2022
+  authors:
+  - Wannipurage, Dimuthu
+  - Marru, Suresh
+  - Pierce, Marlon
+  venue: Practice and Experience in Advanced Research Computing
+  doi: 10.1145/3491418.3530296
+  url: https://doi.org/10.1145/3491418.3530296
+- id: hancock2022acceptancetest
+  type: misc
+  title: Acceptance Test Results for the Jetstream2 Production Environment
+  year: 2022
+  authors:
+  - Hancock, David Y.
+  - Turner, G.
+  - Weakley, L. M.
+  - Teige, S.
+  - Lowe, John Michael
+  - Bird, Stephen
+  - Michael, Scott
+  - others
+- id: wannipurage2022experienceswith
+  type: misc
+  title: Experiences with managing data parallel computational workflows for High-throughput
+    Fragment Molecular Orbital (FMO) Calculations
+  year: 2022
+  authors:
+  - Wannipurage, Dimuthu
+  - Deb, Indrajit
+  - Abeysinghe, Eroma
+  - Pamidighantam, Sudhakar
+  - Marru, Suresh
+  - Pierce, Marlon
+  - Frank, Aaron T.
+  venue: arXiv preprint
+  url: https://arxiv.org/abs/2201.12237
+  arxiv: '2201.12237'
+- id: 10.1145/3437359.3465565
+  type: inproceedings
+  title: 'Jetstream2: Accelerating cloud computing via Jetstream'
+  year: 2021
+  authors:
+  - Hancock, David Y.
+  - Fischer, Jeremy
+  - Lowe, John Michael
+  - Snapp-Childs, Winona
+  - Pierce, Marlon
+  - Marru, Suresh
+  - Coulter, J. Eric
+  - Vaughn, Matthew
+  - Beck, Brian
+  - Merchant, Nirav
+  - Skidmore, Edwin
+  - Jacobs, Gwen
+  venue: Practice and Experience in Advanced Research Computing
+  doi: 10.1145/3437359.3465565
+  url: https://doi.org/10.1145/3437359.3465565
+- id: 10.1145/3437359.3465576
+  type: inproceedings
+  title: Common Resource Descriptions for Interoperable Gateway Cyberinfrastructure
+  year: 2021
+  authors:
+  - Stubbs, Joe
+  - Marru, Suresh
+  - Mejia, Daniel
+  - Navarro, John-Paul
+  - Franz, Eric
+  - Black, Steve
+  - Wannipurage, Dimuthu
+  - Pamidighantam, Sudhakar
+  - Stirm, Claire
+  - Dahan, Maytal
+  - Pierce, Marlon
+  - Zentner, Michael
+  venue: Practice and Experience in Advanced Research Computing
+  doi: 10.1145/3437359.3465576
+  url: https://doi.org/10.1145/3437359.3465576
+- id: ranawaka2021experienceswith
+  type: misc
+  title: Experiences with Integrating Custos Security Services
+  year: 2021
+  authors:
+  - Ranawaka, Isuru
+  - Liyanage, Samitha
+  - Baker, Dannon
+  - Mahmoud, Alexandru
+  - Graham, Juleen
+  - Fleury, Terry
+  - Wannipurage, Dimuthu
+  - Ma, Yu
+  - Afgan, Enis
+  - Basney, Jim
+  - Marru, Suresh
+  - Pierce, Marlon
+  venue: arXiv preprint
+  url: https://arxiv.org/abs/2107.04172
+  arxiv: '2107.04172'
+- id: 10.1109/ccgrid51090.2021.00036
+  type: inproceedings
+  title: 'User-Centric Design and Evolvable Architecture for Science Gateways: A Case
+    Study'
+  year: 2021
+  authors:
+  - Marru, Suresh
+  - Kuruvilla, Tanya
+  - Abeysinghe, Eroma
+  - McMullen, Donald
+  - Pierce, Marlon
+  - Morgan, David Gene
+  - Tait, Steven L.
+  - Innes, Roger W.
+  venue: 2021 IEEE/ACM 21st International Symposium on Cluster, Cloud and Internet
+    Computing (CCGrid)
+  doi: 10.1109/ccgrid51090.2021.00036
+  url: https://doi.org/10.1109/ccgrid51090.2021.00036
+- id: 10.1109/hustprotools51951.2020.00010
+  type: inproceedings
+  title: 'Integrating Science Gateways with Secure Cloud Computing Resources: An Examination
+    of Two Deployment Patterns and Their Requirements'
+  year: 2020
+  authors:
+  - Pierce, Marlon E.
+  - Marru, Suresh
+  venue: 2020 IEEE/ACM International Workshop on HPC User Support Tools (HUST) and
+    Workshop on Programming and Performance Visualization Tools (ProTools)
+  doi: 10.1109/hustprotools51951.2020.00010
+  url: https://doi.org/10.1109/hustprotools51951.2020.00010
+- id: 10.1016/j.future.2019.07.018
+  type: article
+  title: Managing authentication and authorization in distributed science gateway
+    middleware
+  year: 2020
+  authors:
+  - Christie, Marcus A.
+  - Bhandar, Anuj
+  - Nakandala, Supun
+  - Marru, Suresh
+  - Abeysinghe, Eroma
+  - Pamidighantam, Sudhakar
+  - Pierce, Marlon E.
+  venue: Future Generation Computer Systems
+  doi: 10.1016/j.future.2019.07.018
+  url: https://doi.org/10.1016/j.future.2019.07.018
+- id: 10.1145/3425306.3444793
+  type: inproceedings
+  title: Deep dive into constructing containers for scientific computing and gateways
+  year: 2020
+  authors:
+  - Coulter, Eric
+  - Fischer, Jeremy
+  - Bird, Stephen
+  - Sudarshan, Sanjana
+  - Vaillancourt, Peter
+  - Marru, Suresh
+  venue: Proceedings of the Conference on Practice and Experience in Advanced Research
+    Computing
+  doi: 10.1145/3425306.3444793
+  url: https://doi.org/10.1145/3425306.3444793
+- id: 10.1145/3311790.3400853
+  type: inproceedings
+  title: 'TopPIC Gateway: A Web Gateway for Top-Down Mass Spectrometry Data Interpretation'
+  year: 2020
+  authors:
+  - Choi, In Kwon
+  - Abeysinghe, Eroma
+  - Coulter, Eric
+  - Marru, Suresh
+  - Pierce, Marlon
+  - Liu, Xiaowen
+  venue: Practice and Experience in Advanced Research Computing
+  doi: 10.1145/3311790.3400853
+  url: https://doi.org/10.1145/3311790.3400853
+- id: 10.1145/3311790.3400848
+  type: inproceedings
+  title: 'Toward Interoperable Cyberinfrastructure: Common Descriptions for Computational
+    Resources and Applications'
+  year: 2020
+  authors:
+  - Stubbs, Joe
+  - Marru, Suresh
+  - Mejia, Daniel
+  - Katz, Daniel S.
+  - Chard, Kyle
+  - Dahan, Maytal
+  - Pierce, Marlon
+  - Zentner, Michael
+  venue: Practice and Experience in Advanced Research Computing
+  doi: 10.1145/3311790.3400848
+  url: https://doi.org/10.1145/3311790.3400848
+- id: 10.1145/3311790.3396650
+  type: inproceedings
+  title: An extensible Django-based web portal for Apache Airavata
+  year: 2020
+  authors:
+  - Christie, Marcus
+  - Marru, Suresh
+  - Abeysinghe, Eroma
+  - Upeksha, Dimuthu
+  - Pamidighantam, Sudhakar
+  - Paul Adithela, Stephen
+  - Mathulla, Eldho
+  - Bisht, Aarushi
+  - Rastogi, Shivam
+  - Pierce, Marlon
+  venue: Practice and Experience in Advanced Research Computing
+  doi: 10.1145/3311790.3396650
+  url: https://doi.org/10.1145/3311790.3396650
+- id: wannipurage2020opensource
+  type: misc
+  title: An open source managed file transfer framework for science gateways
+  year: 2020
+  authors:
+  - Wannipurage, Dimuthu
+  - Marru, Suresh
+  - Abeysinghe, Eroma
+  - Ranawaka, Isuru
+  - Branam, A.
+  - others
+  venue: Open Science Framework
+  url: https://osf.io/j5t97
+- id: babbarsebens2019interactwelscience
+  type: inproceedings
+  title: 'InterACTWEL Science Gateway for Adaptation Planning in Food-Energy-Water
+    Sectors of Local Communities: Data, Methods, Lessons Learned and Future Directions'
+  year: 2019
+  authors:
+  - Babbar-Sebens, Meghna
+  - Rivera, Samuel J.
+  - Giles, Nicholas
+  - Tilt, Jenna H.
+  - Reimer, J.
+  - Murthy, Gautam
+  - Mukhopadhyay, Sourav Kumar
+  - Durresi, Arjan
+  - Marru, Suresh
+  - Pierce, M. E.
+  venue: AGU Fall Meeting Abstracts
+  url: https://ui.adsabs.harvard.edu/abs/2019AGUFMGC31H1363B/abstract
+- id: babbarsebens2019stakeholderdriven
+  type: inproceedings
+  title: Stakeholder-Driven Adaptation Planning of Food-Energy-Water Nexus in Local
+    Communities
+  year: 2019
+  authors:
+  - Babbar-Sebens, Meghna
+  - Rivera, Samuel J.
+  - Giles, Nicholas
+  - Tilt, Jenna H.
+  - Reimer, Jeffrey J.
+  - Murthy, G. R. K.
+  - Mukhopadhyay, Sourav Kumar
+  - Durresi, Arjan
+  - Marru, S.
+  - Pierce, M. E.
+  venue: AGU Fall Meeting Abstracts
+  url: https://ui.adsabs.harvard.edu/abs/2019AGUFMGC42A..01B/abstract
+- id: marru2019sciencegateway
+  type: misc
+  title: Science Gateway Use Cases, version 1.1
+  year: 2019
+  authors:
+  - Marru, Suresh
+  - Alameda, Jay
+  - Gunathilake, Lahiru
+  - Liu, Yan
+  - Martin, S.
+  - Middleton, D.
+  - others
+- id: pierce2019scientificworkflow
+  type: misc
+  title: Scientific Workflow Use Cases, version 1.1
+  year: 2019
+  authors:
+  - Pierce, Marlon E.
+  - Madduri, R.
+  - Marru, Suresh
+- id: basney2019trustedpearc19
+  type: inproceedings
+  title: 'Trusted CI: PEARC19 Workshop'
+  year: 2019
+  authors:
+  - Basney, Jim
+  - Welch, Von
+  - Brunson, Dana
+  - Shankar, Anurag
+  - Avila, Kay
+  - Krenz, Mark
+  - Del Vento, Davide
+  - Chourasia, Amit
+  - Wong, Mona
+  - Marru, Suresh
+  - Adams, E. Eric
+  - Weitzel, Derek
+  - Trivedi, Shivam
+  - Mandal, Anirban
+  - Barton, Tom
+  venue: Workshop report, University of Illinois IDEALS
+  url: http://hdl.handle.net/2142/104693
+- id: 10.1145/3332186.3333259
+  type: inproceedings
+  title: LSU Computational System Biology Gateway for Education
+  year: 2019
+  authors:
+  - Abeysinghe, Eroma
+  - Brylinski, Michal
+  - Christie, Marcus
+  - Marru, Suresh
+  - Pierce, Marlon
+  venue: Proceedings of the Practice and Experience in Advanced Research Computing
+    on Rise of the Machines (learning)
+  doi: 10.1145/3332186.3333259
+  url: https://doi.org/10.1145/3332186.3333259
+- id: 10.1145/3332186.3332233
+  type: inproceedings
+  title: Implementing a Flexible, Fault Tolerant Job Management System for Science
+    Gateways
+  year: 2019
+  authors:
+  - Wannipurage, Dimuthu
+  - Marru, Suresh
+  - Piece, Marlon
+  - Abeysinghe, Eroma
+  - Pamidighantam, Sudhakar
+  - Christie, Marcus
+  - Shenoy, Gourav
+  - Dhamnaskar, Ajinkya
+  - Jayathilaka, Lahiru
+  venue: Proceedings of the Practice and Experience in Advanced Research Computing
+    on Rise of the Machines (learning)
+  doi: 10.1145/3332186.3332233
+  url: https://doi.org/10.1145/3332186.3332233
+- id: 10.1145/3332186.3333260
+  type: inproceedings
+  title: 'The Distant Reader: Tool for Reading'
+  year: 2019
+  authors:
+  - Morgan, Eric Lease
+  - Abeysinghe, Eroma
+  - Pamidighantam, Sudhkar
+  - Coulter, Eric
+  - Marru, Suresh
+  - Pierce, Marlon
+  venue: Proceedings of the Practice and Experience in Advanced Research Computing
+    on Rise of the Machines (learning)
+  doi: 10.1145/3332186.3333260
+  url: https://doi.org/10.1145/3332186.3333260
+- id: 10.1145/3332186.3333254
+  type: inproceedings
+  title: 'The USD Science Gateway: A Bridge Between Research and Advanced Computing'
+  year: 2019
+  authors:
+  - Kleinsasser, Adison A.
+  - Pamidighantam, Sudhakar
+  - Jennewein, Douglas M.
+  - Madison, Joseph D.
+  - Christie, Marcus
+  - Abeysinghe, Eroma
+  - Marru, Suresh
+  - Pierce, Marlon
+  venue: Proceedings of the Practice and Experience in Advanced Research Computing
+    on Rise of the Machines (learning)
+  doi: 10.1145/3332186.3333254
+  url: https://doi.org/10.1145/3332186.3333254
+- id: 10.1145/3332186.3333159
+  type: inproceedings
+  title: Experiences from scaling scale Science Gateway operations
+  year: 2019
+  authors:
+  - Marru, Suresh
+  - Piece, Marlon
+  - Abeysinghe, Eroma
+  - Pamidighantam, Sudhakar
+  - Christie, Marcus
+  - Wannipurage, Dimuthu
+  venue: Proceedings of the Practice and Experience in Advanced Research Computing
+    on Rise of the Machines (learning)
+  doi: 10.1145/3332186.3333159
+  url: https://doi.org/10.1145/3332186.3333159
+- id: 10.1145/3332186.3333253
+  type: inproceedings
+  title: InterACTWEL Science Gateway for Adaptation Planning in Food-Energy-Water
+    Sectors of Local Communities
+  year: 2019
+  authors:
+  - Babbar-Sebens, Meghna
+  - Rivera, Samuel
+  - Abeysinghe, Eroma
+  - Marru, Suresh
+  - Pierce, Marlon
+  - Coulter, Eric
+  - Farahani, Majid
+  - Wannipurage, Dimuthu
+  - Christie, Marcus
+  venue: Proceedings of the Practice and Experience in Advanced Research Computing
+    on Rise of the Machines (learning)
+  doi: 10.1145/3332186.3333253
+  url: https://doi.org/10.1145/3332186.3333253
+- id: saha2019multicloudresource
+  type: misc
+  title: MultiCloud Resource Management using Apache Mesos for Planned Integration
+    with Apache Airavata
+  year: 2019
+  authors:
+  - Saha, Pankaj
+  - Govindaraju, Madhusudhan
+  - Marru, Suresh
+  - Pierce, Marlon E.
+  venue: arXiv preprint
+  url: https://arxiv.org/abs/1906.07312
+  arxiv: '1906.07312'
+- id: pierce20192016scigap
+  type: misc
+  title: 2016 SciGaP Annual Report and Metrics Data
+  year: 2019
+  authors:
+  - Pierce, Marlon E.
+  - Marru, Suresh
+  - Miller, Mark A.
+  - Majumdar, Amit
+  - Demeler, Borries
+- id: 10.1145/3219104.3229249
+  type: inproceedings
+  title: 'Scaling JupyterHub Using Kubernetes on Jetstream Cloud: Platform as a Service
+    for Research and Educational Initiatives in the Atmospheric Sciences'
+  year: 2018
+  authors:
+  - Sarajlic, Semir
+  - Chastang, Julien
+  - Marru, Suresh
+  - Fischer, Jeremy
+  - Lowe, Mike
+  venue: Proceedings of the Practice and Experience on Advanced Research Computing
+  doi: 10.1145/3219104.3229249
+  url: https://doi.org/10.1145/3219104.3229249
+- id: 10.1145/3219104.3229244
+  type: inproceedings
+  title: A New Science Gateway to Provide Decision Support on Carbon Capture and Storage
+    Technologies
+  year: 2018
+  authors:
+  - Wang, Yinzhi
+  - Pamidighantam, Sudhakar
+  - Yaw, Sean
+  - Abeysinghe, Eroma
+  - Marru, Suresh
+  - Christie, Marcus
+  - Ellett, Kevin
+  - Pierce, Marlon
+  - Middleton, Richard
+  venue: Proceedings of the Practice and Experience on Advanced Research Computing
+  doi: 10.1145/3219104.3229244
+  url: https://doi.org/10.1145/3219104.3229244
+- id: 10.1145/3219104.3229271
+  type: inproceedings
+  title: 'Apache Airavata Resource Allocation System: A Tool for Allocating Resources
+    in Science Gateways'
+  year: 2018
+  authors:
+  - Phulwani, Harsha
+  - Thapa, Madrina
+  - Marru, Suresh
+  - Pierce, Marlon
+  - Pamidighantam, Sudhakar
+  - Christie, Marcus
+  venue: Proceedings of the Practice and Experience on Advanced Research Computing
+  doi: 10.1145/3219104.3229271
+  url: https://doi.org/10.1145/3219104.3229271
+- id: 10.1145/3219104.3229270
+  type: inproceedings
+  title: Evaluating NextCloud as a File Storage for Apache Airavata
+  year: 2018
+  authors:
+  - Kariyattin, Sachin
+  - Marru, Suresh
+  - Pierce, Marlon
+  venue: Proceedings of the Practice and Experience on Advanced Research Computing
+  doi: 10.1145/3219104.3229270
+  url: https://doi.org/10.1145/3219104.3229270
+- id: 10.1145/3219104.3229265
+  type: inproceedings
+  title: 'Science Gateway Implementation at the University of South Dakota: Applications
+    in Research and Education'
+  year: 2018
+  authors:
+  - Madison, Joseph D.
+  - Abeysinghe, Eroma
+  - Pamidighantam, Sudhakar
+  - Marru, Suresh
+  - Christie, Marcus
+  - Jennewein, Douglas M.
+  - Pierce, Marlon
+  venue: Proceedings of the Practice and Experience on Advanced Research Computing
+  doi: 10.1145/3219104.3229265
+  url: https://doi.org/10.1145/3219104.3229265
+- id: 10.1145/3219104.3229245
+  type: inproceedings
+  title: 'The CSBG - LSU Gateway: Web based Hosted Gateway for Computational System
+    Biology Application Tools from Louisiana State University'
+  year: 2018
+  authors:
+  - Abeysinghe, Eroma
+  - Brylinski, Michal
+  - Christie, Marcus
+  - Marru, Suresh
+  - Pierce, Marlon
+  venue: Proceedings of the Practice and Experience on Advanced Research Computing
+  doi: 10.1145/3219104.3229245
+  url: https://doi.org/10.1145/3219104.3229245
+- id: 10.1145/3219104.3219141
+  type: inproceedings
+  title: Building a Science Gateway For Processing and Modeling Sequencing Data Via
+    Apache Airavata
+  year: 2018
+  authors:
+  - Wang, Zhong
+  - Christie, Marcus A.
+  - Abeysinghe, Eroma
+  - Chu, Tinyi
+  - Marru, Suresh
+  - Pierce, Marlon
+  - Danko, Charles G.
+  venue: Proceedings of the Practice and Experience on Advanced Research Computing
+  doi: 10.1145/3219104.3219141
+  url: https://doi.org/10.1145/3219104.3219141
+- id: 10.1145/3219104.3229240
+  type: inproceedings
+  title: Supporting Science Gateways Using Apache Airavata and SciGaP Services
+  year: 2018
+  authors:
+  - Pierce, Marlon
+  - Marru, Suresh
+  - Abeysinghe, Eroma
+  - Pamidighantam, Sudhakar
+  - Christie, Marcus
+  - Wannipurage, Dimuthu
+  venue: Proceedings of the Practice and Experience on Advanced Research Computing
+  doi: 10.1145/3219104.3229240
+  url: https://doi.org/10.1145/3219104.3229240
+- id: 10.1145/3219104.3229242
+  type: inproceedings
+  title: Using a Science Gateway to Deliver SimVascular Software as a Service for
+    Classroom Instruction
+  year: 2018
+  authors:
+  - Wilson, Nathan M.
+  - Marru, Suresh
+  - Abeysinghe, Eroma
+  - Christie, Marcus A.
+  - Maher, Gabriel D.
+  - Updegrove, Adam R.
+  - Pierce, Marlon
+  - Marsden, Alison L.
+  venue: Proceedings of the Practice and Experience on Advanced Research Computing
+  doi: 10.1145/3219104.3229242
+  url: https://doi.org/10.1145/3219104.3229242
+- id: 10.1145/3219104.3229243
+  type: inproceedings
+  title: PHASTA Science Gateway for High Performance Computational Fluid Dynamics
+  year: 2018
+  authors:
+  - Smith, Cameron W.
+  - Abeysinghe, Eroma
+  - Marru, Suresh
+  - Jansen, Kenneth E.
+  venue: Proceedings of the Practice and Experience on Advanced Research Computing
+  doi: 10.1145/3219104.3229243
+  url: https://doi.org/10.1145/3219104.3229243
+- id: 10.1145/3219104.3229252
+  type: inproceedings
+  title: Simplifying Access to Campus Resources at Southern Illinois University with
+    a Science Gateway
+  year: 2018
+  authors:
+  - Sunkara, Sai Susheel
+  - Langin, Chet
+  - Pierce, Marlon
+  - Abeysinghe, Eroma
+  - Pamidighantam, Sudhakar
+  - Marru, Suresh
+  venue: Proceedings of the Practice and Experience on Advanced Research Computing
+  doi: 10.1145/3219104.3229252
+  url: https://doi.org/10.1145/3219104.3229252
+- id: 10.1145/3219104.3229272
+  type: inproceedings
+  title: Django Content Management System Evaluation and Integration with Apache Airavata
+  year: 2018
+  authors:
+  - Adithela, Stephen Paul
+  - Christie, Marcus
+  - Marru, Suresh
+  - Pierce, Marlon
+  venue: Proceedings of the Practice and Experience on Advanced Research Computing
+  doi: 10.1145/3219104.3229272
+  url: https://doi.org/10.1145/3219104.3229272
+- id: pierce2018towardsscience
+  type: inproceedings
+  title: Towards a science gateway reference architecture
+  year: 2018
+  authors:
+  - Pierce, Marlon
+  - Miller, Mark A.
+  - Brookes, Emre
+  - Wong, Mona
+  - Liu, Yan
+  - Afgan, Enis
+  - Gesing, Sandra
+  - Dahan, Maytal
+  - Marru, Suresh
+  - Walker, Tony R.
+  venue: CEUR Workshop Proceedings
+  url: http://ceur-ws.org/Vol-2357/paper6.pdf
+- id: 10.21981/t7jx-xz24
+  type: misc
+  title: Ions in nanoconfinement
+  year: 2017
+  authors:
+  - Kadupitiya, K.
+  - Anousheh, N.
+  - Marru, Suresh
+  - Fox, G. C.
+  - Jadhao, V.
+  venue: nanoHUB
+  doi: 10.21981/t7jx-xz24
+  url: https://doi.org/10.21981/t7jx-xz24
+- id: 10.1109/escience.2017.77
+  type: inproceedings
+  title: 'Science Gateways Incubator: Software Sustainability Meets Community Needs'
+  year: 2017
+  authors:
+  - Gesing, Sandra
+  - Zentner, Michael
+  - Casavan, Juliana
+  - Hillery, Betsy
+  - Vorvoreanu, Mihaela
+  - Heiland, Randy
+  - Marru, Suresh
+  - Pierce, Marlon
+  - Mullinix, Nayiri
+  - Maron, Nancy
+  venue: 2017 IEEE 13th International Conference on e-Science (e-Science)
+  doi: 10.1109/escience.2017.77
+  url: https://doi.org/10.1109/escience.2017.77
+- id: gesing2017sciencegateways
+  type: inproceedings
+  title: 'Science Gateways Bootcamp: Strategies for Developing, Operating and Sustaining
+    Science Gateways'
+  year: 2017
+  authors:
+  - Gesing, Sandra
+  - Zentner, Michael
+  - Casavan, Juliana
+  - Heiland, Randy
+  - Hillery, Betsy
+  - Marru, Suresh
+  - Pierce, Marlon E.
+  - others
+  venue: IWSG-A
+- id: 10.6084/m9.figshare.5483557
+  type: misc
+  title: Using keycloak for gateway authentication and authorization
+  year: 2017
+  authors:
+  - Christie, Marcus
+  - Bhandar, Anuj
+  - Nakandala, Supun
+  - Marru, Suresh
+  - Abeysinghe, Eroma
+  - Pamidighantam, Sudhakar
+  - Pierce, Marlon
+  venue: figshare
+  doi: 10.6084/m9.figshare.5483557
+  url: https://doi.org/10.6084/m9.figshare.5483557
+- id: 10.1145/3093338.3093359
+  type: inproceedings
+  title: 'Apache Airavata Sharing Service: A Tool for Enabling User Collaboration
+    in Science Gateways'
+  year: 2017
+  authors:
+  - Nakandala, Supun
+  - Marru, Suresh
+  - Piece, Marlon
+  - Pamidighantam, Sudhakar
+  - Yoshimoto, Kenneth
+  - Schwartz, Terri
+  - Sivagnanam, Subhashini
+  - Majumdar, Amit
+  - Miller, Mark A.
+  venue: 'Practice and Experience in Advanced Research Computing 2017: Sustainability,
+    Success and Impact'
+  doi: 10.1145/3093338.3093359
+  url: https://doi.org/10.1145/3093338.3093359
+- id: 10.1109/mercon.2017.7980523
+  type: inproceedings
+  title: Rationalizing police patrol beats using heuristic-based clustering
+  year: 2017
+  authors:
+  - Piyadasun, Thilina
+  - Kalansuriya, Buwaneka
+  - Gangananda, Malaka
+  - Malshan, Minudika
+  - Bandara, H.M.N. Dilum
+  - Marru, Suresh
+  venue: 2017 Moratuwa Engineering Research Conference (MERCon)
+  doi: 10.1109/mercon.2017.7980523
+  url: https://doi.org/10.1109/mercon.2017.7980523
+- id: 10.1109/ccgrid.2017.121
+  type: inproceedings
+  title: Using the Jetstream Research Cloud to Provide Science Gateway Resources
+  year: 2017
+  authors:
+  - Knepper, Richard
+  - Coulter, Eric
+  - Pierce, Marlon
+  - Marru, Suresh
+  - Pamidighantam, Sudhakar
+  venue: 2017 17th IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing
+    (CCGRID)
+  doi: 10.1109/ccgrid.2017.121
+  url: https://doi.org/10.1109/ccgrid.2017.121
+- id: 10.6084/m9.figshare.4490723
+  type: misc
+  title: Better Data Discoverability in Science Gateways
+  year: 2017
+  authors:
+  - Nakandala, Supun
+  - Pamidighantam, Sudhakar
+  - Marru, Suresh
+  - Pierce, Marlon
+  venue: figshare
+  doi: 10.6084/m9.figshare.4490723
+  url: https://doi.org/10.6084/m9.figshare.4490723
+- id: 10.24251/hicss.2017.755
+  type: inproceedings
+  title: 'Science Gateways: The Long Road to the Birth of an Institute'
+  year: 2017
+  authors:
+  - Gesing, Sandra
+  - Wilkins-Diehr, Nancy
+  - Dahan, Maytal
+  - Lawrence, Katherine
+  - Zentner, Michael
+  - Pierce, Marlon
+  - Hayden, Linda
+  - Marru, Suresh
+  venue: Proceedings of the Annual Hawaii International Conference on System Sciences
+  doi: 10.24251/hicss.2017.755
+  url: https://doi.org/10.24251/hicss.2017.755
+- id: marru2017developmentnanoconfinement
+  type: inproceedings
+  title: Development of the Nanoconfinement Science Gateway
+  year: 2017
+  authors:
+  - Marru, Suresh
+  - Jadhao, V.
+  venue: Gateways 2017
+- id: 10.1109/escience.2016.7870911
+  type: inproceedings
+  title: 'Apache Airavata security manager: Authentication and authorization implementations
+    for a multi-tenant escience framework'
+  year: 2016
+  authors:
+  - Nakandala, Supun
+  - Gunasinghe, Hasini
+  - Marru, Suresh
+  - Pierce, Marlon
+  venue: 2016 IEEE 12th International Conference on e-Science (e-Science)
+  doi: 10.1109/escience.2016.7870911
+  url: https://doi.org/10.1109/escience.2016.7870911
+- id: 10.5334/jors.118
+  type: article
+  title: 'Report on the Third Workshop on Sustainable Software for Science: Practice
+    and Experiences (WSSSPE3)'
+  year: 2016
+  authors:
+  - Katz, Daniel S.
+  - Choi, Sou-Cheng T.
+  - Niemeyer, Kyle E.
+  - Hetherington, James
+  - Löffler, Frank
+  - Gunter, Dan
+  - Idaszak, Ray
+  - Brandt, Steven R.
+  - Miller, Mark A.
+  - Gessing, Sandra
+  - Jones, Nick D.
+  - Weber, Nic
+  - Marru, Suresh
+  - Allen, Gabrielle
+  - Penzenstadler, Birgit
+  - Venters, Colin C.
+  - Davis, Ethan
+  - Hwang, Lorraine
+  - Todorov, Ilian
+  - Patra, Abani
+  - De Val-Borro, Miguel
+  venue: Journal of Open Research Software
+  doi: 10.5334/jors.118
+  url: https://doi.org/10.5334/jors.118
+- id: 10.1145/2949550.2949591
+  type: inproceedings
+  title: Anatomy of the SEAGrid Science Gateway
+  year: 2016
+  authors:
+  - Nakandala, Supun
+  - Pamidighantam, Sudhakar
+  - Yodage, Shameera
+  - Doshi, Nipurn
+  - Abeysinghe, Eroma
+  - Kankanamalage, Chathuri Peli
+  - Marru, Suresh
+  - Pierce, Marlon
+  venue: Proceedings of the XSEDE16 Conference on Diversity, Big Data, and Science
+    at Scale
+  doi: 10.1145/2949550.2949591
+  url: https://doi.org/10.1145/2949550.2949591
+- id: 10.1002/cpe.3708
+  type: article
+  title: Integrating Apache Airavata with Docker, Marathon, and Mesos
+  year: 2016
+  authors:
+  - Saha, Pankaj
+  - Govindaraju, Madhusudhan
+  - Marru, Suresh
+  - Pierce, Marlon
+  venue: 'Concurrency and Computation: Practice and Experience'
+  doi: 10.1002/cpe.3708
+  url: https://doi.org/10.1002/cpe.3708
+- id: 10.1002/cpe.3689
+  type: article
+  title: GSoC 2015 student contributions to GenApp and Airavata
+  year: 2016
+  authors:
+  - Brookes, Emre H.
+  - Kapoor, Abhishek
+  - Patra, Priyanshu
+  - Marru, Suresh
+  - Singh, Raminder
+  - Pierce, Marlon
+  venue: 'Concurrency and Computation: Practice and Experience'
+  doi: 10.1002/cpe.3689
+  url: https://doi.org/10.1002/cpe.3689
+- id: 10.1109/mercon.2016.7480119
+  type: inproceedings
+  title: 'Reducing computational time of closed-loop weather monitoring: A Complex
+    Event Processing and Machine Learning based approach'
+  year: 2016
+  authors:
+  - Chandrathilake, H.M.C.
+  - Hewawitharana, H.T.S.
+  - Jayawardana, R.S.
+  - Viduranga, A.D.D.
+  - Dilum Bandara, H.M.N.
+  - Marru, Suresh
+  - Perera, Srinath
+  venue: 2016 Moratuwa Engineering Research Conference (MERCon)
+  doi: 10.1109/mercon.2016.7480119
+  url: https://doi.org/10.1109/mercon.2016.7480119
+- id: pamidighantam2016sustainablecyberinfrastructure
+  type: article
+  title: Sustainable cyberinfrastructure for computational chemistry
+  year: 2016
+  authors:
+  - Pamidighantam, Sudhakar
+  - Doshi, Nipurn
+  - Nakandala, Supun
+  - Marru, Suresh
+  - Pierce, Marlon E.
+  venue: Abstracts of Papers of the American Chemical Society
+- id: 10.1016/j.procs.2016.05.535
+  type: article
+  title: 'Community Science Exemplars in SEAGrid Science Gateway: Apache Airavata
+    Based Implementation of Advanced Infrastructure'
+  year: 2016
+  authors:
+  - Pamidighantam, Sudhakar
+  - Nakandala, Supun
+  - Abeysinghe, Eroma
+  - Wimalasena, Chathuri
+  - Yodage, Shameera Rathnayaka
+  - Marru, Suresh
+  - Pierce, Marlon
+  venue: Procedia Computer Science
+  doi: 10.1016/j.procs.2016.05.535
+  url: https://doi.org/10.1016/j.procs.2016.05.535
+- id: 10.5334/jors.bz
+  type: article
+  title: Patching It Up, Pulling It Forward
+  year: 2015
+  authors:
+  - Pierce, Marlon E.
+  - Marru, Suresh
+  - Mattmann, Chris
+  venue: Journal of Open Research Software
+  doi: 10.5334/jors.bz
+  url: https://doi.org/10.5334/jors.bz
+- id: pierce2015apacheairavata
+  type: misc
+  title: 'Apache Airavata: Enabling Science with Science Gateways'
+  year: 2015
+  authors:
+  - Pierce, Marlon
+  - Marru, Suresh
+  - Pamidighantam, Sudhakar
+  - Demeler, Borries
+  - Brookes, Emre
+  - Smith, Cameron
+  - Govindaraju, M.
+  venue: IUScholarWorks, Indiana University
+  url: http://hdl.handle.net/2022/20921
+- id: 10.1002/cpe.3519
+  type: article
+  title: The GenApp framework integrated with Airavata for managed compute resource
+    submissions
+  year: 2015
+  authors:
+  - Brookes, Emre H.
+  - Anjum, Nadeem
+  - Curtis, Joseph E.
+  - Marru, Suresh
+  - Singh, Raminder
+  - Pierce, Marlon
+  venue: 'Concurrency and Computation: Practice and Experience'
+  doi: 10.1002/cpe.3519
+  url: https://doi.org/10.1002/cpe.3519
+- id: 10.1002/cpe.3534
+  type: article
+  title: 'Apache Airavata: design and directions of a science gateway framework'
+  year: 2015
+  authors:
+  - Pierce, Marlon E.
+  - Marru, Suresh
+  - Gunathilake, Lahiru
+  - Wijeratne, Don Kushan
+  - Singh, Raminder
+  - Wimalasena, Chathuri
+  - Ratnayaka, Shameera
+  - Pamidighantam, Sudhakar
+  venue: 'Concurrency and Computation: Practice and Experience'
+  doi: 10.1002/cpe.3534
+  url: https://doi.org/10.1002/cpe.3534
+- id: 10.1145/2753524.2753534
+  type: inproceedings
+  title: Authentication and Authorization Considerations for a Multi-tenant Service
+  year: 2015
+  authors:
+  - Heiland, Randy
+  - Koranda, Scott
+  - Marru, Suresh
+  - Pierce, Marlon
+  - Welch, Von
+  venue: 'Proceedings of the 1st Workshop on The Science of Cyberinfrastructure: Research,
+    Experience, Applications and Models'
+  doi: 10.1145/2753524.2753534
+  url: https://doi.org/10.1145/2753524.2753534
+- id: 10.1145/2753524.2753529
+  type: inproceedings
+  title: 'Apache Airavata as a Laboratory: Architecture and Case Study for Component-Based
+    Gateway Middleware'
+  year: 2015
+  authors:
+  - Marru, Suresh
+  - Pierce, Marlon
+  - Pamidighantam, Sudhakar
+  - Wimalasena, Chathuri
+  venue: 'Proceedings of the 1st Workshop on The Science of Cyberinfrastructure: Research,
+    Experience, Applications and Models'
+  doi: 10.1145/2753524.2753529
+  url: https://doi.org/10.1145/2753524.2753529
+- id: 10.1109/mercon.2015.7112361
+  type: inproceedings
+  title: Schema-independent scientific data cataloging framework
+  year: 2015
+  authors:
+  - Nakandala, Supun
+  - Withana, Sachith Dhanushka
+  - Kumarasiri, Dinu
+  - Jayawardena, Hirantha
+  - Dilum Bandara, H. M. N.
+  - Perera, Srinath
+  - Marru, Suresh
+  - Pamidighantam, Sudhakar
+  venue: 2015 Moratuwa Engineering Research Conference (MERCon)
+  doi: 10.1109/mercon.2015.7112361
+  url: https://doi.org/10.1109/mercon.2015.7112361
+- id: pierce2014sciencegateways
+  type: inproceedings
+  title: Science Gateways, Scientific Workflows and Open Community Software
+  year: 2014
+  authors:
+  - Pierce, Marlon
+  - Marru, Suresh
+  venue: AGU Fall Meeting Abstracts
+  url: https://ui.adsabs.harvard.edu/abs/2014AGUFMIN21D..01P/abstract
+- id: 10.1109/gce.2014.12
+  type: inproceedings
+  title: GenApp Module Execution and Airavata Integration
+  year: 2014
+  authors:
+  - Brookes, Emre H.
+  - Anjum, Nadeem
+  - Curtis, Joseph E.
+  - Marru, Suresh
+  - Singh, Raminder
+  - Pierce, Marlon
+  venue: 2014 9th Gateway Computing Environments Workshop
+  doi: 10.1109/gce.2014.12
+  url: https://doi.org/10.1109/gce.2014.12
+- id: 10.1109/gce.2014.15
+  type: inproceedings
+  title: 'The Apache Airavata Application Programming Interface: Overview and Evaluation
+    with the UltraScan Science Gateway'
+  year: 2014
+  authors:
+  - Pierce, Marlon
+  - Marru, Suresh
+  - Demeler, Borries
+  - Singh, Raminderjeet
+  - Gorbet, Gary
+  venue: 2014 9th Gateway Computing Environments Workshop
+  doi: 10.1109/gce.2014.15
+  url: https://doi.org/10.1109/gce.2014.15
+- id: 10.1109/gce.2014.11
+  type: inproceedings
+  title: Who Cares about Science Gateways? A Large-Scale Survey of Community Use and
+    Needs
+  year: 2014
+  authors:
+  - Lawrence, Katherine A.
+  - Wilkins-Diehr, Nancy
+  - Wernert, Julie A.
+  - Pierce, Marlon
+  - Zentner, Michael
+  - Marru, Suresh
+  venue: 2014 9th Gateway Computing Environments Workshop
+  doi: 10.1109/gce.2014.11
+  url: https://doi.org/10.1109/gce.2014.11
+- id: 10.1002/cpe.3251
+  type: article
+  title: Advancements of the UltraScan scientific gateway for open standards‐based
+    cyberinfrastructures
+  year: 2014
+  authors:
+  - Memon, Shahbaz
+  - Riedel, Morris
+  - Janetzko, Florian
+  - Demeler, Borries
+  - Gorbet, Gary
+  - Marru, Suresh
+  - Grimshaw, Andrew
+  - Gunathilake, Lahiru
+  - Singh, Raminder
+  - Attig, Norbert
+  - Lippert, Thomas
+  venue: 'Concurrency and Computation: Practice and Experience'
+  doi: 10.1002/cpe.3251
+  url: https://doi.org/10.1002/cpe.3251
+- id: 10.1145/2616498.2616559
+  type: inproceedings
+  title: 'Integrating Science Gateways with XSEDE Security: A Survey of Credential
+    Management Approaches'
+  year: 2014
+  authors:
+  - Basney, Jim
+  - Gaynor, Jeff
+  - Marru, Suresh
+  - Pierce, Marlon
+  - Kanewala, Thejaka Amila
+  - Dooley, Rion
+  - Stubbs, Joe
+  venue: Proceedings of the 2014 Annual Conference on Extreme Science and Engineering
+    Discovery Environment
+  doi: 10.1145/2616498.2616559
+  url: https://doi.org/10.1145/2616498.2616559
+- id: 10.1109/ccgrid.2014.95
+  type: inproceedings
+  title: A Credential Store for Multi-tenant Science Gateways
+  year: 2014
+  authors:
+  - Kanewala, Thejaka Amila
+  - Marru, Suresh
+  - Basney, Jim
+  - Pierce, Marlon
+  venue: 2014 14th IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing
+  doi: 10.1109/ccgrid.2014.95
+  url: https://doi.org/10.1109/ccgrid.2014.95
+- id: heiland2014ctscrecommended
+  type: misc
+  title: 'CTSC Recommended Security Practices for Thrift Clients: Case Study-Evernote'
+  year: 2014
+  authors:
+  - Heiland, Randy
+  - Marru, Suresh
+  - Pierce, Marlon
+  - Welch, Von
+  venue: IUScholarWorks, Indiana University
+  url: http://hdl.handle.net/2022/20620
+- id: 10.1109/cluster.2013.6702702
+  type: inproceedings
+  title: Authoring a Science Gateway Cookbook
+  year: 2013
+  authors:
+  - Marru, Suresh
+  - Dooley, Rion
+  - Wilkins-Diehr, Nancy
+  - Pierce, Marlon
+  - Miller, Mark
+  - Pamidighantam, Sudhakar
+  - Wernert, Julie
+  venue: 2013 IEEE International Conference on Cluster Computing (CLUSTER)
+  doi: 10.1109/cluster.2013.6702702
+  url: https://doi.org/10.1109/cluster.2013.6702702
+- id: 10.6084/m9.figshare.790760
+  type: misc
+  title: 'Science gateway operational sustainability: Adopting a platform-as-a service
+    approach'
+  year: 2013
+  authors:
+  - Pierce, Marlon
+  - Marru, Suresh
+  - Demeler, Borries
+  - Majumdar, Amitava
+  - Miller, Mark
+  venue: figshare
+  doi: 10.6084/m9.figshare.790760
+  url: https://doi.org/10.6084/m9.figshare.790760
+- id: 10.6084/m9.figshare.790761
+  type: misc
+  title: Sustainable cyberinfrastructure software through open governance
+  year: 2013
+  authors:
+  - Pierce, Marlon
+  - Marru, Suresh
+  - Mattmann, Chris
+  venue: figshare
+  doi: 10.6084/m9.figshare.790761
+  url: https://doi.org/10.6084/m9.figshare.790761
+- id: 10.1145/2484762.2484815
+  type: inproceedings
+  title: 'US-SOMO cluster methods: year one perspective'
+  year: 2013
+  authors:
+  - Brookes, Emre
+  - Singh, Raminderjeet
+  - Pierce, Marlon
+  - Marru, Suresh
+  - Demeler, Borries
+  - Rocco, Mattia
+  venue: 'Proceedings of the Conference on Extreme Science and Engineering Discovery
+    Environment: Gateway to Discovery'
+  doi: 10.1145/2484762.2484815
+  url: https://doi.org/10.1145/2484762.2484815
+- id: 10.1145/2484762.2484801
+  type: inproceedings
+  title: Enabling dark energy survey science analysis with simulations on XSEDE resources
+  year: 2013
+  authors:
+  - Erickson, Brandon M. S.
+  - Singh, Raminderjeet
+  - Evrard, August E.
+  - Becker, Matthew R.
+  - Busha, Michael T.
+  - Kravtsov, Andrey V.
+  - Marru, Suresh
+  - Pierce, Marlon
+  - Wechsler, Risa H.
+  venue: 'Proceedings of the Conference on Extreme Science and Engineering Discovery
+    Environment: Gateway to Discovery'
+  doi: 10.1145/2484762.2484801
+  url: https://doi.org/10.1145/2484762.2484801
+- id: 10.1145/2484762.2484800
+  type: inproceedings
+  title: Improvements of the UltraScan scientific gateway to enable computational
+    jobs on large-scale and open-standards based cyberinfrastructures
+  year: 2013
+  authors:
+  - Memon, Shahbaz
+  - Attig, Norbert
+  - Gorbet, Gary
+  - Gunathilake, Lahiru
+  - Riedel, Morris
+  - Lippert, Thomas
+  - Marru, Suresh
+  - Grimshaw, Andrew
+  - Janetzko, Florian
+  - Demeler, Borries
+  - Singh, Raminder
+  - Riedel, Morris
+  venue: 'Proceedings of the Conference on Extreme Science and Engineering Discovery
+    Environment: Gateway to Discovery'
+  doi: 10.1145/2484762.2484800
+  url: https://doi.org/10.1145/2484762.2484800
+- id: pierce2013apacheairavata
+  type: misc
+  title: 'Apache Airavata: Building Gateways to Innovation'
+  year: 2013
+  authors:
+  - Pierce, Marlon
+  - Marru, Suresh
+  - Wijeratne, Saminda
+  - Singh, Raminder
+  - Suriyaarachchi, Heshan
+  venue: IUScholarWorks, Indiana University
+  url: http://hdl.handle.net/2022/15444
+- id: 10.1186/2047-2501-1-6
+  type: article
+  title: 'Bio and health informatics meets cloud : BioVLab as an example'
+  year: 2013
+  authors:
+  - Chae, Heejoon
+  - Jung, Inuk
+  - Lee, Hyungro
+  - Marru, Suresh
+  - Lee, Seong-Whan
+  - Kim, Sun
+  venue: Health Information Science and Systems
+  doi: 10.1186/2047-2501-1-6
+  url: https://doi.org/10.1186/2047-2501-1-6
+- id: 10.1186/2190-8532-2-3
+  type: article
+  title: Validating distance decay through agent based modeling
+  year: 2013
+  authors:
+  - Verma, Arvind
+  - Ramyaa, Ramyaa
+  - Marru, Suresh
+  venue: Security Informatics
+  doi: 10.1186/2190-8532-2-3
+  url: https://doi.org/10.1186/2190-8532-2-3
+- id: pierce2013scigapapache
+  type: misc
+  title: 'SciGaP: Apache Airavata Hosted Science Gateways'
+  year: 2013
+  authors:
+  - Pierce, Marlon E.
+  - Marru, Suresh
+  - Abeysinghe, Eroma
+  - Pamidighantam, Sudhakar
+  - Christie, Marcus A.
+  - others
+- id: riedel2013enablinghydrodynamics
+  type: misc
+  title: On Enabling Hydrodynamics Data Analysis of Analytical Ultracentrifugation
+    Experiments
+  year: 2013
+  authors:
+  - Riedel, Morris
+  - Gorbet, Gary E.
+  - Janetzko, Florian
+  - Attig, N.
+  - Memon, Mohammad Shahbaz
+  - Gunathilake, Lahiru
+  - Marru, Suresh
+  - Singh, Raminder
+  - Demeler, Borries
+  - Lippert, Thomas
+  venue: Schriften des Forschungszentrums Jülich, IAS Series, Volume 21
+  url: https://juser.fz-juelich.de/record/141629
+- id: 10.6084/m9.figshare.790764
+  type: misc
+  title: Science gateways and the importance of sustainability
+  year: 2013
+  authors:
+  - Wilkins-Diehr, Nancy
+  - Lawrence, Katherine
+  - Hayden, Linda
+  - Pierce, Marlon
+  - Marru, Suresh
+  - McLennan, Michael
+  - Zentner, Michael
+  - Dooley, Rion
+  - Stanzione, Dan
+  venue: figshare
+  doi: 10.6084/m9.figshare.790764
+  url: https://doi.org/10.6084/m9.figshare.790764
+- id: pierce2012buildingscientific
+  type: inproceedings
+  title: Building Scientific Workflows for the Geosciences with Open Community Software
+  year: 2012
+  authors:
+  - Pierce, Marlon
+  - Marru, Suresh
+  - Weerawarana, Sanjiva
+  venue: AGU Fall Meeting Abstracts
+  url: https://ui.adsabs.harvard.edu/abs/2012AGUFMIN54B..04P/abstract
+- id: gil2012designingroadmap
+  type: inproceedings
+  title: 'Designing a Roadmap for Workflow Cyberinfrastructure in the Geosciences:
+    From Big Data to the Long Tail'
+  year: 2012
+  authors:
+  - Gil, Yolanda
+  - Deelman, Ewa
+  - Demir, İbrahim
+  - Duffy, Christopher
+  - Marru, Suresh
+  - Pierce, Marlon
+  - Wiener, Gerry
+  venue: AGU Fall Meeting Abstracts
+  url: https://ui.adsabs.harvard.edu/abs/2012AGUFMIN54B..03G/abstract
+- id: bolte2012indianauniversity
+  type: misc
+  title: 'Indiana University Pervasive Technology Institute–Research Technologies:
+    XSEDE Service Provider and XSEDE subcontract report (PY1: 1 July 2011 to 30 June
+    2012)'
+  year: 2012
+  authors:
+  - Bolte, Jonathan
+  - Wernert, Julie
+  - Seiffert, Kurt
+  - Simms, Stephen
+  - Link, Matthew R.
+  - Pierce, Marlon
+  - Marru, Suresh
+  - Hancock, David Y.
+  - Miller, Therese
+  - Stewart, Craig A.
+  venue: IUScholarWorks, Indiana University
+  url: http://hdl.handle.net/2022/14702
+- id: pierce2012gridchemparamchem
+  type: misc
+  title: 'GridChem and ParamChem: Science Gateways for Computational Chemistry (and
+    More)'
+  year: 2012
+  authors:
+  - Pierce, Marlon
+  - Marru, Suresh
+  - Pamidighantam, Sudhakar
+  venue: IUScholarWorks, Indiana University
+  url: http://hdl.handle.net/2022/14703
+- id: gil2012workflowsroadmap
+  type: misc
+  title: A Workflows Roadmap for the Geosciences
+  year: 2012
+  authors:
+  - Gil, Yolanda
+  - Deelman, Ewa
+  - Demir, İbrahim
+  - Duffy, Christopher
+  - Marru, Suresh
+  - Altıntaş, İlkay
+  - Pierce, Marlon
+  - Wiener, Gerry
+  - Braeckel, Aaron
+  - Browdy, Steven F.
+  - Fulker, David
+  - Li, Nicong
+  - Ramírez, Paul
+  - Tarboton, David G.
+  - Weerawarana, Shahani A. B. Markus
+  venue: IUScholarWorks, Indiana University
+  url: http://hdl.handle.net/2022/15278
+- id: 10.1109/tnb.2012.2212030
+  type: article
+  title: 'BioVLAB-MMIA: A Cloud Environment for microRNA and mRNA Integrated Analysis
+    (MMIA) on Amazon EC2'
+  year: 2012
+  authors:
+  - Lee, Hyungro
+  - Yang, Youngik
+  - Chae, Heejoon
+  - Nam, Seungyoon
+  - Choi, Donghoon
+  - Tangchaisin, P.
+  - Herath, C.
+  - Marru, S.
+  - Nephew, K. P.
+  - Kim, Sun
+  venue: IEEE Transactions on NanoBioscience
+  doi: 10.1109/tnb.2012.2212030
+  url: https://doi.org/10.1109/tnb.2012.2212030
+- id: vanommeslaeghe2012paramchemforce
+  type: article
+  title: 'ParamChem force field parametrization engine: Initial guess generation and
+    dihedral parameter optimization'
+  year: 2012
+  authors:
+  - Vanommeslaeghe, K.
+  - Shen, N.
+  - Polani, N. K.
+  - Fan, Ye
+  - Ghosh, Jayeeta
+  - Herath, Chathura
+  - others
+  venue: Abstracts of Papers of the American Chemical Society
+- id: 10.1145/2335755.2335830
+  type: inproceedings
+  title: A high throughput workflow environment for cosmological simulations
+  year: 2012
+  authors:
+  - Erickson, Brandon M. S.
+  - Singh, Raminderjeet
+  - Evrard, August E.
+  - Becker, Matthew R.
+  - Busha, Michael T.
+  - Kravtsov, Andrey V.
+  - Marru, Suresh
+  - Pierce, Marlon
+  - Wechsler, Risa H.
+  venue: 'Proceedings of the 1st Conference of the Extreme Science and Engineering
+    Discovery Environment: Bridging from the eXtreme to the campus and beyond'
+  doi: 10.1145/2335755.2335830
+  url: https://doi.org/10.1145/2335755.2335830
+- id: 10.1145/2335755.2335863
+  type: inproceedings
+  title: 'Security for science gateways and campus bridging: XSEDE12 panel'
+  year: 2012
+  authors:
+  - Basney, Jim
+  - Butler, Randy
+  - Fraser, Dan
+  - Marru, Suresh
+  - Stewart, Craig
+  venue: 'Proceedings of the 1st Conference of the Extreme Science and Engineering
+    Discovery Environment: Bridging from the eXtreme to the campus and beyond'
+  doi: 10.1145/2335755.2335863
+  url: https://doi.org/10.1145/2335755.2335863
+- id: 10.1145/2335755.2335839
+  type: inproceedings
+  title: 'Ultrascan solution modeler: integrated hydrodynamic parameter and small
+    angle scattering computation and fitting tools'
+  year: 2012
+  authors:
+  - Brookes, Emre
+  - Singh, Raminderjeet
+  - Pierce, Marlon
+  - Marru, Suresh
+  - Demeler, Borries
+  - Rocco, Mattia
+  venue: 'Proceedings of the 1st Conference of the Extreme Science and Engineering
+    Discovery Environment: Bridging from the eXtreme to the campus and beyond'
+  doi: 10.1145/2335755.2335839
+  url: https://doi.org/10.1145/2335755.2335839
+- id: 10.1109/scc.2012.112
+  type: inproceedings
+  title: Web Service andWorkflow Abstractions to Large Scale Nuclear Physics Calculations
+  year: 2012
+  authors:
+  - Herath, Chathura
+  - Liu, Fang
+  - Marru, Suresh
+  - Gunathilake, Lahiru
+  - Sosonkina, Masha
+  - Vary, James P.
+  - Maris, Pieter
+  - Pierce, Marlon
+  venue: 2012 IEEE Ninth International Conference on Services Computing
+  doi: 10.1109/scc.2012.112
+  url: https://doi.org/10.1109/scc.2012.112
+- id: 10.1029/2012eo240002
+  type: article
+  title: Designing a road map for geoscience workflows
+  year: 2012
+  authors:
+  - Duffy, Christopher
+  - Gil, Yolanda
+  - Deelman, Ewa
+  - Marru, Suresh
+  - Pierce, Marlon
+  - Demir, Ibrahim
+  - Wiener, Gerry
+  venue: Eos, Transactions American Geophysical Union
+  doi: 10.1029/2012eo240002
+  url: https://doi.org/10.1029/2012eo240002
+- id: pierce2012sciencegateway
+  type: misc
+  title: Science Gateway Group Overview
+  year: 2012
+  authors:
+  - Pierce, Marlon
+  - Marru, Suresh
+  - Singh, Raminder
+  venue: IUScholarWorks, Indiana University
+  url: http://hdl.handle.net/2022/14447
+- id: stewart2012indianauniversity
+  type: misc
+  title: Indiana University collected XSEDE update
+  year: 2012
+  authors:
+  - Stewart, Craig A.
+  - Marru, Suresh
+  - Knepper, Richard
+  - Hancock, David Y.
+  - Wernert, Julie
+  - Aikman, C.
+  - Bolte, Jonathan
+  - Brown, P. Margaret
+  - Miller, Therese M.
+  venue: IUScholarWorks, Indiana University
+  url: http://hdl.handle.net/2022/14444
+- id: 10.1145/2110486.2110491
+  type: inproceedings
+  title: Open community development for science gateways with apache rave
+  year: 2011
+  authors:
+  - Pierce, Marlon E.
+  - Singh, Raminderjeet
+  - Guo, Zhenhua
+  - Marru, Suresh
+  - Rattadilok, Pairoj
+  - Goyal, Ankur
+  venue: Proceedings of the 2011 ACM workshop on Gateway computing environments
+  doi: 10.1145/2110486.2110491
+  url: https://doi.org/10.1145/2110486.2110491
+- id: 10.1145/2110486.2110489
+  type: inproceedings
+  title: Distributed web security for science gateways
+  year: 2011
+  authors:
+  - Basney, Jim
+  - Dooley, Rion
+  - Gaynor, Jeff
+  - Marru, Suresh
+  - Pierce, Marlon
+  venue: Proceedings of the 2011 ACM workshop on Gateway computing environments
+  doi: 10.1145/2110486.2110489
+  url: https://doi.org/10.1145/2110486.2110489
+- id: 10.1109/bibm.2011.93
+  type: inproceedings
+  title: 'BioVLAB-MMIA: A Reconfigurable Cloud Computing Environment for microRNA
+    and mRNA Integrated Analysis'
+  year: 2011
+  authors:
+  - Lee, Hyungro
+  - Yang, Youngik
+  - Chae, Heejoon
+  - Nam, Seungyoon
+  - Choi, Donghoon
+  - Tangchaisin, Patanachai
+  - Herath, Chathura
+  - Marru, Suresh
+  - Nephew, Kenneth P.
+  - Kim, Sun
+  venue: 2011 IEEE International Conference on Bioinformatics and Biomedicine
+  doi: 10.1109/bibm.2011.93
+  url: https://doi.org/10.1109/bibm.2011.93
+- id: 10.1145/2016741.2016784
+  type: inproceedings
+  title: Transitioning BioVLab cloud workbench to a science gateway
+  year: 2011
+  authors:
+  - Marru, Suresh
+  - Chae, Heejoon
+  - Tangchaisin, Patanachai
+  - Kim, Sun
+  - Pierce, Marlon
+  - Nephew, Kenneth
+  venue: 'Proceedings of the 2011 TeraGrid Conference: Extreme Digital Discovery'
+  doi: 10.1145/2016741.2016784
+  url: https://doi.org/10.1145/2016741.2016784
+- id: 10.1145/2016741.2016779
+  type: inproceedings
+  title: 'Molecular parameter optimization gateway (ParamChem): workflow management
+    through TeraGrid ASTA'
+  year: 2011
+  authors:
+  - Ghosh, Jayeeta
+  - Marru, Suresh
+  - Singh, Nikhil
+  - Vanomesslaeghe, Kenno
+  - Fan, Ye
+  - Pamidighantam, Sudhakar
+  venue: 'Proceedings of the 2011 TeraGrid Conference: Extreme Digital Discovery'
+  doi: 10.1145/2016741.2016779
+  url: https://doi.org/10.1145/2016741.2016779
+- id: 10.1145/2016741.2016778
+  type: inproceedings
+  title: 'UltraScan gateway enhancements: in collaboration with TeraGrid advanced
+    user support'
+  year: 2011
+  authors:
+  - Demeler, Borries
+  - Singh, Raminderjeet
+  - Pierce, Marlon
+  - Brookes, Emre H.
+  - Marru, Suresh
+  - Dubbs, Bruce
+  venue: 'Proceedings of the 2011 TeraGrid Conference: Extreme Digital Discovery'
+  doi: 10.1145/2016741.2016778
+  url: https://doi.org/10.1145/2016741.2016778
+- id: valdes2011marriagemario
+  type: inproceedings
+  title: The Marriage of Mario (NHPPS) and Luigi (OGCE)
+  year: 2011
+  authors:
+  - Valdes, F.
+  - Marru, S.
+  venue: Astronomical Data Analysis Software and Systems XX
+  url: https://ui.adsabs.harvard.edu/abs/2011ASPC..442..211V/abstract
+- id: 10.1109/gce.2010.5676123
+  type: inproceedings
+  title: Integrating chemistry scholarship with web architectures, grid computing
+    and semantic web
+  year: 2010
+  authors:
+  - Challa, Sashi Kiran
+  - Pierce, Marlon
+  - Marru, Suresh
+  venue: 2010 Gateway Computing Environments Workshop (GCE)
+  doi: 10.1109/gce.2010.5676123
+  url: https://doi.org/10.1109/gce.2010.5676123
+- id: 10.1145/1838574.1838590
+  type: inproceedings
+  title: 'Open grid computing environments: advanced gateway support activities'
+  year: 2010
+  authors:
+  - Pierce, Marlon
+  - Marru, Suresh
+  - Singh, Raminder
+  - Kulshrestha, Archit
+  - Muthuraman, Karthik
+  venue: Proceedings of the 2010 TeraGrid Conference
+  doi: 10.1145/1838574.1838590
+  url: https://doi.org/10.1145/1838574.1838590
+- id: 10.1201/ebk1439803158-c13
+  type: incollection
+  title: 'BioVLAB: Bioinformatics Data Analysis Using Cloud Computing and Graphical
+    Workflow Composers'
+  year: 2010
+  authors:
+  - Yang, Youngik
+  - Choi, Jong
+  - Herath, Chathura
+  - Marru, Suresh
+  - Kim, Sun
+  venue: Cloud Computing and Software Services
+  doi: 10.1201/ebk1439803158-c13
+  url: https://doi.org/10.1201/ebk1439803158-c13
+- id: 10.1109/isi.2010.5484750
+  type: inproceedings
+  title: Rationalizing police patrol beats using Voronoi Tessellations
+  year: 2010
+  authors:
+  - Verma, Arvind
+  - Ramyaa, Ramyaa
+  - Marru, Suresh
+  - Fan, Ye
+  - Singh, Raminder
+  venue: 2010 IEEE International Conference on Intelligence and Security Informatics
+  doi: 10.1109/isi.2010.5484750
+  url: https://doi.org/10.1109/isi.2010.5484750
+- id: knezek2010conceptdegree
+  type: inproceedings
+  title: A Concept for the One Degree Imager (ODI) Data Reduction Pipeline and Archiving
+    System
+  year: 2010
+  authors:
+  - Knezek, P. M.
+  - Stobie, Brian
+  - Michael, Scott
+  - Valdes, F.
+  - Marru, S.
+  - Henschel, Robert
+  - Pierce, M.
+  venue: American Astronomical Society Meeting Abstracts
+  url: https://ui.adsabs.harvard.edu/abs/2010AAS...21641501K/abstract
+- id: 10.1145/1658260.1658270
+  type: inproceedings
+  title: Experience with adapting a WS-BPEL runtime for eScience workflows
+  year: 2009
+  authors:
+  - Gunarathne, Thilina
+  - Herath, Chathura
+  - Chinthaka, Eran
+  - Marru, Suresh
+  venue: Proceedings of the 5th Grid Computing Environments Workshop
+  doi: 10.1145/1658260.1658270
+  url: https://doi.org/10.1145/1658260.1658270
+- id: 10.1109/icws.2009.52
+  type: inproceedings
+  title: 'Application of Management Frameworks to Manage Workflow-Based Systems: A
+    Case Study on a Large Scale E-science Project'
+  year: 2009
+  authors:
+  - Perera, Srinath
+  - Marru, Suresh
+  - Gunarathne, Thilina
+  - Gannon, Dennis
+  - Plale, Beth
+  venue: 2009 IEEE International Conference on Web Services
+  doi: 10.1109/icws.2009.52
+  url: https://doi.org/10.1109/icws.2009.52
+- id: pierce2009opengrid
+  type: inproceedings
+  title: Open grid computing environments
+  year: 2009
+  authors:
+  - Pierce, Marlon E.
+  - Marru, Suresh
+  - Wu, W.
+  - Kandaswami, G.
+  - von Laszewski, G.
+  - Dooley, Rion
+  - others
+  venue: TeraGrid Conference
+- id: 10.13031/2013.29069
+  type: inproceedings
+  title: Towards Cyberinfrastructure for Multi-scale Crop Disease Early Warning Systems
+  year: 2009
+  authors:
+  - Baker, Kathleen M
+  - Plale, Beth
+  - Zaslavsky, Ilya
+  - Marru, Suresh
+  venue: 7th World Congress on Computers in Agriculture
+  doi: 10.13031/2013.29069
+  url: https://doi.org/10.13031/2013.29069
+- id: chinthaka2009sigiritowards
+  type: misc
+  title: 'Sigiri: Towards a light-weight job management system for large scale systems'
+  year: 2009
+  authors:
+  - Chinthaka, Eran
+  - Marru, Suresh
+  - Plale, Beth
+  venue: Technical report, School of Informatics and Computing, Indiana University
+  url: https://www.cs.indiana.edu/ftp/techreports/TR681.pdf
+- id: 10.1109/escience.2008.90
+  type: inproceedings
+  title: 'Monitoring and Managing E-Science Cyber-Infrastructures: A Case Study'
+  year: 2008
+  authors:
+  - Perera, Srinath
+  - Marru, Suresh
+  - Gannon, Dennis
+  venue: 2008 IEEE Fourth International Conference on eScience
+  doi: 10.1109/escience.2008.90
+  url: https://doi.org/10.1109/escience.2008.90
+- id: 10.1109/escience.2008.149
+  type: inproceedings
+  title: Open Grid Computing Environment's Workflow Suite for E-Science Projects
+  year: 2008
+  authors:
+  - Marru, Suresh
+  - Pierce, Marlon
+  - Herath, Chathura
+  - Perera, Srinath
+  venue: 2008 IEEE Fourth International Conference on eScience
+  doi: 10.1109/escience.2008.149
+  url: https://doi.org/10.1109/escience.2008.149
+- id: sun2008experiencewith
+  type: inproceedings
+  title: Experience with bursty workflow-driven workloads in LEAD science gateway
+  year: 2008
+  authors:
+  - Sun, Yiming
+  - Marru, Suresh
+  - Plale, Beth
+  venue: TeraGrid Conference
+  url: http://www.cs.indiana.edu/~plale/papers/Sun-Teragrid2008.pdf
+- id: brewster2008demandsevere
+  type: misc
+  title: On-demand severe weather forecasts using TeraGrid via the LEAD portal
+  year: 2008
+  authors:
+  - Brewster, Keith
+  - Weber, Daniel
+  - Marru, Suresh
+  - Thomas, Kevin W.
+  - Gannon, Dennis
+  - others
+- id: perera2008workflowinfrastructure
+  type: inproceedings
+  title: Workflow infrastructure for multi-scale science gateways
+  year: 2008
+  authors:
+  - Perera, Srinath
+  - Marru, Suresh
+  - Herath, Chathura
+  venue: TeraGrid Conference
+- id: marru2008reliablescalable
+  type: inproceedings
+  title: 'Reliable and scalable job submission: LEAD science gateways testing and
+    experiences with WS GRAM on Teragrid resources'
+  year: 2008
+  authors:
+  - Marru, Suresh
+  - Perera, Srinath
+  - Feller, M.
+  - Martin, S.
+  venue: TeraGrid Conference
+- id: marru2008leadcyberinfrastructure
+  type: article
+  title: Lead cyberinfrastructure to track real-time storms using spruce urgent computing
+  year: 2008
+  authors:
+  - Marru, Suresh
+  - Gannon, Dennis
+  - Nadella, S.
+  - Beckman, P.
+  - Weber, Daniel
+  - Brewster, Keith
+  - others
+  venue: CTWatch Quarterly
+- id: marru2008leadwxchallenge
+  type: inproceedings
+  title: 'The LEAD-WxChallenge pilot project: enabling the community'
+  year: 2008
+  authors:
+  - Marru, Suresh
+  venue: 24th Conference on Interactive Information Processing Systems
+- id: brewster2008leadportal
+  type: inproceedings
+  title: Use of the LEAD portal for on-demand severe weather prediction
+  year: 2008
+  authors:
+  - Brewster, Keith
+  - Weber, Daniel
+  - Thomas, Kevin W.
+  - Droegemeier, Kelvin K.
+  - Wang, Yunheng
+  - Xue, Ming
+  - Marru, Suresh
+  - Gannon, Dennis
+  - Alameda, Jay
+  - Jewett, Brian F.
+  - Kain, J. S.
+  - Weiss, Steven J.
+  - Christie, Marcus
+  venue: 24th Conference on Interactive Information Processing Systems
+  url: https://ams.confex.com/ams/pdfpapers/132434.pdf
+- id: clark2008leadwxchallenge
+  type: inproceedings
+  title: 'The LEAD-WxChallenge Pilot Project: The Potential of Grid-Enabled Learning'
+  year: 2008
+  authors:
+  - Clark, R. D.
+  - Marru, Suresh
+  - Christie, Marcus A.
+  - Baltzer, T.
+  - Droegemeier, Kelvin K.
+  - Joseph, E.
+  - others
+  venue: TeraGrid Conference
+- id: 10.1002/cpe.1084
+  type: article
+  title: 'The LEAD Portal: a TeraGrid gateway and application service architecture'
+  year: 2007
+  authors:
+  - Christie, Marcus
+  - Marru, Suresh
+  venue: 'Concurrency and Computation: Practice and Experience'
+  doi: 10.1002/cpe.1084
+  url: https://doi.org/10.1002/cpe.1084
+- id: gannon2007leadscience
+  type: inproceedings
+  title: The LEAD science portal problem solving environment
+  year: 2007
+  authors:
+  - Gannon, Dennis
+  - Plale, Beth
+  - Christie, Marcus A.
+  - Marru, Suresh
+  - Kandaswamy, Gopi
+  - Fang, Liang
+  - others
+  venue: 23rd Conference on Interactive Information Processing Systems
+- id: 10.1007/978-0-387-73659-4_1
+  type: incollection
+  title: Programming Paradigms for Scientific Problem Solving Environments
+  year: 2007
+  authors:
+  - Gannon, Dennis
+  - Christie, Marcus
+  - Marru, Suresh
+  - Shirasuna, Satoshi
+  - Slominski, Aleksander
+  venue: IFIP The International Federation for Information Processing
+  doi: 10.1007/978-0-387-73659-4_1
+  url: https://doi.org/10.1007/978-0-387-73659-4_1
+- id: baltzer2007leadunidata
+  type: inproceedings
+  title: 'LEAD at the Unidata workshop: demonstrating democratization of NWP capabilities'
+  year: 2007
+  authors:
+  - Baltzer, T.
+  - Wilson, Anne
+  - Ramamurthy, Mohan K.
+  - Marru, Suresh
+  - Christie, Marcus
+  - Gannon, Dennis
+  - Rossi, A.
+  - Hampton, Shawn
+  - Alameda, Jay
+  - Droegemeier, Kelvin K.
+  venue: 23rd Conference on Interactive Information Processing Systems
+  url: https://ams.confex.com/ams/pdfpapers/120085.pdf
+- id: 10.1007/978-1-84628-757-2_9
+  type: incollection
+  title: Dynamic, Adaptive Workflows for Mesoscale Meteorology
+  year: 2007
+  authors:
+  - Gannon, Dennis
+  - Plale, Beth
+  - Marru, Suresh
+  - Kandaswamy, Gopi
+  - Simmhan, Yogesh
+  - Shirasuna, Satoshi
+  venue: Workflows for e-Science
+  doi: 10.1007/978-1-84628-757-2_9
+  url: https://doi.org/10.1007/978-1-84628-757-2_9
+- id: baltzer2006unidataworkshop
+  type: inproceedings
+  title: 'Unidata Workshop: Demonstrating Democratization of Numerical Weather Prediction
+    Capabilities Using Linked Environments for Atmospheric Discovery (LEAD) Capabilities'
+  year: 2006
+  authors:
+  - Baltzer, T.
+  - Wilson, Anne
+  - Marru, S.
+  - Rossi, A.
+  - Christi, Martha
+  - Hampton, Shawn
+  - Gannon, Dennis
+  - Alameda, Jay
+  - Ramamurthy, Mohan K.
+  - Droegemeier, Kelvin K.
+  venue: AGU Fall Meeting Abstracts
+  url: https://ui.adsabs.harvard.edu/abs/2006AGUFMIN13E..04B/abstract
+- id: 10.1007/11890850_23
+  type: incollection
+  title: Performance Evaluation of the Karma Provenance Framework for Scientific Workflows
+  year: 2006
+  authors:
+  - Simmhan, Yogesh L.
+  - Plale, Beth
+  - Gannon, Dennis
+  - Marru, Suresh
+  venue: Lecture Notes in Computer Science
+  doi: 10.1007/11890850_23
+  url: https://doi.org/10.1007/11890850_23
+- id: 10.1147/rd.502.0249
+  type: article
+  title: Building web services for scientific grid applications
+  year: 2006
+  authors:
+  - Kandaswamy, G.
+  - Fang, L.
+  - Huang, Y.
+  - Shirasuna, S.
+  - Marru, S.
+  - Gannon, D.
+  venue: IBM Journal of Research and Development
+  doi: 10.1147/rd.502.0249
+  url: https://doi.org/10.1147/rd.502.0249
+- id: gannon2006buildingscience
+  type: inproceedings
+  title: 'Building e-Science Portals: A Service Oriented Architecture'
+  year: 2006
+  authors:
+  - Gannon, Dennis
+  - Plale, Beth
+  - Christie, Marcus
+  - Huang, Yi
+  - Jensen, Scott A.
+  - Liu, Ning
+  - Marru, Suresh
+  - Pallickara, Sangmi Lee
+  - Perera, Srinath
+  - Shirasuna, Satoshi
+  - Simmhan, Yogesh
+  - Slominski, Aleksander
+  - Sun, Yiming
+  - Vijayakumar, Nithya N.
+  venue: High Performance Computing Workshop
+  url: https://ebooks.iospress.nl/publication/26287
+- id: 10.1007/11596141_3
+  type: incollection
+  title: Service Oriented Architectures for Science Gateways on Grid Systems
+  year: 2005
+  authors:
+  - Gannon, Dennis
+  - Plale, Beth
+  - Christie, Marcus
+  - Fang, Liang
+  - Huang, Yi
+  - Jensen, Scott
+  - Kandaswamy, Gopi
+  - Marru, Suresh
+  - Pallickara, Sangmi Lee
+  - Shirasuna, Satoshi
+  - Simmhan, Yogesh
+  - Slominski, Aleksander
+  - Sun, Yiming
+  venue: Lecture Notes in Computer Science
+  doi: 10.1007/11596141_3
+  url: https://doi.org/10.1007/11596141_3
+- id: marru2004gridenabled
+  type: misc
+  title: A Grid-enabled Scientific Workbench for Integrated Predictive Earth System
+    Simulation
+  year: 2004
+  authors:
+  - Marru, Suresh
+  venue: University of Oklahoma
+- id: 10.6084/m9.figshare.5483743
+  type: misc
+  title: Evaluating Big Data Frameworks To Simplify Distributed Task Execution In
+    Apache Airavata
+  year: 2017
+  authors:
+  - Palkar, A.
+  - Shenoy, Gourav
+  - Dhamnaskar, Ajinkya
+  - Marru, Suresh
+  - Pierce, Marlon E.
+  venue: figshare
+  doi: 10.6084/m9.figshare.5483743
+  url: https://doi.org/10.6084/m9.figshare.5483743
+- id: marru2020designimplementation
+  type: misc
+  title: Design and Implementation of SGCI Resource Inventory
+  year: 2020
+  authors:
+  - Marru, Suresh
+  - Wannipurage, Dimuthu
+  - McMullen, Donald
+  - Pamidighantam, Sudhakar
+  - Pierce, Marlon E.
+  - others
+  venue: Open Science Framework
+  url: https://osf.io/zcpy4/
