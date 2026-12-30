@@ -10,7 +10,7 @@ nav:
   - { label: "Home",                href: "/" }
   - { label: "Research",            href: "/research/" }
   - { label: "Projects",            href: "/projects/" }
-  - { label: "Scientific Software", href: "/scientific-software/" }
+  - { label: "Open Source",         href: "/open-source/" }
   - { label: "Publications",        href: "/publications/" }
   - { label: "People",              href: "/people/" }
   - { label: "Partners",            href: "/partners/" }

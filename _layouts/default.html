@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{% if page.title and page.title != site.title %}{{ page.title }} | {% endif %}{{ site.title | default: "ARTISAN — Georgia Tech" }}</title>
+    <title>{% if page.browser_title %}{{ page.browser_title }}{% else %}{% if page.title and page.title != site.title %}{{ page.title }} | {% endif %}{{ site.title | default: "ARTISAN — Georgia Tech" }}{% endif %}</title>
     <link rel="icon" href="{{ '/assets/images/brand/favicon.ico' | relative_url }}">
 
     <!-- 1. Existing site component & layout styles -->

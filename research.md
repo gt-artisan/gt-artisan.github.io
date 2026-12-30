@@ -22,7 +22,7 @@ permalink: /research/
   <div class="link-list related-links">
     <span>Related work</span>
     {% for project in area_projects %}<a href="{{ '/projects/' | relative_url }}#{{ project.name | slugify }}">{{ project.name }}</a>{% endfor %}
-    {% if area.software %}<a href="{{ '/scientific-software/' | relative_url }}">Scientific software</a>{% endif %}
+    {% if area.software %}<a href="{{ '/open-source/' | relative_url }}">Open source software</a>{% endif %}
   </div>
 </section>
 {% endfor %}

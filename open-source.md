@@ -1,13 +1,14 @@
 ---
 layout: default
-title: "Scientific Software — ARTISAN"
-heading: "Scientific Software"
-lede: "ARTISAN develops and supports open software platforms that enable scientific workflows, secure access, data movement, and research applications across distributed computing environments."
-permalink: /scientific-software/
+title: "Open Source for Science"
+browser_title: "Open Source for Science | ARTISAN"
+heading: "Open Source for Science"
+lede: "ARTISAN builds and sustains open source software that advances scientific discovery. We work with researchers, developers and global open source communities to create reusable tools, platforms and cyberinfrastructure for science and engineering."
+permalink: /open-source/
 ---
 
 <section class="page-section">
-  <h2>Software we maintain</h2>
+  <h2>Open source software we maintain</h2>
   <div class="card-grid">
     {% for item in site.data.software %}
     <article class="card">

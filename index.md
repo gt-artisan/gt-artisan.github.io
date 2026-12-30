@@ -50,7 +50,7 @@ title: "ARTISAN — Georgia Tech"
     {% endfor %}
     {% endfor %}
   </ul>
-  <p class="sh-note sh-more"><a href="{{ '/projects/' | relative_url }}">See all {{ site.data.projects.size }} projects</a> <a href="{{ '/scientific-software/' | relative_url }}">Scientific software we maintain</a></p>
+  <p class="sh-note sh-more"><a href="{{ '/projects/' | relative_url }}">See all {{ site.data.projects.size }} projects</a> <a href="{{ '/open-source/' | relative_url }}">Explore our open source software</a></p>
 </section>
 
 <section class="sh-section" id="publications">
