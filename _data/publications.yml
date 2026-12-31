@@ -78,6 +78,7 @@
   - Marru, Suresh
   - Pierce, Marlon
   venue: arXiv preprint arXiv:2107.03882
+  url: https://arxiv.org/abs/2107.03882
 - id: 10.1145/3569951.3597572
   type: inproceedings
   title: 'Airavata Data Catalog: A Multi-tenant Metadata Service for Efficient Data
@@ -110,6 +111,8 @@
   - Pierce, Marlon
   venue: 'Practice and Experience in Advanced Research Computing 2023: Computing for
     the Common Good'
+  doi: 10.1145/3569951.3593605
+  url: https://doi.org/10.1145/3569951.3593605
 - id: sciencegateways2015survey
   type: article
   title: 'Science gateways today and tomorrow: positive perspectives of nearly 5000
@@ -247,6 +250,7 @@
   - Navrotsky, A.
   - others
   venue: AGU Fall Meeting 2023
+  url: https://sciencegateways.org/publications/49
 - id: 10.5772/intechopen.110144
   type: incollection
   title: 'Science Gateways and AI/ML: How Can Gateway Concepts and Solutions Meet
@@ -302,13 +306,18 @@
   year: 2022
   authors:
   - Hancock, David Y.
-  - Turner, G.
-  - Weakley, L. M.
-  - Teige, S.
-  - Lowe, John Michael
+  - Turner, George
+  - Weakley, Le Mai
+  - Teige, Scott
+  - Lowe, J. Michael
   - Bird, Stephen
   - Michael, Scott
-  - others
+  - Martin, Chris
+  - Fischer, Jeremy
+  - Snapp-Childs, Winona
+  - Pierce, Marlon
+  - Marru, Suresh
+  url: https://hdl.handle.net/2022/27469
 - id: wannipurage2022experienceswith
   type: misc
   title: Experiences with managing data parallel computational workflows for High-throughput
@@ -553,17 +562,28 @@
   - Alameda, Jay
   - Gunathilake, Lahiru
   - Liu, Yan
-  - Martin, S.
-  - Middleton, D.
-  - others
+  - Martin, Stuart
+  - Middleton, Don
+  - Palencia, Josephine
+  - Pamidighantam, Sudhakar
+  - Pierce, Marlon
+  - Schwartz, Terri
+  - Singh, Raminder
+  - Thompson, Chris
+  - Uram, Tom
+  - Wang, Shaowen
+  - Wilkins-Diehr, Nancy
+  - Xu, Haiying
+  url: https://hdl.handle.net/2142/104719
 - id: pierce2019scientificworkflow
   type: misc
   title: Scientific Workflow Use Cases, version 1.1
   year: 2019
   authors:
-  - Pierce, Marlon E.
-  - Madduri, R.
+  - Pierce, Marlon
+  - Madduri, Ravi
   - Marru, Suresh
+  url: https://hdl.handle.net/2142/104715
 - id: basney2019trustedpearc19
   type: inproceedings
   title: 'Trusted CI: PEARC19 Workshop'
@@ -708,6 +728,8 @@
   - Miller, Mark A.
   - Majumdar, Amit
   - Demeler, Borries
+  doi: 10.5967/5dyz-9381
+  url: https://doi.org/10.5967/5dyz-9381
 - id: 10.1145/3219104.3229249
   type: inproceedings
   title: 'Scaling JupyterHub Using Kubernetes on Jetstream Cloud: Platform as a Service
@@ -945,6 +967,7 @@
   - Pierce, Marlon E.
   - others
   venue: IWSG-A
+  url: https://www.slideshare.net/SandraGesing/sgci-science-gateways-bootcamp-strategies-for-developing-operating-and-sustaining-science-gateways
 - id: 10.6084/m9.figshare.5483557
   type: misc
   title: Using keycloak for gateway authentication and authorization
@@ -1041,8 +1064,9 @@
   year: 2017
   authors:
   - Marru, Suresh
-  - Jadhao, V.
+  - Jadhao, Vikram
   venue: Gateways 2017
+  url: https://par.nsf.gov/biblio/10065865
 - id: 10.1109/escience.2016.7870911
   type: inproceedings
   title: 'Apache Airavata security manager: Authentication and authorization implementations
@@ -1516,10 +1540,10 @@
   venue: Security Informatics
   doi: 10.1186/2190-8532-2-3
   url: https://doi.org/10.1186/2190-8532-2-3
-- id: pierce2013scigapapache
+- id: pierce2018scigapapache
   type: misc
   title: 'SciGaP: Apache Airavata Hosted Science Gateways'
-  year: 2013
+  year: 2018
   authors:
   - Pierce, Marlon E.
   - Marru, Suresh
@@ -1527,6 +1551,8 @@
   - Pamidighantam, Sudhakar
   - Christie, Marcus A.
   - others
+  venue: SC18 poster
+  url: https://sc18.supercomputing.org/proceedings/tech_poster/tech_poster_pages/post269.html
 - id: riedel2013enablinghydrodynamics
   type: misc
   title: On Enabling Hydrodynamics Data Analysis of Analytical Ultracentrifugation
@@ -2070,24 +2096,32 @@
   venue: TeraGrid Conference
 - id: marru2008leadcyberinfrastructure
   type: article
-  title: Lead cyberinfrastructure to track real-time storms using spruce urgent computing
+  title: LEAD Cyberinfrastructure to Track Real-Time Storms Using SPRUCE Urgent Computing
   year: 2008
   authors:
   - Marru, Suresh
   - Gannon, Dennis
-  - Nadella, S.
-  - Beckman, P.
-  - Weber, Daniel
-  - Brewster, Keith
-  - others
+  - Nadella, Suman
+  - Beckman, Pete
+  - Weber, Daniel B.
+  - Brewster, Keith A.
+  - Droegemeier, Kelvin K.
   venue: CTWatch Quarterly
+  url: https://icl.utk.edu/ctwatch/quarterly/articles/2008/03/lead-cyberinfrastructure-to-track-real-time-storms-using-spruce-urgent-computing/
 - id: marru2008leadwxchallenge
   type: inproceedings
   title: 'The LEAD-WxChallenge pilot project: enabling the community'
   year: 2008
   authors:
+  - Clark, Richard D.
   - Marru, Suresh
+  - Christie, Marcus
+  - Gannon, Dennis
+  - Illston, Brad
+  - Droegemeier, Kelvin K.
+  - Baltzer, Thomas
   venue: 24th Conference on Interactive Information Processing Systems
+  url: https://ams.confex.com/ams/pdfpapers/134261.pdf
 - id: brewster2008leadportal
   type: inproceedings
   title: Use of the LEAD portal for on-demand severe weather prediction
@@ -2144,6 +2178,7 @@
   - Fang, Liang
   - others
   venue: 23rd Conference on Interactive Information Processing Systems
+  url: https://ams.confex.com/ams/87ANNUAL/webprogram/Paper117926.html
 - id: 10.1007/978-0-387-73659-4_1
   type: incollection
   title: Programming Paradigms for Scientific Problem Solving Environments
