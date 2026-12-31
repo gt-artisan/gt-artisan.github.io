@@ -60,14 +60,23 @@ permalink: /partners/
     <a class="partner-logo partner-logo-wide" href="https://www.princeton.edu/" target="_blank" rel="noopener noreferrer" aria-label="Princeton University">
       <img src="/assets/images/partners/princeton.svg" alt="Princeton University logo">
     </a>
-    <a class="partner-logo partner-logo-wide" href="https://www.columbia.edu/" target="_blank" rel="noopener noreferrer" aria-label="Columbia University">
-      <img src="/assets/images/partners/columbia.svg" alt="Columbia University logo">
+    <a class="partner-logo partner-logo-wide partner-logo-fine" href="https://www.columbia.edu/" target="_blank" rel="noopener noreferrer" aria-label="Columbia University">
+      <img src="/assets/images/partners/columbia.svg?v=2" alt="Columbia University logo">
     </a>
-    <a class="partner-logo partner-logo-wide partner-logo-dark" href="https://www.ucla.edu/" target="_blank" rel="noopener noreferrer" aria-label="UCLA">
-      <img src="/assets/images/partners/ucla.svg" alt="UCLA logo">
+    <a class="partner-logo partner-logo-wide" href="https://www.stanford.edu/" target="_blank" rel="noopener noreferrer" aria-label="Stanford University">
+      <img src="/assets/images/partners/stanford.png" alt="Stanford University logo">
     </a>
-    <a class="partner-logo" href="https://www.harvard.edu/" target="_blank" rel="noopener noreferrer" aria-label="Harvard University">
-      <img src="/assets/images/partners/harvard-dark.svg" alt="Harvard University logo">
+    <a class="partner-logo partner-logo-dark" href="https://duke.edu/" target="_blank" rel="noopener noreferrer" aria-label="Duke University">
+      <img src="/assets/images/partners/duke.svg" alt="Duke University logo">
+    </a>
+    <a class="partner-logo partner-logo-wide" href="https://www.auburn.edu/" target="_blank" rel="noopener noreferrer" aria-label="Auburn University">
+      <img src="/assets/images/partners/auburn.png" alt="Auburn University logo">
+    </a>
+    <a class="partner-logo partner-logo-dark" href="https://www.rpi.edu/" target="_blank" rel="noopener noreferrer" aria-label="Rensselaer Polytechnic Institute">
+      <img src="/assets/images/partners/rpi.svg" alt="Rensselaer Polytechnic Institute logo">
+    </a>
+    <a class="partner-logo partner-logo-wide partner-logo-dark" href="https://www.fullerton.edu/" target="_blank" rel="noopener noreferrer" aria-label="California State University, Fullerton">
+      <img src="/assets/images/partners/csuf.svg" alt="California State University, Fullerton logo">
     </a>
   </div>
 </section>
